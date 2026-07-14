@@ -17,7 +17,10 @@
       "filter": [
         "VWL Kap. C",
         "VWL - Haushaltstheorie",
-        "VWL - Marktformen"
+        "VWL - Marktformen",
+        "Vorlesung: Angebots-Nachfrage-Modell",
+        "Vorlesung: Elastizitäten",
+        "VWL Mikroökonomie - Oligopole"
       ],
       "explanation": "## Angebot und Nachfrage\n\n### Das Gesetz der Nachfrage\n**Ceteris paribus**: Steigt der Preis, sinkt die nachgefragte Menge (negative Steigung der Nachfragekurve D).\n- **Substitutionseffekt**: Konsumenten weichen auf billigere Alternativen aus\n- **Einkommenseffekt**: Höherer Preis = weniger Kaufkraft\n\n### Das Gesetz des Angebots\nSteigt der Preis, steigt die angebotene Menge (positive Steigung der Angebotskurve S).\n\n### Marktgleichgewicht\nSchnittpunkt von Angebot und Angebot: **Gleichgewichtspreis P\\*** und **Gleichgewichtsmenge Q\\***.\n\n- Preis **über** P\\* → **Angebotsüberschuss** (Überschuss): Angebot > Nachfrage\n- Preis **unter** P\\* → **Nachfrageüberschuss** (Knappheit): Nachfrage > Angebot\n\n### Güterarten\n| Güterart | Eigenschaft | Beispiel |\n|----------|-------------|----------|\n| **Komplemente** | Werden gemeinsam konsumiert | Auto & Benzin |\n| **Substitute** | Ersetzen einander | Butter & Margarine |\n| **Normal** | Bei Einkommen↑ → Nachfrage↑ | Bio-Lebensmittel |\n| **Inferior** | Bei Einkommen↑ → Nachfrage↓ | Billigprodukte |\n\n**Komplemente**: Steigt Preis von Gut A → sinkt Nachfrage nach Gut B\n**Substitute**: Steigt Preis von Gut A → STEIGT Nachfrage nach Gut B"
     },
@@ -26,7 +29,8 @@
       "name": "Effizienz und Wohlfahrt",
       "icon": "⚖️",
       "filter": [
-        "VWL Kap. D"
+        "VWL Kap. D",
+        "Vorlesung: Marktformen"
       ],
       "explanation": "## Konsumenten- und Produzentenrente\n\n### Konsumentenrente (KR)\nDifferenz zwischen dem, was Konsumenten **maximal zahlen würden** (Fläche unter D-Kurve), und dem, was sie **tatsächlich zahlen** (Marktpreis).\n\n> KR = Fläche unter der Nachfragekurve und über dem Marktpreis\n\n### Produzentenrente (PR)\nDifferenz zwischen dem Marktpreis und den minimalen Grenzkosten (Bereitschaft zu verkaufen).\n\n> PR = Fläche über der Angebotskurve und unter dem Marktpreis\n\n### Gesamtrente (Wohlfahrt)\n**W = KR + PR** ist im Wettbewerbsgleichgewicht maximal. Das ist dasEffizienztheorem: Freie Märkte allozieren Ressourcen effizient."
     },
@@ -35,7 +39,8 @@
       "name": "Preiskontrollen und Steuern",
       "icon": "🏛️",
       "filter": [
-        "VWL Kap. E"
+        "VWL Kap. E",
+        "Vorlesung: Verteilungsökonomik"
       ],
       "explanation": "## Preiskontrollen und Steuern\n\n### Preisobergrenze (Höchstpreis / Price Ceiling)\nStaatlicher Maximalpreis **unterhalb** des Gleichgewichtspreises → **Knappheit** (Nachfrage > Angebot).\nBeispiel: Mietpreisbremse.\n\n### Preisuntergrenze (Mindestpreis / Price Floor)\nStaatlicher Minimalpreis **oberhalb** des Gleichgewichts → **Überschuss** (Angebot > Nachfrage).\nBeispiel: Mindestlohn, agrarische Garantiepreise.\n\n### Steuern\nEine **Mengensteuer** verschiebt die Angebotskurve um den Steuerbetrag nach oben.\n\n**Nettowohlfahrtsverlust (Deadweight Loss, DWL)**: Dreieck zwischen alter und neuer Menge. Er entsteht, weil die Steuer Transaktionen verhindert, die ohne Steuer vorteilhaft gewesen wären.\n\n> DWL ist umso GRÖSSER, je **elastischer** Angebot und Nachfrage sind (mehr Transaktionen fallen weg).\n\n### Steuerlast\nDie Seite mit der **geringeren Elastizität** trägt den größeren Teil der Steuerlast (kann weniger ausweichen).\\n\\n### 🏛️ Preiskontrollen\\n- Ein wirksamer Mindestlohn liegt als Mindestpreis stets **über** dem Marktgleichgewicht."
     },
@@ -44,7 +49,8 @@
       "name": "Externalitäten und öffentliche Güter",
       "icon": "🌱",
       "filter": [
-        "VWL Kap. F"
+        "VWL Kap. F",
+        "Vorlesung: Arbeitsmarkt"
       ],
       "explanation": "## Externalitäten und öffentliche Güter\n\n### Externalitäten\nWirkungen auf Dritte, die nicht über den Preis abgerechnet werden.\n\n**Negative Externalität** (z.B. Umweltverschmutzung):\n- Soziale Grenzkosten (SK) = private Grenzkosten (PK) + externer Schaden\n- SK-Kurve liegt **über** der privaten Angebotskurve\n- Markt produziert **zu viel** (Mengen Q_Markt > Q_optimal)\n\n### Pigou-Steuer\nSteuer in Höhe des externen Grenzschadens verschiebt PK-Kurve nach oben → entspricht SK-Kurve → effiziente Menge.\n\n### Coase-Theorem\nBei **klaren Eigentumsrechten** und **vernachlässigbaren Transaktionskosten** führen private Verhandlungen zu effizientem Ergebnis (unabhängig von Eigentumsverteilung). Grenzen: viele Beteiligte, hohe Transaktionskosten.\n\n### Güterklassifikation\n| Typ | Ausschließbar? | Rivalisierend? | Beispiel |\n|-----|----------------|----------------|----------|\n| **Privat** | Ja | Ja | Brot |\n| **Club** | Ja | Nein | Netflix |\n| **Allmende** | Nein | Ja | Fischgründe |\n| **Öffentlich** | Nein | Nein | Landesverteidigung |\n\n**Trittbrettfahrerproblem**: Bei öffentlichen Gütern will niemand zahlen → Marktversagen.\\n\\n### 🌱 Öffentliche Güter & Externalitäten\\n- Ein Gut ohne Rivalität und ohne Ausschließbarkeit ist ein **öffentliches** Gut.\\n- Das **Coase**-Theorem zeigt, dass Marktversagen privat verhandelt werden kann."
     },
@@ -64,7 +70,9 @@
       "filter": [
         "VWL Kap. H",
         "VWL Kap. I",
-        "VWL Inflation"
+        "VWL Inflation",
+        "VWL Makroökonomie - Wachstumstheorie",
+        "VWL Makroökonomie - IS-LM"
       ],
       "explanation": "## BIP und Inflation\n\n### Bruttoinlandsprodukt (BIP)\nGesamtwert aller **endgültigen** in einer Volkswirtschaft innerhalb einer Periode produzierten Güter und Dienstleistungen.\n\n> BIP = Konsum (C) + Investitionen (I) + Staatsausgaben (G) + Nettoexporte (NX = Ex - Im)\n\n### BIP vs. BNE\n- **BIP** = **Inlandsprinzip**: Produktion INNERHALB der Landesgrenzen\n- **BNE** (Bruttonationaleinkommen) = **Inländerprinzip**: Produktion von Inländern weltweit\n\n### Inflation\nAnhaltender **Anstieg** des allgemeinen Preisniveaus.\n\n| Begriff | Bedeutung |\n|---------|-----------|\n| **Deflation** | Sinkendes Preisniveau |\n| **Disinflation** | Verlangsamung der Inflationsrate |\n| **Stagflation** | Inflation + stagnierendes Wachstum |\n| **Realzins** | Nominalzins minus Inflationsrate |\n\n### Verbraucherpreisindex (VPI)\nMisst Preisentwicklung eines repräsentativen Warenkorbs. Wichtigstes Inflationsmaß (Basisjahr = 100%)."
     }
@@ -127,7 +135,8 @@
       "icon": "🔥",
       "filter": [
         "Perso Folie 07 Motivation",
-        "Personal & Organisation - Motivationstheorien"
+        "Personal & Organisation - Motivationstheorien",
+        "Perso Motivationstheorien"
       ],
       "explanation": "## Motivation\n\n### Inhaltstheorien (Was motiviert?)\n\n**Maslow** – Bedürfnispyramide:\n1. Physische Bedürfnisse\n2. Sicherheit\n3. Soziale Bedürfnisse\n4. Wertschätzung\n5. Selbstverwirklichung\n\n**Herzberg** – Zweifaktorentheorie:\n- **Hygienefaktoren** (verhindern Unzufriedenheit): Gehalt, Bedingungen, Sicherheit\n- **Motivatoren** (erzeugen Zufriedenheit): Anerkennung, Verantwortung, Sinn\n\n### Prozesstheorien (Wie entsteht Motivation?)\n\n**Vroom – VIE-Theorie**:\n> Motivation = Valenz × Instrumentalität × Erwartung\n\n**Equity-Theorie** (Adams): Vergleiche Input/Output mit anderen (Gerechtigkeit).\n\n### intrinsisch vs. extrinsisch\n- **Intrinsisch**: Aus der Tätigkeit selbst (Freude, Sinn)\n- **Extrinsisch**: Äußere Anreize (Geld, Status)\\n\\n### 🔥 Motivationstheorien\\n- **Herzberg** unterscheidet zwischen Hygienefaktoren und Motivatoren.\\n- Vrooms VIE-Theorie modelliert Motivation als Produkt aus Valenz, **Instrumentalität** und Erwartung."
     },
@@ -141,7 +150,8 @@
         "Perso Folie 08-2 Performance",
         "Vorlesung Personalbeschaffung, 08 Personalbeschaffung_upload",
         "Vorlesung Personalplanung, 08_personalplanung_menti",
-        "Vorlesung Performance Management, 08-2 Performance_Management_upload"
+        "Vorlesung Performance Management, 08-2 Performance_Management_upload",
+        "Perso Personalentwicklung & Zeugnisse"
       ],
       "explanation": "## Personalmanagement\n\n### Personalbeschaffung (Recruitment)\n- **Intern**: Beförderung, Versetzung, Stellenanzeigen im Intranet\n- **Extern**: Jobbörsen, Headhunter, Hochschulmarketing\n\n**Schritte**: Personalbedarf → Anzeige → Auswahl → Einstellung\n\n### Auswahlverfahren\n- Bewerbungsunterlagen\n- Interviews (strukturiert > unstrukturiert)\n- Assessment Center\n- Tests (kognitiv, Persönlichkeit)\n\n### Personalentwicklung\nQualifizierung durch Schulung, Coaching, Job Rotation. Ziel: Kompetenzaufbau, Bindung.\n\n### Performance Management\nSystematische Beurteilung der Mitarbeiterleistung.\n- **Ziele**: leistungsbezogene Vergütung, Entwicklung, Feedback\n- **Kritik**: Subjektivität, Einfluss des Vorgesetzten\n\n### New Work Konzepte\nAgile Arbeit, Remote Work, 4-Tage-Woche, Sinnorientierung."
     },
@@ -155,7 +165,8 @@
         "Perso Folie 10 Aufbauorganisation",
         "Vorlesung Aufbauorganisation, 10_Aufbauorganisation_VL_addon_Fuehrungsspanne",
         "Vorlesung Organisation, 10_Menti_Orgaformen",
-        "Personal & Organisation - Organisationsstrukturen"
+        "Personal & Organisation - Organisationsstrukturen",
+        "Perso Organisationsformen"
       ],
       "explanation": "## Organisation\n\n### Grundlagen\nOrganisation = dauerhafte Regelung der Aufgabenerfüllung. Unterschieden:\n- **Aufbauorganisation**: Wer macht was? (Struktur)\n- **Ablauforganisation**: Wie/Wann wird es gemacht? (Prozesse)\n\n### Einlinienorganisation\nJeder Mitarbeiter hat EINEN Vorgesetzten. Klarheit, aber Überlastung bei Spitze.\n\n### Mehrlinienorganisation\nMehrere Weisungsbefugnisse (Funktionsspezialisten). Gefahr: widersprüchliche Anweisungen.\n\n### Matrixorganisation\nSchnittstelle von Funktion und Produkt/Projekt. Doppelte Unterstellung → Konflikte, aber Flexibilität.\n\n### Divisionale Organisation (Sparten)\nGliederung nach Produkten, Regionen oder Kundengruppen. Dezentral, marktnah.\n\n### Stäbe\nBeratende Einheiten ohne Weisungsbefugnis (z.B. Rechtsabteilung, Controlling).\n\n### Vor-/Nachteile\n- **Zentralisation**: Standardisierung, Skaleneffekte\n- **Dezentralisation**: Marktnähe, Flexibilität"
     },
@@ -265,7 +276,12 @@
       "filter": [
         "VWL Kap. C",
         "Zusatzübung 1",
-        "Folienskript Chwallek Kap. 2.3"
+        "Folienskript Chwallek Kap. 2.3",
+        "BWL Grundlagen: Volkswirtschaftliche Gesamtrechnung",
+        "BWL Grundlagen: Wirtschaftskreislauf",
+        "BWL Controlling",
+        "BWL Investitionsrechnung",
+        "BWL Finanzierung"
       ],
       "explanation": "## Weitere BWL-Themen\n\nHier findest du Cross-Listing-Fragen aus VWL und weitere Zusatzthemen:\n- Güterklassifikation\n- Querverbindungen zur VWL (Angebot & Nachfrage)"
     }
@@ -375,7 +391,10 @@
       "name": "Absatzbereich",
       "icon": "🛒",
       "filter": [
-        "Foliensatz BUF Kap. 16 "
+        "Foliensatz BUF Kap. 16 ",
+        "Foliensatz BUF Kap. 16",
+        "Buchführung Vorratsbewertung",
+        "Buchführung Anlagenabgang"
       ],
       "explanation": "## Absatzbereich\n\n### Verkauf\nForderungen (Aktiv+) an Umsatzerlös (Ertrag) + Umsatzsteuer (Passiv+)\n\n### Erlösschmälerungen\n- **Rabatt**: vorab auf Preis\n- **Skonto**: bei vorzeitiger Zahlung\n- **Bonus**: nachträglich\n- **Umsatzboni**: Bonus für Umsatzvolumen\n\n### Forderungsverlust\n**Einzelfallwertberichtigung**: Konkrete Forderung uneinbringbar → direkter Abgang.\n\n**Pauschalwertberichtigung**: Allgemeines Risiko, statistisch geschätzt."
     },
@@ -388,7 +407,8 @@
         "Vorlesung Forderungsbewertung, Buchführung Kap. 9",
         "Buchführung - Rechnungsabgrenzungsposten",
         "Vorlesung Rechnungsabgrenzung, Buchführung Kap. 9",
-        "Vorlesung Rückstellungen, Buchführung Kap. 8"
+        "Vorlesung Rückstellungen, Buchführung Kap. 8",
+        "Buchführung Rechnungsabgrenzung"
       ],
       "explanation": "## Jahresabgrenzung\n\n### Transitorische Posten\n**Aktiver Rechnungsabgrenzungsposten (ARAP)**: Bereits bezahlt, gehört ins nächste Jahr (z.B. Miete vorausgezahlt).\n\n**Passiver Rechnungsabgrenzungsposten (PRAP)**: Bereits vereinnahmt, Ertrag gehört ins nächste Jahr.\n\n### Antizipative Posten\nNoch nicht bezahlt/vereinnahmt, aber Aufwand/Ertrag schon in diesem Jahr:\n- **Antizipativer Aufwand** (z.B. noch offene Stromrechnung)\n- **Antizipativer Ertrag** (z.B. noch offene Zinsforderung)\n\n### Rückstellungen\nFür ungewisse Verbindlichkeiten (z.B. Prozessrisiko, Urlaubsrückstellung).\\n\\n### 📅 Abgrenzungen & Rückstellungen\\n- Aktive Rechnungsabgrenzungsposten (**ARAP**) bucht man für eigene Ausgaben **vor** dem Abschlussstichtag, die Aufwand des Folgejahres sind.\\n- **Rückstellungen** sind für ungewisse Verbindlichkeiten zu bilden."
     },
@@ -417,7 +437,8 @@
         "Wirtschaftsmathematik Grundlagen, Übungsblatt 2",
         "Wirtschaftsmathematik Grundlagen, Übungsblatt 1",
         "Wirtschaftsmathematik - Investitionsrechnung",
-        "Vorlesung Finanzmathematik, Übungsblatt 1"
+        "Vorlesung Finanzmathematik, Übungsblatt 1",
+        "Wirtschaftsmathematik Finanzmathematik"
       ],
       "explanation": "## Funktionen einer Variablen\n\n### Funktionsbegriff\nEine Funktion f ordnet jedem x aus der Definitionsmenge D genau ein y zu.\n\n> y = f(x)\n\n### Wichtige Begriffe\n- **Definitionsmenge D**: zulässige x-Werte\n- **Wertemenge W**: erreichbare y-Werte\n- **Nullstelle**: f(x) = 0\n- **Schnittpunkt mit y-Achse**: f(0)\n\n### Kostenfunktion\n> K(x) = K_f + K_v(x)\n>   Fixkosten + variable Kosten\n\n- **Stückkosten**: k(x) = K(x) / x\n- **Stückvariable Kosten**: k_v(x) = K_v(x) / x\n- **Grenzkosten**: K'(x) = dK/dx\n\n### Erlösfunktion\n> E(x) = p · x  (Preis · Menge)\n\n### Gewinnfunktion\n> G(x) = E(x) − K(x) = Umsatz − Kosten\n\nGewinnmaximum: G'(x) = 0  →  E'(x) = K'(x) (Grenzerlös = Grenzkosten)"
     },
@@ -438,7 +459,9 @@
       "filter": [
         "WiMa 1 Kap. 2",
         "Wirtschaftsmathematik - Elastizitäten",
-        "Wirtschaftsmathematik - Cournot'scher Punkt"
+        "Wirtschaftsmathematik - Cournot'scher Punkt",
+        "Wirtschaftsmathematik Elastizitäten",
+        "Wirtschaftsmathematik Lagrange-Optimierung"
       ],
       "explanation": "## Differentialrechnung\n\n### Ableitung\nDie Ableitung f'(x) ist die Steigung der Tangente an einem Punkt.\n\n### Ableitungsregeln\n**Potenzregel**: f(x) = x^n → f'(x) = n·x^(n-1)\n\n**Summenregel**: (f+g)' = f' + g'\n\n**Produktregel**: (f·g)' = f'·g + f·g'\n\n**Quotientenregel**: (f/g)' = (f'·g − f·g') / g²\n\n**Kettenregel**: f(g(x)) → f'(g(x))·g'(x)\n\n### Extremwerte\n- **Notwendige Bedingung**: f'(x) = 0\n- **Hinreichende Bedingung**: f''(x) < 0 (Maximum) bzw. f''(x) > 0 (Minimum)\n\n### Wendepunkt\nf''(x) = 0 und f'''(x) ≠ 0"
     },
@@ -451,7 +474,8 @@
         "Wirtschaftsmathematik - Elastizitäten",
         "Wirtschaftsmathematik - Cournot'scher Punkt",
         "Vorlesung Grenzwerte und Stetigkeit Kap. 3",
-        "Vorlesung Grenzwerte und Stetigkeit Kap. 3, Übungsblatt 3"
+        "Vorlesung Grenzwerte und Stetigkeit Kap. 3, Übungsblatt 3",
+        "MAWI1_1_2_2 - Grenzwerte"
       ],
       "explanation": "## Grenzwerte und Stetigkeit\n\n### Grenzwert\n> lim_(x→a) f(x) = L\n\nf nähert sich L, wenn x gegen a geht.\n\n### Stetigkeit\nEine Funktion ist stetig an x=a, wenn:\n1. f(a) definiert ist\n2. lim_(x→a) f(x) existiert\n3. lim_(x→a) f(x) = f(a)\n\n### Unstetigkeiten\n- **Sprung**: links/rechts verschieden\n- **Lücke**: Definitionslücke\n- **Pol**: Grenzwert geht gegen ±∞\n\n### Regel von L'Hôpital\nBei 0/0 oder ∞/∞:\n> lim f(x)/g(x) = lim f'(x)/g'(x)"
     },
@@ -490,7 +514,8 @@
         "Statistik Vorlesung 4 'Lageparameter', S1_Vorl_04_Lagepar",
         "Statistik - Lageparameter",
         "Statistik Vorlesung Grundlagen der Wahrscheinlichkeitsrechnung",
-        "Statistik - Wahrscheinlichkeitsrechnung"
+        "Statistik - Wahrscheinlichkeitsrechnung",
+        "Statistik Wahrscheinlichkeitsrechnung"
       ],
       "explanation": "## Verteilungen\n\n### Häufigkeitsverteilung\nTabelle mit Merkmalsausprägungen und Häufigkeiten.\n\n### Grafische Darstellung\n- **Histogramm**: Säulendiagramm (kategorial/intervallskaliert)\n- **Kreisdiagramm**: Anteile (nominal)\n- **Stabdiagramm**: diskret\n\n### Kumulierte Häufigkeit\nF(x) = Anzahl der Werte ≤ x."
     },
@@ -514,7 +539,10 @@
       "filter": [
         "Statistik Kap. 5",
         "Statistik Vorlesung 5 'Streuungsmaße', S1_Vorl_05_Streu",
-        "Statistik - Korrelationsanalyse"
+        "Statistik - Korrelationsanalyse",
+        "Statistik Kap. 7",
+        "Statistik Intervallschätzung",
+        "Statistik Regressionsanalyse"
       ],
       "explanation": "## Streuungsmaße (Dispersion)\n\n### Spannweite (Range)\n> R = max − min\n\n### Varianz\nDurchschnittliche quadratische Abweichung vom Mittelwert:\n\n> σ² = (1/n) · Σ(x_i − x̄)²  (Population)\n> s² = (1/(n-1)) · Σ(x_i − x̄)²  (Stichprobe, korrigiert)\n\n### Standardabweichung\n> σ = √σ²  bzw.  s = √s²\n\nSelbe Einheit wie die Daten.\n\n### Interquartilsabstand (IQR)\n> IQR = Q3 − Q1\n\nRobust gegenüber Ausreißern.\n\n### Variationskoeffizient\n> CV = σ / x̄\n\nVergleich von Streuung unterschiedlicher Skalen."
     },
@@ -608,7 +636,8 @@
       "icon": "🛍️",
       "filter": [
         "WPR Foliensatz Kap. 7",
-        "WPR Kaufrecht / Verbraucherschutz"
+        "WPR Kaufrecht / Verbraucherschutz",
+        "WPR Schuldrecht - Kaufrecht"
       ],
       "explanation": "## Kaufvertrag (§ 433 BGB)\n\n### Pflichten\n**Verkäufer**: Übergabe und Übereignung der Sache; verschaffung frei von Sach- und Rechtsmängeln.\n\n**Käufer**: Zahlung des Kaufpreises; Abnahme.\n\n### Gewährleistung (Sachmangel § 434)\n- Falschlieferung\n- Montagemangel\n- Aliud-Lieferung (falsche Sache)\n\n### Rechte des Käufers (§ 437)\n1. **Nacherfüllung** (Reparatur oder Nachlieferung)\n2. **Rücktritt** oder **Minderung**\n3. **Schadensersatz**\n\n### Verjährung\n- **BGB**: 2 Jahre ab Ablieferung (§ 438)\n- **Verbrauchsgüterkauf**: 2 Jahre, zwingend\n\n### Eigentumsvorbehalt\nVerkäufer bleibt Eigentümer bis vollständiger Zahlung."
     },
@@ -629,7 +658,8 @@
       "filter": [
         "WPR Foliensatz – Beweis",
         "WPR Foliensatz – Fallbeispiel",
-        "WPR Foliensatz – Rechtsgrundsätze"
+        "WPR Foliensatz – Rechtsgrundsätze",
+        "WPR Deliktsrecht - paragraph 830 BGB"
       ],
       "explanation": "## Beweisrecht und Fallbeispiele\n\n### Beweislast\nGrundsatz: **Jeder muss die Tatsachen beweisen, die für ihn günstig sind.**\n\n### Beweismaß\nVollbeweis: hoher Grad an Wahrscheinlichkeit.\n\n### Arten\n- **Beweis unmittelbar**: Zeuge, Urkunde\n- **Beweis mittelbar**: Indizien\n\nHier findest du praktische Fallbeispiele zur Anwendung der WPR-Konzepte."
     }

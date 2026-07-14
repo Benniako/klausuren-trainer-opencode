@@ -1387,6 +1387,304 @@
       "s": "Kartelle schränken den Wettbewerb ein und sind nach § 1 GWB grundsätzlich verboten.",
       "src": "Folienskript Chwallek Kap. 3.3",
       "acceptable": []
+    },
+    {
+      "q": "Anhand des BIP-Diagramms: Erkläre die drei Berechnungswege des Bruttoinlandsprodukts (BIP) und ihre Komponenten.",
+      "o": [
+        "Verbrauchermethode: BIP = C + I + G + (X-M). C = privater Konsum, I = Investitionen, G = Staatsausgaben, X-M = NettExporte.",
+        "Produktionsmethode: BIP = Summe aller Wertschöpfung in allen Branchen minus Vorleistung.",
+        "Einkommensmethode: BIP = Summe aller Löhne, Gewinne, Zinsen und Mieten.",
+        "Alle drei Wege (Verbraucher, Produktion, Einkommen) ergeben das gleiche BIP"
+      ],
+      "c": 3,
+      "s": "Das BIP kann auf drei Wegen berechnet werden: (1) Verbrauchermethode: C+I+G+(X-M), (2) Produktionsmethode: Summe der Wertschöpfung, (3) Einkommensmethode: Summe aller Faktoreinkommen. Alle drei Wege liefern dasselbe Ergebnis (theoretisch).",
+      "src": "BWL Grundlagen: Volkswirtschaftliche Gesamtrechnung",
+      "p": 2,
+      "d": "bruttoinlandsprodukt"
+    },
+    {
+      "q": "Erkläre anhand des Wirtschaftskreislauf-Diagramms den Zusammenhang zwischen Haushalten und Unternehmen auf den Güter- und Faktormärkten. Welche Ströme sind real und welche monetär?",
+      "o": [
+        "Auf dem Gütermarkt: Haushalte kaufen Konsumgüter (Geldstrom), Unternehmen liefern Güter (Realstrom). Auf dem Faktormarkt: Haushalte bieten Arbeit/Kapital (Realstrom), Unternehmen zahlen Einkommen (Geldstrom).",
+        "Gütermarkt und Faktormarkt sind identisch, da Unternehmen und Haushalte dieselben Güter handeln.",
+        "Nur Geldströme existieren, Realströme sind theoretische Konstrukte.",
+        "Der Staat kontrolliert alle Ströme und setzt die Preise fest."
+      ],
+      "c": 0,
+      "s": "Im Wirtschaftskreislauf fließen auf dem Gütermarkt Konsumgüter von Unternehmen zu Haushalten (Realstrom) und Konsumausgaben von Haushalten zu Unternehmen (Geldstrom). Auf dem Faktormarkt fließen Produktionsfaktoren (Arbeit, Kapital) von Haushalten zu Unternehmen und Faktoreinkommen in umgekehrter Richtung.",
+      "src": "BWL Grundlagen: Wirtschaftskreislauf",
+      "p": 2,
+      "d": "wirtschaftskreislauf"
+    },
+    {
+      "q": "Welcher Bestimmungsfaktor nach Gutenberg kennzeichnet das erwerbswirtschaftliche Prinzip von Betrieben im marktwirtschaftlichen System?",
+      "o": [
+        "Das Prinzip des finanziellen Gleichgewichts",
+        "Das Gewinnmaximierungsprinzip",
+        "Das Autonomieprinzip",
+        "Das Prinzip des Gemeineigentums"
+      ],
+      "c": 1,
+      "s": "Das erwerbswirtschaftliche Prinzip beschreibt das Streben nach Gewinnmaximierung.",
+      "src": "Folienskript Chwallek Kap. 1.2"
+    },
+    {
+      "q": "Welche Phase folgt im idealtypischen Lebenszyklus eines Unternehmens direkt auf die Gründungsphase?",
+      "o": [
+        "Reifephase",
+        "Wachstumsphase",
+        "Sättigungsphase",
+        "Schrumpfungsphase"
+      ],
+      "c": 1,
+      "s": "Auf die Gründung folgt die Wachstumsphase.",
+      "src": "Folienskript Chwallek Kap. 1.2"
+    },
+    {
+      "q": "Was unterscheidet Betriebe in einer Zentralverwaltungswirtschaft wesentlich von Betrieben in einer Marktwirtschaft nach Gutenberg?",
+      "o": [
+        "Die Pflicht zur Buchführung",
+        "Das Fehlen des Autonomieprinzips und das Planerfüllungsprinzip",
+        "Die ausschließliche Nutzung von Sachgütern",
+        "Das ökonomische Prinzip"
+      ],
+      "c": 1,
+      "s": "In einer Zentralverwaltungswirtschaft gilt das Planerfüllungsprinzip und die Betriebe unterliegen staatlicher Lenkung (keine Autonomie).",
+      "src": "Folienskript Chwallek Kap. 1.2"
+    },
+    {
+      "q": "Was ist ein 'Betrieb' im betriebswirtschaftlichen Sinne?",
+      "o": [
+        "Jede rechtliche Einheit (juristische Person)",
+        "Eine planvoll organisierte Wirtschaftseinheit zur Bedarfsdeckung",
+        "Ein Gebäude, in dem produziert wird",
+        "Eine reine Verkaufsstelle"
+      ],
+      "c": 1,
+      "s": "Ein Betrieb ist eine planvoll organisierte Wirtschaftseinheit, die Sachgüter und Dienstleistungen zur Bedarfsdeckung herstellt und absetzt.",
+      "src": "Folienskript Chwallek Kap. 1.2"
+    },
+    {
+      "q": "Welcher der folgenden Faktoren ist KEIN elementarer Produktionsfaktor nach Gutenberg?",
+      "o": [
+        "Objektbezogene Arbeit",
+        "Betriebsmittel",
+        "Werkstoffe",
+        "Geschäftsleitung (dispositiver Faktor)"
+      ],
+      "c": 3,
+      "s": "Die Geschäftsleitung ist der dispositive (leitende) Faktor, kein elementarer Faktor.",
+      "src": "Folienskript Chwallek Kap. 1.2"
+    },
+    {
+      "q": "Nach welcher Entscheidungsregel unter Unsicherheit wählt ein Entscheider die Alternative mit dem besten Ergebnis im absolut ungünstigsten Fall (pessimistische Sicht)?",
+      "o": [
+        "Maximax-Regel",
+        "Maximin-Regel (Wald-Regel)",
+        "Laplace-Regel",
+        "Savage-Niehaus-Regel"
+      ],
+      "c": 1,
+      "s": "Die Maximin-Regel wählt das Parameter-Minimum (Sicherheit vor Risiko).",
+      "src": "Folienskript Chwallek Kap. 2.5"
+    },
+    {
+      "q": "Welche Annahme trifft die Laplace-Regel zur Entscheidungsfindung unter Unsicherheit?",
+      "o": [
+        "Der Entscheider ist extrem optimistisch.",
+        "Alle Umweltzustände treten mit der gleichen Wahrscheinlichkeit ein.",
+        "Es wird die Alternative mit dem geringsten Bedauern gewählt.",
+        "Nur der schlechteste Umweltzustand wird betrachtet."
+      ],
+      "c": 1,
+      "s": "Die Laplace-Regel unterstellt eine Gleichverteilung aller möglichen Umweltzustände.",
+      "src": "Folienskript Chwallek Kap. 2.5"
+    },
+    {
+      "q": "Welcher Grundsatz besagt, dass die Erstellung betrieblicher Leistungen wertmäßig über dem Einsatz der Ressourcen liegen soll?",
+      "o": [
+        "Das Wertschöpfungsprinzip",
+        "Das Liquiditätsprinzip",
+        "Das Publizitätsprinzip",
+        "Das Haftungsprinzip"
+      ],
+      "c": 0,
+      "s": "Die Wertschöpfung drückt den geschaffenen Mehrwert über die eingesetzten Vorleistungen aus.",
+      "src": "Folienskript Chwallek Kap. 2.3"
+    },
+    {
+      "q": "Welche der folgenden Unternehmensziele stehen in einem Zielkonflikt zueinander?",
+      "o": [
+        "Gewinnmaximierung und Kostensenkung",
+        "Umsatzsteigerung und Markterschließung",
+        "Steigerung der Dividende und Erhöhung der Mitarbeiterzufriedenheit",
+        "Qualitätsverbesserung und Senkung der Fehlerquote"
+      ],
+      "c": 2,
+      "s": "Höhere Dividende (Eigentümerinteresse) und höhere Gehälter/Zufriedenheit (Mitarbeiterinteresse) stehen oft in einem Zielkonflikt.",
+      "src": "Folienskript Chwallek Kap. 2.3"
+    },
+    {
+      "q": "Wenn zwei Unternehmensziele sich gegenseitig unterstützen (z.B. Senkung von Ausschuss und Erhöhung des Gewinns), wie nennt man diese Zielbeziehung?",
+      "o": [
+        "Komplementäre Ziele",
+        "Konkurrierende Ziele",
+        "Indifferente Ziele",
+        "Antagonistischer Widerspruch"
+      ],
+      "c": 0,
+      "s": "Komplementäre Ziele unterstützen einander.",
+      "src": "Folienskript Chwallek Kap. 2.3"
+    },
+    {
+      "q": "Ein Unternehmen plant eine Investition mit Anschaffungskosten von 100.000 € am Zeitpunkt t=0. In den Perioden t=1 und t=2 werden Netto-Rückflüsse (Cashflows) von jeweils 60.000 € erwartet. Der Kalkulationszinssatz beträgt 10 % p.a. Wie hoch ist der Kapitalwert (NPV) dieser Investition und ist sie vorteilhaft?",
+      "o": [
+        "-10.000 €; die Investition ist unvorteilhaft",
+        "4.132,23 €; die Investition ist vorteilhaft",
+        "20.000,00 €; die Investition ist vorteilhaft",
+        "-5.123,97 €; die Investition ist unvorteilhaft"
+      ],
+      "c": 1,
+      "s": "Der Kapitalwert berechnet sich als: NPV = -C0 + CF1 / (1+r) + CF2 / (1+r)^2. Hier: NPV = -100.000 + 60.000/1.10 + 60.000/1.21 = -100.000 + 54.545,45 + 49.586,78 = 4.132,23 €. Da der NPV > 0 ist, erhöht die Investition den Vermögenswert und ist vorteilhaft.",
+      "src": "BWL Investitionsrechnung"
+    },
+    {
+      "q": "Die Gesamtkapitalrentabilität (GKR) eines Unternehmens beträgt 8 % bei einem Zinssatz für Fremdkapital von 5 % p.a. Wie verändert sich die Eigenkapitalrentabilität (EKR), wenn der Verschuldungsgrad (FK/EK) von 1 auf 2 erhöht wird (unter Annahme eines konstanten Fremdkapitalzinssatzes)?",
+      "o": [
+        "Die EKR steigt von 11 % auf 14 %",
+        "Die EKR steigt von 13 % auf 16 %",
+        "Die EKR bleibt unverändert bei 8 %",
+        "Die EKR sinkt von 11 % auf 8 %"
+      ],
+      "c": 0,
+      "s": "Nach der Leverage-Formel gilt: EKR = GKR + (GKR - i) * (FK/EK). Bei einem Verschuldungsgrad von 1: EKR = 8 % + (8 % - 5 %) * 1 = 11 %. Bei einem Verschuldungsgrad von 2: EKR = 8 % + (8 % - 5 %) * 2 = 14 %. Dies zeigt den positiven Hebeleffekt (Leverage-Effekt) der Verschuldung, da die GKR über dem FK-Zins liegt.",
+      "src": "BWL Finanzierung"
+    },
+    {
+      "q": "Wenn ein Unternehmen seine Umsatzrentabilität von 5 % auf 6 % steigert und gleichzeitig der Kapitalumschlag von 2,0 auf 1,8 sinkt, wie verändert sich der Return on Investment (ROI) im DuPont-System?",
+      "o": [
+        "Der ROI steigt von 10,0 % auf 10,8 %",
+        "Der ROI sinkt von 10,0 % auf 9,0 %",
+        "Der ROI steigt von 5,0 % auf 6,0 %",
+        "Der ROI bleibt konstant bei 10,0 %"
+      ],
+      "c": 0,
+      "s": "Der ROI im DuPont-System berechnet sich als Produkt aus Umsatzrentabilität und Kapitalumschlag. Vorher: 5 % * 2,0 = 10 %. Nachher: 6 % * 1,8 = 10,8 %. Der ROI erhöht sich somit trotz des gesunkenen Kapitalumschlags aufgrund des starken Anstiegs der Umsatzrentabilität.",
+      "src": "BWL Controlling"
+    },
+    {
+      "q": "Welche zwei der folgenden Posten gehören auf die Aktivseite der Bilanz? (2-von-4 richtig)",
+      "o": [
+        "Kasse/Bank",
+        "Eigenkapital",
+        "Forderungen aus L+L",
+        "Verbindlichkeiten"
+      ],
+      "c": [
+        0,
+        2
+      ],
+      "type": "ma-x",
+      "exactCount": 2,
+      "s": "Kasse/Bank und Forderungen aus L+L sind AKTIVA (Umlaufvermögen). Eigenkapital und Verbindlichkeiten sind PASSIVA.",
+      "src": "Buchführung - Bilanzstruktur, Kap 2",
+      "points": 3
+    },
+    {
+      "q": "Ein Unternehmen kauft Büromaterial für €2.000 bar. Wie lautet der korrekte Buchungssatz?",
+      "o": [
+        "Büromaterial an Kasse",
+        "Kasse an Büromaterial",
+        "Aufwand an Bank",
+        "Wareneingang an Kasse"
+      ],
+      "c": 0,
+      "type": "mc",
+      "s": "Soll: Büromaterial (Aufwand nimmt zu) / Haben: Kasse (Geldbestand nimmt ab). Buchungssatz: Büromaterial an Kasse.",
+      "src": "Buchführung - Buchungssätze, Kap 3",
+      "points": 2
+    },
+    {
+      "q": "Ordnen Sie die Buchungsschritte beim Kauf auf Ziel in die richtige Reihenfolge!",
+      "o": [
+        "Wareneingang buchen (Wareneingang an Verbindlichkeiten)",
+        "Vorsteuer buchen (Vorsteuer an Verbindlichkeiten)",
+        "Rechnung bezahlen (Verbindlichkeiten an Bank)",
+        "Abschreibung buchen"
+      ],
+      "correctOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "type": "sort",
+      "s": "1) Wareneingang buchen (Soll: Wareneingang, Haben: Verbindlichkeiten). 2) Vorsteuer separat buchen (Soll: Vorsteuer, Haben: Vbl). 3) Bei Zahlung: Verbindlichkeiten an Bank. 4) Abschreibung ist Folge, kein Teil des Kaufvorgangs.",
+      "src": "Buchführung - Buchungskreislauf, Kap 4",
+      "points": 4
+    },
+    {
+      "q": "Ein Unternehmen verkauft Waren auf Ziel für €10.000 netto + 19% USt. Welcher der folgenden Konten wird NICHT angesprochen?",
+      "o": [
+        "Umsatzerlöse",
+        "Wareneingang (Bestand)",
+        "Forderungen aus L+L",
+        "Umsatzsteuer"
+      ],
+      "c": 1,
+      "type": "mc",
+      "s": "Angesprochen werden: Umsatzerlöse (Haben), Forderungen aus L+L (Soll, 11.900€), USt (Haben, 1.900€). Wareneingang betrifft nur den Einkauf, nicht den Verkauf.",
+      "src": "Buchführung - Umsatzsteuer, Kap 5",
+      "points": 2
+    },
+    {
+      "q": "Ein Unternehmen hat Fixkosten von €50.000 und variable Kosten von €30/Stück. Der Verkaufspreis beträgt €50/Stück. Berechnen Sie die Break-Even-Menge.",
+      "o": [],
+      "c": "2500",
+      "acceptable": [
+        "2.500",
+        "2500,00",
+        "2.500 Stück",
+        "2500 Stk"
+      ],
+      "type": "calc",
+      "tolerance": 5,
+      "s": "BEP = Fixkosten / (Preis - var. Kosten) = 50.000 / (50 - 30) = 50.000 / 20 = 2.500 Stück.",
+      "src": "Kostenrechnung - Break-Even-Analyse, Kap 6",
+      "points": 3
+    },
+    {
+      "q": "Welche zwei der folgenden Aussagen zum ROI (Return on Investment) sind KORREKT? (2-von-4)",
+      "o": [
+        "ROI = Gewinn / Investiertes Kapital",
+        "Ein ROI von 15% bedeutet, das Projekt ist unrentabel",
+        "ROI berücksichtigt den Zeitwert des Geldes",
+        "ROI kann durch Umsatzsteigerung verbessert werden"
+      ],
+      "c": [
+        0,
+        3
+      ],
+      "type": "ma-x",
+      "exactCount": 2,
+      "s": "ROI = Gewinn / Investiertes Kapital. Ein ROI > Kapitalkostensatz ist rentabel. ROI berücksichtigt NICHT den Zeitwert (das macht die Kapitalwertmethode). ROI kann durch Umsatzsteigerung (höherer Gewinn) verbessert werden.",
+      "src": "Investitionsrechnung - ROI, Kap 7",
+      "points": 3
+    },
+    {
+      "q": "Ein Unternehmen investiert €100.000 in eine Maschine (ND 5 Jahre, linear). Wie hoch ist die jährliche Abschreibung?",
+      "o": [],
+      "c": "20000",
+      "acceptable": [
+        "€20.000",
+        "20.000",
+        "20.000 €"
+      ],
+      "type": "calc",
+      "tolerance": 0,
+      "s": "Lineare Abschreibung = Anschaffungswert / Nutzungsdauer = 100.000 / 5 = €20.000 pro Jahr.",
+      "src": "Kostenrechnung - Abschreibung, Kap 8",
+      "points": 2
     }
   ],
   "bwl2": [
@@ -3267,6 +3565,390 @@
       "s": "Rückstellungen gehören zum Fremdkapital und dienen dem periodengerechten Aufwandsausweis.",
       "src": "Vorlesung Rückstellungen, Buchführung Kap. 8",
       "acceptable": []
+    },
+    {
+      "q": "Welcher Zweck erfüllt der Jahresabschluss?",
+      "o": [
+        "Information der Konkurrenz über Strategien",
+        "Information der Unternehmensführung + Bemessung von Steuer/Ausschüttungen",
+        "Nur materielle Vermögensgegenstände",
+        "Ersetzt die Inventur"
+      ],
+      "c": 1,
+      "s": "Jahresabschluss: Informationsfunktion (Führung über Erfolg/Finanzlage) und Bemessungsfunktion (Steuern, Anteilseigner). Grundlage: Inventur und Bilanz.",
+      "src": "Foliensatz BUF Kap. 1-3, Zweck Jahresabschluss"
+    },
+    {
+      "q": "Was zeigt die Bilanz?",
+      "o": [
+        "Aktivseite: Kapital, Passivseite: Vermögen",
+        "Aktivseite: Vermögen, Passivseite: Kapital (Eigen + Fremd)",
+        "Nur Erträge/Aufwendungen",
+        "Nur flüssige Mittel"
+      ],
+      "c": 1,
+      "s": "Aktiv = Vermögen (Mittelverwendung), Passiv = Kapital (Mittelherkunft). Anlage- + Umlaufvermögen = Eigenkapital + Fremdkapital.",
+      "src": "Foliensatz BUF Kap. 4, Bilanzaufbau"
+    },
+    {
+      "q": "Welche Position gehört zum Anlagevermögen?",
+      "o": [
+        "Forderungen an Kunden",
+        "Erworbene Softwarelizenzen und Geschäftsausstattung",
+        "Spekulative Wertpapiere",
+        "Handelswaren für Weiterverkauf"
+      ],
+      "c": 1,
+      "s": "Anlagevermögen dient dauerhaft dem Geschäftsbetrieb (Software, BGA). Forderungen, spekulative Wertpapiere, Handelswaren = Umlaufvermögen.",
+      "src": "Foliensatz BUF Kap. 4, Anlagevermögen"
+    },
+    {
+      "q": "Was gehört zum Eigenkapital einer GmbH?",
+      "o": [
+        "Rückstellungen",
+        "Rücklagen und Stammeinlagen der Eigentümer",
+        "Langfristige Forderungen",
+        "Verbindlichkeiten aus Lieferungen"
+      ],
+      "c": 1,
+      "s": "Eigenkapital = gezeichnetes Kapital (Stammeinlagen) + Rücklagen. Rückstellungen und Verbindlichkeiten = Fremdkapital. Forderungen = Vermögen.",
+      "src": "Foliensatz BUF Kap. 4, Eigenkapital"
+    },
+    {
+      "q": "Was ist die 'verlegte Inventur'?",
+      "o": [
+        "Beliebig vor- oder zurückverlegbar",
+        "Körperliche Aufnahme innerhalb von 3 Monaten vor/nach dem Stichtag; bei bestimmten Gütern unzulässig",
+        "Nur an Wochenenden",
+        "Nur für Anlagevermögen"
+      ],
+      "c": 1,
+      "s": "Verlegte Inventur: Aufnahme kann innerhalb von 3 Monaten vor/nach Bilanzstichtag verlegt werden. Für leicht verderbliche Ware etc. unzulässig.",
+      "src": "Foliensatz BUF Kap. 4; Beispielklausur, Aufgabe 8"
+    },
+    {
+      "q": "Was gehört zu den flüssigen Mitteln?",
+      "o": [
+        "Nur Kassenbestand",
+        "Kassenbestand, Bankguthaben, Schecks",
+        "Forderungen und Fuhrpark",
+        "Rohstoffe und Grundstücke"
+      ],
+      "c": 1,
+      "s": "Flüssige Mittel = Kasse, Bankguthaben, Schecks. Forderungen und Vorräte sind Umlaufvermögen, aber keine flüssigen Mittel.",
+      "src": "Foliensatz BUF Kap. 4; Beispielklausur, Aufgabe 1"
+    },
+    {
+      "q": "Beim Einkauf von Rohstoffen mit 19% MWSt entsteht:",
+      "o": [
+        "Umsatzsteuer im Soll",
+        "Vorsteuer im Soll und (später) Umsatzsteuer im Haben beim Verkauf",
+        "Nur Aufwand ohne Steuerkonto",
+        "Vorsteuer und Umsatzsteuer beide im Soll"
+      ],
+      "c": 1,
+      "s": "Beim Einkauf: Vorsteuer (Aktivkonto, im Soll). Umsatzsteuer (Passivkonto, im Haben) entsteht erst beim VERKAUF/Ausgangsrechnung.",
+      "src": "Foliensatz BUF Kap. 10.2, Vorsteuer/Umsatzsteuer"
+    },
+    {
+      "q": "Wann entsteht ein Vorsteuerüberhang?",
+      "o": [
+        "Wenn USt > VSt; Verbindlichkeit",
+        "Wenn VSt > USt; Forderung gegenüber Finanzamt",
+        "Nur bei steuerfreien Umsätzen",
+        "Wird direkt mit Eigenkapital verrechnet"
+      ],
+      "c": 1,
+      "s": "Überwiegt die Vorsteuer, schuldet das Finanzamt dem Unternehmen. Das ist eine Forderung (Aktivposten). Bei USt > VSt: Zahllast (Verbindlichkeit).",
+      "src": "Foliensatz BUF Kap. 10.2; Beispielklausur, Aufgabe 8"
+    },
+    {
+      "q": "Skonto von 2% auf 15.000 € netto. Wie hoch ist die Vorsteuerkorrektur?",
+      "o": [
+        "300 €",
+        "570 €",
+        "57 €",
+        "2.850 €"
+      ],
+      "c": 2,
+      "s": "Skonto = 2% von 15.000 € = 300 € netto. Steuerkorrektur = 19% von 300 € = 57 €. Der steuerpflichtige Warenwert verringert sich um den Skontobetrag.",
+      "src": "Foliensatz BUF Kap. 10.2; Beispielklausur, Aufgabe 2"
+    },
+    {
+      "q": "Welche Kontonummern gelten im Standard-Kontenplan für Vorsteuer/Umsatzsteuer?",
+      "o": [
+        "Vorsteuer 2600, Umsatzsteuer 4800",
+        "Vorsteuer 4800, Umsatzsteuer 2600",
+        "Beide unter 4800",
+        "Vorsteuer 2400, Umsatzsteuer 4400"
+      ],
+      "c": 0,
+      "s": "2600 = Vorsteuer (VOS, Aktivkonto). 4800 = Umsatzsteuer (UMS, Passivkonto). 2400/4400 sind Forderungen/Verbindlichkeiten.",
+      "src": "Foliensatz BUF; Kontenplan Klausur"
+    },
+    {
+      "q": "Welche Umsatzsteuersätze gelten in Deutschland?",
+      "o": [
+        "19% regulär, 7% ermäßigt",
+        "16% regulär, 5% ermäßigt",
+        "20% regulär, 10% ermäßigt",
+        "19% regulär, 0% ermäßigt"
+      ],
+      "c": 0,
+      "s": "Regulärer Steuersatz 19%, ermäßigter 7% (z.B. Lebensmittel, Bücher). Beide können in Klausuraufgaben relevant sein.",
+      "src": "Foliensatz BUF Kap. 10.2, Steuersätze"
+    },
+    {
+      "q": "Produktionsanlage für 30.000 € netto + 19% MWSt auf Ziel. Wie wird gebucht?",
+      "o": [
+        "Anlage 30.000 €, Vorsteuer 5.700 €",
+        "Anlage 35.700 €, Vorsteuer 5.700 €",
+        "Anlage 30.000 €, Vorsteuer 0 €",
+        "Anlage 35.700 €, Vorsteuer 0 €"
+      ],
+      "c": 0,
+      "s": "Anlage wird netto (30.000 €) aktiviert, Vorsteuer (19% von 30.000 = 5.700 €) ist separater Aktivposten. Zu zahlen: 35.700 €.",
+      "src": "Foliensatz BUF Kap. 10.2; Beispielklausur, Aufgabe 2"
+    },
+    {
+      "q": "Bei welchen Rechtsformen wird ein Privatkonto geführt?",
+      "o": [
+        "Bei allen, auch GmbH und AG",
+        "Nur bei Personenunternehmen (Einzelunternehmen, Personengesellschaften)",
+        "Nur bei Kapitalgesellschaften",
+        "Nur bei Vereinen"
+      ],
+      "c": 1,
+      "s": "Privatentnahmen/-einlagen gibt es nur bei Personenunternehmen. Kapitalgesellschaften haben keine Privatkonten (Trennung von Rechts- und Vermögenspersönlichkeit).",
+      "src": "Foliensatz BUF Kap. 12-13, Privatkonto"
+    },
+    {
+      "q": "Einzelunternehmer entnimmt 400 € aus der Kasse. Buchungssatz?",
+      "o": [
+        "Soll Kasse / Haben Priv",
+        "Soll Priv / Haben Kasse",
+        "Soll Priv / Haben Eigenkapital",
+        "Soll Kasse / Haben Eigenkapital"
+      ],
+      "c": 1,
+      "s": "Entnahmen stehen im SOLL des Privatkontos, Kasse wird im HABEN gemindert. Buchungssatz: Priv (Soll) an Kasse (Haben).",
+      "src": "Foliensatz BUF Kap. 12-13; Beispielklausur, Aufgabe 3"
+    },
+    {
+      "q": "Überweisung von 10.000 € privater Ersparnisse auf Betriebsbankkonto. Buchungssatz?",
+      "o": [
+        "Soll Bank / Haben Priv",
+        "Soll Priv / Haben Bank",
+        "Soll Bank / Haben Eigenkapital",
+        "Soll Eigenkapital / Haben Bank"
+      ],
+      "c": 0,
+      "s": "Einlagen stehen im HABEN des Privatkontos. Bank wird im SOLL erhöht: Bank (Soll) an Priv (Haben).",
+      "src": "Foliensatz BUF Kap. 12-13; Beispielklausur, Aufgabe 3"
+    },
+    {
+      "q": "Jahresabschluss Privatkonto: Entnahmen (Soll) > Einlagen (Haben). Wie wird abgeschlossen?",
+      "o": [
+        "Soll GuV / Haben Priv",
+        "Soll Priv / Haben GuV",
+        "Soll Eigenkapital / Haben Priv",
+        "Soll Priv / Haben Eigenkapital"
+      ],
+      "c": 2,
+      "s": "Bei Sollüberschuss (mehr Entnahmen als Einlagen) mindert das Eigenkapital. Abschluss: Eigenkapital (Soll) an Priv (Haben).",
+      "src": "Foliensatz BUF Kap. 12-13; Beispielklausur, Aufgabe 3"
+    },
+    {
+      "q": "GuV-Konto zeigt Habenüberschuss (Erlöse > Aufwendungen = Gewinn). Abschluss?",
+      "o": [
+        "Soll Eigenkapital / Haben GuV",
+        "Soll GuV / Haben Eigenkapital",
+        "Soll GuV / Haben Priv",
+        "Soll Bank / Haben GuV"
+      ],
+      "c": 1,
+      "s": "Habenüberschuss im GuV = Gewinn, der das Eigenkapital ERHÖHT. Abschluss: GuV (Soll) an Eigenkapital (Haben).",
+      "src": "Foliensatz BUF Kap. 12-13; Beispielklausur, Aufgabe 3"
+    },
+    {
+      "q": "GuV: 470.000 € Soll, 525.000 € Haben. Wie hoch ist der Gewinn?",
+      "o": [
+        "Verlust 55.000 €",
+        "Gewinn 55.000 €",
+        "Gewinn 5.000 €",
+        "Gewinn 0 €"
+      ],
+      "c": 1,
+      "s": "Habenüberschuss = 525.000 - 470.000 = 55.000 € = Gewinn. GuV (Soll) an Eigenkapital (Haben) 55.000 €.",
+      "src": "Foliensatz BUF Kap. 12-13; Beispielklausur, Aufgabe 3"
+    },
+    {
+      "q": "Auf welches übergeordnete Konto wird der Saldo des Gewinn- und Verlustkontos (GuV) am Jahresende abgeschlossen?",
+      "o": [
+        "Bankkonto",
+        "Eigenkapitalkonto",
+        "Schlussbilanzkonto (SBK)",
+        "Privatkonto"
+      ],
+      "c": 1,
+      "s": "Der Erfolg (Gewinn oder Verlust) verändert das Eigenkapital des Unternehmens direkt und wird auf das Eigenkapitalkonto abgeschlossen.",
+      "src": "Foliensatz BUF Kap. 8-9"
+    },
+    {
+      "q": "Wie werden Aufwendungen auf den Erfolgskonten erfasst?",
+      "o": [
+        "Immer im Soll",
+        "Immer im Haben",
+        "Wahlweise im Soll oder Haben",
+        "Nur am Jahresende als Sammelbuchung"
+      ],
+      "c": 0,
+      "s": "Aufwendungen mindern das Eigenkapital und werden daher immer im Soll des jeweiligen Aufwandskontos gebucht.",
+      "src": "Foliensatz BUF Kap. 8-9"
+    },
+    {
+      "q": "Welchen Charakter hat die Umsatzsteuer (USt) beim Verkauf von Waren aus Sicht des buchenden Unternehmens?",
+      "o": [
+        "Forderung gegenüber dem Finanzamt",
+        "Verbindlichkeit gegenüber dem Finanzamt",
+        "Sofortiger betrieblicher Aufwand",
+        "Ertragserhöhendes Element"
+      ],
+      "c": 1,
+      "s": "Die eingenommene Umsatzsteuer ist eine Verbindlichkeit gegenüber dem Finanzamt und wird auf der Passivseite der Bilanz ausgewiesen.",
+      "src": "Foliensatz BUF Kap. 10.2"
+    },
+    {
+      "q": "Wann darf ein Unternehmen die gezahlte Vorsteuer (VSt) geltend machen?",
+      "o": [
+        "Nur wenn das Unternehmen keine Gewinne macht",
+        "Beim Einkauf von Waren oder Dienstleistungen von anderen umsatzsteuerpflichtigen Unternehmen",
+        "Nur am Jahresende bei der Steuererklärung",
+        "Beim privaten Einkauf des Inhabers"
+      ],
+      "c": 1,
+      "s": "Unternehmen sind vorsteuerabzugsberechtigt für betriebliche Einkäufe von anderen umsatzsteuerpflichtigen Unternehmen.",
+      "src": "Foliensatz BUF Kap. 10.2"
+    },
+    {
+      "q": "Über welches Konto wird das Privatkonto eines Einzelunternehmers am Ende des Geschäftsjahres abgeschlossen?",
+      "o": [
+        "Gewinn- und Verlustkonto (GuV)",
+        "Eigenkapitalkonto",
+        "Schlussbilanzkonto (SBK)",
+        "Kasse"
+      ],
+      "c": 1,
+      "s": "Das Privatkonto ist ein Unterkonto des Eigenkapitalkontos und wird direkt über dieses abgeschlossen.",
+      "src": "Foliensatz BUF Kap. 12-13"
+    },
+    {
+      "q": "Welche Auswirkung hat eine Privatentnahme des Inhabers auf den Gewinn des Unternehmens?",
+      "o": [
+        "Der Gewinn steigt",
+        "Der Gewinn sinkt",
+        "Keine Auswirkung auf den Gewinn, es mindert nur das Eigenkapital",
+        "Der Gewinn verdoppelt sich"
+      ],
+      "c": 2,
+      "s": "Privatentnahmen und -einlagen sind erfolgsneutral. Sie verändern das Eigenkapital, beeinflussen aber nicht die GuV (den Gewinn).",
+      "src": "Foliensatz BUF Kap. 12-13"
+    },
+    {
+      "q": "Wie lautet der Buchungssatz für den Verkauf von fertigen Erzeugnissen auf Ziel?",
+      "o": [
+        "Forderungen an Umsatzerlöse und Umsatzsteuer",
+        "Umsatzerlöse an Forderungen und Umsatzsteuer",
+        "Bank an Umsatzerlöse",
+        "Forderungen an Bank und Umsatzsteuer"
+      ],
+      "c": 0,
+      "s": "Verkauf auf Ziel bedeutet eine Forderung entsteht im Soll, Erlöse und USt im Haben.",
+      "src": "Foliensatz BUF Kap. 16"
+    },
+    {
+      "q": "Was versteht man unter einer 'Einzelwertberichtigung' (EWB) auf Forderungen?",
+      "o": [
+        "Die pauschale Kürzung aller Forderungen um 5%",
+        "Die Bewertung des konkreten Ausfallrisikos einer einzelnen, bestimmten Forderung",
+        "Das Abschreiben des gesamten Forderungsbestands",
+        "Die Erhöhung von Forderungen wegen Zinsansprüchen"
+      ],
+      "c": 1,
+      "s": "Eine EWB bewertet eine konkrete, zweifelhafte Forderung einzeln nach dem Grad der Wahrscheinlichkeit des Ausfalls.",
+      "src": "Foliensatz BUF Kap. 16"
+    },
+    {
+      "q": "Wie wird eine uneinbringliche Forderung (sicherer Ausfall) gebucht?",
+      "o": [
+        "Abschreibung auf Forderungen und Umsatzsteuerkorrektur an Forderungen",
+        "Forderungen an Abschreibungen",
+        "Gewinn an Forderungen",
+        "Privat an Forderungen"
+      ],
+      "c": 0,
+      "s": "Bei Uneinbringlichkeit muss die Forderung komplett abgeschrieben und auch die abgeführte Umsatzsteuer korrigiert werden.",
+      "src": "Foliensatz BUF Kap. 16"
+    },
+    {
+      "q": "Welcher Wertansatz gilt für Forderungen nach dem strengen Niederstwertprinzip am Bilanzstichtag?",
+      "o": [
+        "Der Nominalwert (Nennwert) abzüglich erkennbarer Wertminderungen",
+        "Der Anschaffungswert plus Zinsansprüche",
+        "Der geschätzte Marktwert der Forderung",
+        "Ein fiktiver Wert"
+      ],
+      "c": 0,
+      "s": "Forderungen müssen nach dem Niederstwertprinzip am Bilanzstichtag zum Nominalwert abzüglich aller erkennbaren Risiken (Wertberichtigungen) bewertet werden.",
+      "src": "Foliensatz BUF Kap. 16"
+    },
+    {
+      "q": "Was ist der Unterschied zwischen einem Rabatt und einem Skonto im Absatzbereich?",
+      "o": [
+        "Skonto wird sofort bei Rechnungsstellung abgezogen, Rabatt bei schneller Zahlung",
+        "Rabatt wird direkt vom Listenpreis abgezogen, Skonto gewährt einen Nachlass bei Zahlung innerhalb einer Frist",
+        "Es gibt keinen Unterschied",
+        "Skonto erhöht den Preis, Rabatt mindert ihn"
+      ],
+      "c": 1,
+      "s": "Rabatt wird bei Kauf direkt abgezogen, Skonto ist eine nachträgliche Preisminderung für schnelle Zahlung.",
+      "src": "Foliensatz BUF Kap. 16"
+    },
+    {
+      "q": "Ein Unternehmen hat folgenden Lagerbestand für einen Rohstoff: Anfangsbestand 100 Stk. zu je 10 €. Zukauf 1: 150 Stk. zu je 12 €. Zukauf 2: 50 Stk. zu je 15 €. Es werden 120 Stk. verbraucht. Wie hoch ist der verbleibende Endbestand (180 Stk.) bewertet nach dem FIFO-Verfahren?",
+      "o": [
+        "2.310 €",
+        "2.100 €",
+        "2.550 €",
+        "1.980 €"
+      ],
+      "c": 0,
+      "s": "Die 180 verbleibenden Einheiten unter FIFO sind die am spätesten beschafften Einheiten. Diese setzen sich zusammen aus: 50 Einheiten aus Zukauf 2 (50 * 15 € = 750 €) und 130 Einheiten aus Zukauf 1 (130 * 12 € = 1.560 €). Der bewertete Endbestand beträgt somit: 750 € + 1.560 € = 2.310 €.",
+      "src": "Buchführung Vorratsbewertung"
+    },
+    {
+      "q": "Ein Unternehmen überweist am 01.11.2026 die Miete für die Büroräume im Voraus für 6 Monate (Nov 2026 bis April 2027) in Höhe von insgesamt 12.000 €. Welche Buchung ist zum Abschlussstichtag am 31.12.2026 für den Jahresabschluss 2026 vorzunehmen, wenn im November die gesamte Überweisung als Mietaufwand gebucht wurde?",
+      "o": [
+        "Aktive Rechnungsabgrenzung (ARAP) an Mietaufwand 8.000 €",
+        "Mietaufwand an Passive Rechnungsabgrenzung (PRAP) 4.000 €",
+        "Mietaufwand an Sonstige Verbindlichkeiten 8.000 €",
+        "Aktive Rechnungsabgrenzung (ARAP) an Mietaufwand 4.000 €"
+      ],
+      "c": 0,
+      "s": "Der Gesamtaufwand beträgt 12.000 € für 6 Monate, also 2.000 € pro Monat. Auf das Geschäftsjahr 2026 entfallen 2 Monate (Nov, Dez) = 4.000 €. Auf das Folgejahr 2027 entfallen 4 Monate (Jan bis Apr) = 8.000 €. Da der volle Betrag im Voraus gezahlt und als Aufwand gebucht wurde, müssen 8.000 € als Aktiver Rechnungsabgrenzungsposten (ARAP) abgegrenzt werden, um den Aufwand in 2026 zu reduzieren: Buchung 'ARAP an Mietaufwand 8.000 €'.",
+      "src": "Buchführung Rechnungsabgrenzung"
+    },
+    {
+      "q": "Eine Maschine (historische Anschaffungskosten: 50.000 €, Buchwert zu Jahresbeginn: 10.000 €) wird am 01.07. für 12.000 € netto bar verkauft. Die reguläre jährliche lineare Abschreibung beträgt 4.000 € pro Jahr. Wie hoch ist der im Geschäftsjahr realisierte Gewinn oder Verlust aus dem Anlagenabgang (unter Berücksichtigung der zeitanteiligen Abschreibung)?",
+      "o": [
+        "Gewinn aus Anlagenabgang von 4.000 €",
+        "Gewinn aus Anlagenabgang von 2.000 €",
+        "Verlust aus Anlagenabgang von 2.000 €",
+        "Gewinn aus Anlagenabgang von 12.000 €"
+      ],
+      "c": 0,
+      "s": "Zunächst ist die zeitanteilige Abschreibung bis zum Verkaufszeitpunkt (01.07., d.h. 6 Monate) nachzubuchen: 4.000 € * (6/12) = 2.000 €. Dadurch sinkt der Buchwert der Maschine auf 8.000 € (10.000 € - 2.000 €). Der Nettoverkaufserlös beträgt 12.000 €. Der Gewinn aus dem Abgang ergibt sich als Differenz zwischen Verkaufserlös und Buchwert: 12.000 € - 8.000 € = 4.000 €.",
+      "src": "Buchführung Anlagenabgang"
     }
   ],
   "mawi1": [
@@ -4106,6 +4788,311 @@
       "acceptable": [
         "Lagrange-Multiplikation"
       ]
+    },
+    {
+      "q": "Für B(y) = 60·e^(−1500/y): Wie groß ist lim_{y→∞} B(y) (Sättigungswert)?",
+      "o": [
+        "0",
+        "60",
+        "∞",
+        "1"
+      ],
+      "c": 1,
+      "s": "Für y→∞ geht −1500/y gegen 0, also e^0 = 1 und B(y) → 60·1 = 60. Das ist der Sättigungswert des Butterverbrauchs.",
+      "src": "WiMa 1 Kap. 3 Grenzwerte und Stetigkeit, Folie 15-18"
+    },
+    {
+      "q": "Wie groß ist lim_{y→0+} 60·e^(−1500/y)?",
+      "o": [
+        "60",
+        "+∞",
+        "0",
+        "−∞"
+      ],
+      "c": 2,
+      "s": "Für y→0+ strebt −1500/y gegen −∞; da e^(−∞)=0, ergibt sich der Grenzwert 0. Bei keinem Einkommen wird keine Butter konsumiert.",
+      "src": "WiMa 1 Kap. 3, Folie 15-18"
+    },
+    {
+      "q": "Mit Regel von l'Hospital: lim_{x→2} (3x²+3x−18)/(x−2) = ? (Typ 0/0)",
+      "o": [
+        "0",
+        "9",
+        "15",
+        "nicht auflösbar"
+      ],
+      "c": 2,
+      "s": "Typ 0/0. Ableiten: (6x+3)/1, an x=2: 12+3 = 15. L'Hospital erlaubt das Ableiten von Zähler und Nenner separat.",
+      "src": "WiMa 1 Kap. 3, Folie 22-28; Blatt 9 Loesungen"
+    },
+    {
+      "q": "Bei einer rationalen Funktion im Unendlichen (∞/∞) empfiehlt sich:",
+      "o": [
+        "Die kleinste Potenz ausklammern",
+        "Die größte Potenz im Zähler und Nenner ausklammern, dann kürzen",
+        "Sofort l'Hospital anwenden",
+        "Zähler gleich null setzen"
+      ],
+      "c": 1,
+      "s": "Bei ∞/∞ kürzt man die höchste Potenz; bei 0/0 (x→0) die kleinste Potenz. So lässt sich der Grenzwert direkt ablesen.",
+      "src": "WiMa 1 Kap. 3, Folie 20-25"
+    },
+    {
+      "q": "Die Funktion f(x) = 1/x hat an x₀ = 0 eine Polstelle. Was stimmt?",
+      "o": [
+        "lim_{x→0+} f(x) = 0",
+        "lim_{x→0+} = +∞ und lim_{x→0−} = −∞; Grenzwert existiert nicht",
+        "Grenzwert existiert und ist 1",
+        "f ist bei x=0 stetig"
+      ],
+      "c": 1,
+      "s": "Von rechts → +∞, von links → −∞. Da links- und rechtseitiger Grenzwert verschieden sind, existiert der zweiseitige Grenzwert nicht. y-Achse ist senkrechte Asymptote.",
+      "src": "WiMa 1 Kap. 3, Folie 18-22"
+    },
+    {
+      "q": "Welche Aussage zum Verhältnis Stetigkeit und Differenzierbarkeit ist richtig?",
+      "o": [
+        "Jede differenzierbare Funktion ist stetig und umgekehrt",
+        "Stetigkeit ist nötig für Differenzierbarkeit; nicht jede stetige Funktion ist differenzierbar",
+        "Beides völlig unabhängig",
+        "Differenzierbarkeit ist Voraussetzung für Stetigkeit"
+      ],
+      "c": 1,
+      "s": "Stetigkeit ist notwendig für Differenzierbarkeit. Die Betragsfunktion f(x)=|x| ist in x=0 stetig, aber NICHT differenzierbar (verschiedene links/rechts Steigungen).",
+      "src": "WiMa 1 Kap. 3, Folie 25-28"
+    },
+    {
+      "q": "Was besagt die Sequenz der harmonischen Zahlen?",
+      "o": [
+        "Convergiert gegen 1",
+        "Divergiert",
+        "Convergiert gegen 0",
+        "Convergiert gegen ∞"
+      ],
+      "c": 1,
+      "s": "Harmonische Zahlen divergieren: 1 + 1/2 + 1/3 + 1/4 + ... → ∞ (langsam).",
+      "src": "MAWI1_1_2_2 - Grenzwerte"
+    },
+    {
+      "q": "Was passiert bei der Sequenz (1+1/n)^n?",
+      "o": [
+        "Divergiert nach ∞",
+        "Convergiert gegen e (Euler-Zahl)",
+        "Convergiert gegen 1",
+        "Oszilliert"
+      ],
+      "c": 1,
+      "s": "lim (1+1/n)^n = e ≈ 2,71828. Fundamentalgrenzwert der Analysis.",
+      "src": "MAWI1_1_2_2 - Grenzwerte"
+    },
+    {
+      "q": "Was ist lim (n^2+n)/(n^2+1)?",
+      "o": [
+        "0",
+        "1",
+        "∞",
+        "2"
+      ],
+      "c": 1,
+      "s": "Höchste Potenz = 2, Koeffizienten 1/1 = 1. Grenzwert = 1.",
+      "src": "MAWI1_1_2_2 - Grenzwerte"
+    },
+    {
+      "q": "Was passiert mit lim sqrt(n+1) − sqrt(n)?",
+      "o": [
+        "→ 0",
+        "→ 1",
+        "→ ∞",
+        "Oszilliert"
+      ],
+      "c": 0,
+      "s": "Rationalisieren: (n+1−n)/(sqrt(n+1)+sqrt(n)) = 1/(sqrt(n+1)+sqrt(n)) → 0.",
+      "src": "MAWI1_1_2_2 - Grenzwerte"
+    },
+    {
+      "q": "Was ist lim ((n+2)/(n+1))^n?",
+      "o": [
+        "e",
+        "1",
+        "∞",
+        "0"
+      ],
+      "c": 0,
+      "s": "Umwandlung: ((n+1+1)/(n+1))^n = (1+1/(n+1))^n → e.",
+      "src": "MAWI1_1_2_2 - Grenzwerte"
+    },
+    {
+      "q": "Was besagt die Dreieck Ungleichung?",
+      "o": [
+        "|a+b| > |a|+|b|",
+        "|a+b| ≤ |a|+|b|",
+        "|a−b| ≥ |a|−|b|",
+        "|a·b| = |a|·|b|"
+      ],
+      "c": 1,
+      "s": "Dreieck Ungleichung: |a+b| ≤ |a|+|b|. Verbindet Betrag und Addition.",
+      "src": "MAWI1_1_2_2 - Grenzwerte"
+    },
+    {
+      "q": "Was ist lim (sqrt(n^2+n) − n)?",
+      "o": [
+        "0",
+        "1/2",
+        "∞",
+        "1"
+      ],
+      "c": 1,
+      "s": "Rationalisieren: n/(sqrt(n^2+n)+n) = 1/(sqrt(1+1/n)+1) → 1/2.",
+      "src": "MAWI1_1_2_2 - Grenzwerte"
+    },
+    {
+      "q": "Was ist lim (1−1/n)^n?",
+      "o": [
+        "e",
+        "1/e",
+        "0",
+        "∞"
+      ],
+      "c": 1,
+      "s": "(1−1/n)^n = ((n−1)/n)^n → 1/e. Verwandter Grenzwert zu (1+1/n)^n.",
+      "src": "MAWI1_1_2_2 - Grenzwerte"
+    },
+    {
+      "q": "Welche Eigenschaft charakterisiert eine quadratische Funktion der Form f(x) = ax² + bx + c, wenn der Koeffizient a negativ ist?",
+      "o": [
+        "Die Parabel ist nach oben geöffnet und besitzt ein Minimum.",
+        "Die Parabel ist nach unten geöffnet und besitzt ein Maximum.",
+        "Die Funktion ist streng monoton steigend.",
+        "Die Funktion hat keine Nullstellen."
+      ],
+      "c": 1,
+      "s": "Bei a < 0 ist die Parabel nach unten geöffnet und hat einen Scheitelpunkt als globales Maximum.",
+      "src": "WiMa 1 Kap. 1.2"
+    },
+    {
+      "q": "Wie verhält sich die e-Funktion f(x) = e^x für x gegen minus unendlich?",
+      "o": [
+        "Sie geht gegen unendlich.",
+        "Sie nähert sich asymptotisch der 0.",
+        "Sie geht gegen minus unendlich.",
+        "Sie nimmt den Wert 1 an."
+      ],
+      "c": 1,
+      "s": "lim (x->-inf) e^x = 0.",
+      "src": "WiMa 1 Kap. 1.2"
+    },
+    {
+      "q": "Welche Funktion ist die Umkehrfunktion der natürlichen Logarithmusfunktion f(x) = ln(x) für x > 0?",
+      "o": [
+        "g(x) = x²",
+        "g(x) = e^x",
+        "g(x) = 1/x",
+        "g(x) = 10^x"
+      ],
+      "c": 1,
+      "s": "Die Exponentialfunktion e^x ist die Umkehrfunktion zum natürlichen Logarithmus ln(x).",
+      "src": "WiMa 1 Kap. 1.2"
+    },
+    {
+      "q": "Wie lautet die erste Ableitung der Funktion f(x) = 3x^4 - 5x + 2 nach den Ableitungsregeln?",
+      "o": [
+        "f'(x) = 12x³ - 5",
+        "f'(x) = 12x^4 - 5",
+        "f'(x) = 3x³ - 5",
+        "f'(x) = 12x³"
+      ],
+      "c": 0,
+      "s": "f'(x) = 3*4*x^(4-1) - 5 = 12x³ - 5.",
+      "src": "WiMa 1 Kap. 2"
+    },
+    {
+      "q": "Ein Konsument maximiert seine Nutzenfunktion U(x, y) = x^0.5 * y^0.5 unter der Budgetrestriktion 2x + 4y = 80. Wie lautet die optimale Nachfragemenge x* im Nutzenmaximum unter Verwendung des Lagrange-Verfahrens?",
+      "o": [
+        "x* = 20",
+        "x* = 10",
+        "x* = 40",
+        "x* = 15"
+      ],
+      "c": 0,
+      "s": "Dies ist ein klassisches Optimierungsproblem unter Nebenbedingungen. Bei einer symmetrischen Cobb-Douglas-Nutzenfunktion U = x^0.5 * y^0.5 teilt der Konsument sein Einkommen zu gleichen Teilen auf beide Güter auf. Einkommensanteil für x = 40 €. Bei einem Preis von px = 2 € beträgt die optimale Nachfragemenge x* = 40 € / 2 € = 20 Einheiten.",
+      "src": "Wirtschaftsmathematik Lagrange-Optimierung"
+    },
+    {
+      "q": "Die Nachfragefunktion nach einem Gut lautet q(P) = 300 - 3P. Bei welchem Preis P ist die Preiselastizität der Nachfrage genau elastisch mit Einheitselastizität (Elastizität = -1)?",
+      "o": [
+        "P = 50",
+        "P = 100",
+        "P = 30",
+        "P = 150"
+      ],
+      "c": 0,
+      "s": "Die Preiselastizität der Nachfrage berechnet sich als eta = q'(P) * (P / q(P)). Hier ist q'(P) = -3. Setzt man eta = -1 ein: -3 * (P / (300 - 3P)) = -1 => 3P = 300 - 3P => 6P = 300 => P = 50. Bei einem Preis von P = 50 € beträgt die Elastizität genau -1.",
+      "src": "Wirtschaftsmathematik Elastizitäten"
+    },
+    {
+      "q": "Jemand spart jährlich nachschüssig einen Betrag von 2.000 € bei einem Zinssatz von 4 % p.a. an. Welchen Endwert hat dieses Rentensparen nach genau 10 Jahren? (Formel für Rentenendwertfaktor: ((1+i)^n - 1) / i)",
+      "o": [
+        "24.012,21 €",
+        "20.000,00 €",
+        "21.648,32 €",
+        "24.972,70 €"
+      ],
+      "c": 0,
+      "s": "Der Endwert einer nachschüssigen Jahresrente berechnet sich mit der Formel: RE = R * ((1+i)^n - 1) / i. Hier ist R = 2.000 €, i = 0,04 und n = 10. Rentenendwertfaktor = (1,04^10 - 1) / 0,04 = 0,480244 / 0,04 = 12,0061. RE = 2.000 € * 12,0061 = 24.012,21 €.",
+      "src": "Wirtschaftsmathematik Finanzmathematik"
+    },
+    {
+      "q": "Berechnen Sie die erste Ableitung von f(x) = 3x³ + 2x² - 5x + 7 an der Stelle x = 2.",
+      "o": [],
+      "c": "39",
+      "acceptable": [
+        "39",
+        "39.0"
+      ],
+      "type": "calc",
+      "tolerance": 0.5,
+      "s": "f'(x) = 9x² + 4x - 5. f'(2) = 9·4 + 4·2 - 5 = 36 + 8 - 5 = 39.",
+      "src": "Mathematik - Differentialrechnung, Kap 2",
+      "points": 3
+    },
+    {
+      "q": "Ordnen Sie die Schritte zur Bestimmung lokaler Extrema in die korrekte Reihenfolge!",
+      "o": [
+        "Erste Ableitung f'(x) bilden",
+        "f'(x) = 0 setzen und x-Werte lösen",
+        "Zweite Ableitung f''(x) bilden",
+        "x-Werte in f''(x) einsetzen - Vorzeichen prüfen"
+      ],
+      "correctOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "type": "sort",
+      "s": "1) f'(x) = 0 → Kandidaten. 2) x lösen. 3) f''(x) für Wendepunkte. 4) In f''(x) einsetzen: f''>0 → Minimum, f''<0 → Maximum.",
+      "src": "Mathematik - Kurvendiskussion, Kap 3",
+      "points": 4
+    },
+    {
+      "q": "Welche drei der folgenden Funktionstypen sind linear? (3-von-5 richtig)",
+      "o": [
+        "f(x) = 2x + 5",
+        "f(x) = x² - 3",
+        "f(x) = -0.5x",
+        "f(x) = 7",
+        "f(x) = 1/x"
+      ],
+      "c": [
+        0,
+        2,
+        3
+      ],
+      "type": "ma-x",
+      "exactCount": 3,
+      "s": "Linear sind: f(x)=2x+5 (Gerade), f(x)=-0.5x (Ursprungsgerade), f(x)=7 (konstante Funktion = waagerechte Gerade). Nicht linear: x² (quadratisch), 1/x (Hyperbel).",
+      "src": "Mathematik - Funktionstypen, Kap 1",
+      "points": 4
     }
   ],
   "mawi2": [
@@ -5077,6 +6064,931 @@
       "s": "Die Standardabweichung misst die Streuung in der ursprünglichen Maßeinheit der Daten.",
       "src": "Statistik Kap. 5",
       "acceptable": []
+    },
+    {
+      "q": "Welches Darstellungsprinzip gilt für die Verteilung einer diskreten Variablen im Säulendiagramm?",
+      "o": [
+        "Die Säulenbreite entspricht der relativen Häufigkeit",
+        "Die Säulenhöhe entspricht der relativen Häufigkeit",
+        "Die Säulenfläche entspricht der relativen Häufigkeit",
+        "Die Anzahl der Säulen entspricht der relativen Häufigkeit"
+      ],
+      "c": 1,
+      "s": "Bei diskreten Variablen gilt im Säulendiagramm: Säulenhöhe = relative Häufigkeit. Flächenprinzip gilt erst bei Histogrammen stetiger Merkmale.",
+      "src": "Statistik Kap. 2"
+    },
+    {
+      "q": "Bei einem Histogramm (klassifiziertes Merkmal) entspricht die relative Häufigkeit welcher Größe?",
+      "o": [
+        "Der Höhe der Säule",
+        "Der Breite der Säule",
+        "Der Fläche des Rechtecks",
+        "Der Anzahl der Klassen"
+      ],
+      "c": 2,
+      "s": "Beim Histogramm gilt das FLÄCHENprinzip: Fläche = relative Häufigkeit. Die Höhe wird als Dichtefunktion f(x) bezeichnet.",
+      "src": "Statistik Kap. 2"
+    },
+    {
+      "q": "Was gilt für die Dichtefunktion f(x) eines klassifizierten Merkmals?",
+      "o": [
+        "Kann höchstens den Wert 1 annehmen",
+        "Ist identisch mit H(x)",
+        "Kann auch Werte über 1 annehmen",
+        "Ist stets konstant über alle Klassen"
+      ],
+      "c": 2,
+      "s": "Eine Dichte kann Werte über 1 annehmen, da sie als Höhe definiert ist. Die FLÄCHE (nicht Höhe) summiert sich zur Häufigkeit.",
+      "src": "Statistik Kap. 2"
+    },
+    {
+      "q": "Welche mathematische Beziehung besteht zwischen kumulierter Verteilung H(x) und Dichtefunktion f(x)?",
+      "o": [
+        "f(x) = H(x) · x",
+        "H'(x) = f(x)",
+        "f(x) = H(x)²",
+        "f(x) = H(x) + x"
+      ],
+      "c": 1,
+      "s": "Die Steigung der kumulierten Verteilung ist die Dichtefunktion: H'(x) = f(x). H(x) ist stetig, monoton wachsend, stückweise linear.",
+      "src": "Statistik Kap. 2"
+    },
+    {
+      "q": "20 Pendler: Klasse 0-5 km hat 5 Personen. Wie groß ist die relative Häufigkeit?",
+      "o": [
+        "0,05",
+        "0,20",
+        "0,25",
+        "0,50"
+      ],
+      "c": 2,
+      "s": "h = Anzahl in Klasse / Gesamtanzahl = 5/20 = 0,25. Die Klassenbreite spielt für die relative Häufigkeit keine Rolle.",
+      "src": "Statistik Kap. 2"
+    },
+    {
+      "q": "Welche Eigenschaft hat die kumulierte Verteilungsfunktion H(x) bei einem Histogramm?",
+      "o": [
+        "Stückweise konstant mit Sprüngen",
+        "Stetig, monoton wachsend, stückweise linear",
+        "Stets fallende Funktion",
+        "Identisch mit f(x)"
+      ],
+      "c": 1,
+      "s": "H(x) beschreibt den Anteil der Objekte mit Merkmal ≤ x. Im Histogramm ergibt sich ein ansteigender Polygonzug ohne Sprünge.",
+      "src": "Statistik Kap. 2"
+    },
+    {
+      "q": "Welche Eigenschaft hat die Varianz σ² bezüglich der Einheit?",
+      "o": [
+        "Gleiche Einheit wie X",
+        "Wurzel aus der Standardabweichung",
+        "Quadrierte Einheit von X",
+        "Stets kleiner als δ"
+      ],
+      "c": 2,
+      "s": "Da Abstände quadratisch gemessen werden, hat die Varianz die QUADRIERTE Einheit (z.B. Liter²). σ = √σ² hat wieder die Einheit von X.",
+      "src": "Statistik Kap. 5"
+    },
+    {
+      "q": "Urliste 150, 180, 230, 240 (Mittelwert 200). Wie groß ist die Varianz?",
+      "o": [
+        "35",
+        "36,74",
+        "1350",
+        "5400"
+      ],
+      "c": 2,
+      "s": "σ² = [(−50)²+(−20)²+30²+40²]/4 = (2500+400+900+1600)/4 = 5400/4 = 1350. σ ≈ 36,74.",
+      "src": "Statistik Kap. 5"
+    },
+    {
+      "q": "Welcher Lageparameter minimiert die mittlere absolute Abweichung, welcher die quadratische?",
+      "o": [
+        "Beide: Median",
+        "Median (absolut) / arithm. Mittel (quadratisch)",
+        "Arithm. Mittel (absolut) / Median (quadratisch)",
+        "Beide: arithm. Mittel"
+      ],
+      "c": 1,
+      "s": "Bei absoluten Abweichungen optimiert der Median, bei quadratischen Abweichungen das arithmetische Mittel.",
+      "src": "Statistik Kap. 5"
+    },
+    {
+      "q": "Wie unterscheidet sich die Standardabweichung σ von der mittleren Abweichung δ?",
+      "o": [
+        "σ = δ immer",
+        "σ < δ immer",
+        "σ ≠ δ (unterschiedliche Formeln)",
+        "σ = 2δ"
+      ],
+      "c": 2,
+      "s": "Wurzel aus mittlerer Quadratsumme ≠ mittlere Betragssumme. Im Beispiel: σ ≈ 36,74, δ = 35.",
+      "src": "Statistik Kap. 5"
+    },
+    {
+      "q": "Beim Laspeyres-Preisindex bleiben welche Größen konstant?",
+      "o": [
+        "Preise der Berichtsperiode",
+        "Mengen der Basisperiode",
+        "Mengen der Berichtsperiode",
+        "Umsätze der Basisperiode"
+      ],
+      "c": 1,
+      "s": "Laspeyres vergleicht Basismengen zu Berichts-/Basispreisen – die Mengen der Basisperiode bleiben konstant (Ceteris paribus).",
+      "src": "Statistik Kap. 6"
+    },
+    {
+      "q": "Ein Umsatzindex ergibt 0,7297. Was bedeutet das?",
+      "o": [
+        "Umsatz stieg um 72,97%",
+        "Umsatz blieb konstant",
+        "Umsatz ging um ca. 27,03% zurück",
+        "Umsatz stieg um 27,03%"
+      ],
+      "c": 2,
+      "s": "Index unter 1 = Rückgang. 1 − 0,7297 = 0,2703, also Umsatzrückgang um ca. 27,03%.",
+      "src": "Statistik Kap. 6"
+    },
+    {
+      "q": "Warum gibt es bei 'Wie stark haben sich Preise veraendert?' keine eindeutige Antwort?",
+      "o": [
+        "Preise sind gesetzlich festgelegt",
+        "Verschiedene Modelle (Laspeyres vs. Paasche) liefern unterschiedliche Ergebnisse",
+        "Preise sind nicht vergleichbar",
+        "Es gibt nur den Umsatzindex"
+      ],
+      "c": 1,
+      "s": "Der Preisindex hängt vom Warenkorb ab (Basis- vs. Berichtsmengen). Laspeyres und Paasche liefern unterschiedliche Werte.",
+      "src": "Statistik Kap. 6"
+    },
+    {
+      "q": "Wie ist der Median formal definiert?",
+      "o": [
+        "h(X = xme) ≥ 0,50",
+        "h(X ≤ xme) ≥ 0,50 UND h(X ≥ xme) ≥ 0,50",
+        "xme = Summe aller Werte / N",
+        "xme ist der häufigste Wert"
+      ],
+      "c": 1,
+      "s": "Der Median teilt die Grundgesamtheit in der Mitte: h(X ≤ xme) ≥ 0,50 UND h(X ≥ xme) ≥ 0,50.",
+      "src": "Statistik Kap. 4"
+    },
+    {
+      "q": "Wie lautet die formale Definition eines p-Quantils xp?",
+      "o": [
+        "h(X = xp) ≥ p",
+        "h(X ≤ xp) ≥ p UND h(X ≥ xp) ≥ 1−p",
+        "xp = p · x̄",
+        "h(X ≤ xp) = 1−p"
+      ],
+      "c": 1,
+      "s": "Ein p-Quantil teilt im Verhältnis p:(1−p): h(X ≤ xp) ≥ p und h(X ≥ xp) ≥ 1−p. Für p=0,5 → Median.",
+      "src": "Statistik Kap. 4"
+    },
+    {
+      "q": "Was gilt für Mengen? (Grundregel)",
+      "o": [
+        "Grobe Zuordnung reicht",
+        "Die Zuordnung muss eindeutig sein",
+        "Nur Zahlenmengen sind erlaubt",
+        "Mengen dürfen leer sein"
+      ],
+      "c": 1,
+      "s": "Bei Mengen muss die Zuordnung eindeutig sein. Es gibt keine 'fast' Mengen.",
+      "src": "Statistik Kap. 1"
+    },
+    {
+      "q": "Was beschreibt das Eulersche Diagramm?",
+      "o": [
+        "Nur Daten aus drei Gruppen",
+        "Mengen als Flächen in einem Rechteck",
+        "Ein Balkendiagramm der Häufigkeiten",
+        "Nur Urnenmodelle"
+      ],
+      "c": 1,
+      "s": "Eulersche Diagramme zeigen Zusammenhänge von Mengen, z.B. Venn mit Kreisen oder Flächen im Rechteck.",
+      "src": "Statistik Kap. 1"
+    },
+    {
+      "q": "Wie viele Urnen sind mindestens nötig, um 2 verschiedene Ereignisse zu erzeugen?",
+      "o": [
+        "3",
+        "2",
+        "1",
+        "4"
+      ],
+      "c": 1,
+      "s": "Mindestens 2 Urnen: Ereignis E1 und E2 (z.B. rot/blau) erzeugen.",
+      "src": "Statistik Kap. 1"
+    },
+    {
+      "q": "Was ist eine Teilmenge (A ⊂ B)?",
+      "o": [
+        "A enthält mehr Elemente als B",
+        "Alle Elemente von A sind auch Elemente von B",
+        "A und B sind gleich",
+        "A ist leer und B nicht"
+      ],
+      "c": 1,
+      "s": "A ⊂ B: Jedes Element aus A ist auch in B. Teilmenge mit ≡: Teilmenge und evtl. gleich.",
+      "src": "Statistik Kap. 1"
+    },
+    {
+      "q": "Was ist der Schnitt zweier Mengen A ∩ B?",
+      "o": [
+        "Enthält Elemente aus A oder B (oder beides)",
+        "Enthält nur Elemente die in A und B sind",
+        "Ist stets die leere Menge",
+        "Enthält alle Elemente von A und B"
+      ],
+      "c": 1,
+      "s": "Schnitt A ∩ B = Menge der Elemente, die A UND B gemeinsam haben.",
+      "src": "Statistik Kap. 1"
+    },
+    {
+      "q": "Was beschreibt das Komplement (A̅ oder A')?",
+      "o": [
+        "Elemente in A",
+        "Elemente, die NICHT in A sind",
+        "Elemente in A und B",
+        "Die leere Menge"
+      ],
+      "c": 1,
+      "s": "Komplement = Menge der Elemente der Gesamtmenge, die NICHT in der betrachteten Menge sind.",
+      "src": "Statistik Kap. 1"
+    },
+    {
+      "q": "Was sagt der Satz von Bayes aus?",
+      "o": [
+        "Ereignisse sind unabhängig",
+        "Wie sich die Wahrscheinlichkeit ändert, wenn eine Voraussetzung fortfällt",
+        "P(A) = P(B)",
+        "Nur bei Urnen anwendbar"
+      ],
+      "c": 1,
+      "s": "Satz von Bayes: Bedingte Wahrscheinlichkeiten lassen sich mit der umgekehrten Kausalität umrechnen.",
+      "src": "Statistik Kap. 3"
+    },
+    {
+      "q": "Wann sind zwei Ereignisse unabhängig?",
+      "o": [
+        "Wenn sie sich gegenseitig ausschließen",
+        "Wenn P(A|B) = P(A) gilt",
+        "Wenn P(A ∪ B) = 1",
+        "Wenn A = B"
+      ],
+      "c": 1,
+      "s": "Unabhängig: Eintritt von B beeinflusst Wahrscheinlichkeit von A nicht: P(A|B) = P(A).",
+      "src": "Statistik Kap. 3"
+    },
+    {
+      "q": "Was ist der Unterschied zwischen Ausschluss und Erfüllung eines Ereignisses?",
+      "o": [
+        "Erfüllung: Ereignis tritt nicht ein",
+        "Ausschluss: Ereignis tritt ein",
+        "Ausschluss = komplementäres Ereignis tritt ein, Erfüllung = Ereignis tritt ein",
+        "Kein Unterschied"
+      ],
+      "c": 2,
+      "s": "Ausschluss: Komplementäre Frage gestellt (z.B. mind. 1x W6). Erfüllung: Ereignis tritt ein (z.B. 6x W6).",
+      "src": "Statistik Kap. 1"
+    },
+    {
+      "q": "Was ist eine Zufallsgröße?",
+      "o": [
+        "Jede Messgröße",
+        "Ein Prozess mit messbarem, aber vorher nicht vorhersehbarem Ausgang",
+        "Nur diskrete Variablen",
+        "Nur stetige Variablen"
+      ],
+      "c": 1,
+      "s": "Zufallsgröße: Prozess mit messbarem Ausgang, aber vorher nicht vorhersehbar (z.B. Würfeln, Münzwurf).",
+      "src": "Statistik Kap. 2"
+    },
+    {
+      "q": "Was besagt das Modell des Laplace-Experiments?",
+      "o": [
+        "Endlich viele Urnen, ungleiches Eintreten",
+        "Endlich viele Urnen, gleiches Eintreten",
+        "Unendlich viele Urnen",
+        "Nur für stetige Größen"
+      ],
+      "c": 1,
+      "s": "Laplace-Experiment: Endlich viele, gleich wahrscheinliche Ergebnisse. P(A) = Anzahl Ereignisse / Gesamtzahl.",
+      "src": "Statistik Kap. 1"
+    },
+    {
+      "q": "Welche Eigenschaft hat der Laplace-Rand?",
+      "o": [
+        "Ergebnisse sind unabhängig",
+        "Gleiche Wahrscheinlichkeit für alle Elementarereignisse",
+        "Nur für zwei Urnen",
+        "Nur für Münzwürfe"
+      ],
+      "c": 1,
+      "s": "Rand: Für jedes Ergebnis gilt gleiche Wahrscheinlichkeit (z.B. fairer Würfel: 1/6).",
+      "src": "Statistik Kap. 1"
+    },
+    {
+      "q": "Wann schließen sich zwei Ereignisse gegenseitig aus?",
+      "o": [
+        "Wenn P(A ∩ B) = 1",
+        "Wenn P(A ∪ B) = 0",
+        "Wenn P(A ∩ B) = 0",
+        "Wenn A = B"
+      ],
+      "c": 2,
+      "s": "Ausschluss: Schnittmenge ist leer → P(A ∩ B) = 0.",
+      "src": "Statistik Kap. 1"
+    },
+    {
+      "q": "Was sagt die Vervollständigungsformel P(A̅) = 1 − P(A) aus?",
+      "o": [
+        "Wahrscheinlichkeit von A ist stets 1",
+        "Wahrscheinlichkeit eines Ereignisses + Komplement = 1",
+        "P(A) = P(A̅)",
+        "Nur bei Laplace gültig"
+      ],
+      "c": 1,
+      "s": "P(A̅) = 1 − P(A). Komplementäre Wahrscheinlichkeit ergänzt sich zu 1.",
+      "src": "Statistik Kap. 3"
+    },
+    {
+      "q": "Wann gilt der Summensatz (Additionstheorem) P(A ∪ B) = P(A) + P(B)?",
+      "o": [
+        "Immer",
+        "Nur wenn A und B gleich sind",
+        "Wenn A und B sich ausschließen (disjunkt)",
+        "Wenn A ⊂ B"
+      ],
+      "c": 2,
+      "s": "Ohne Schnittmenge (A ∩ B = 0) gilt: P(A ∪ B) = P(A) + P(B). Sonst: − P(A ∩ B).",
+      "src": "Statistik Kap. 3"
+    },
+    {
+      "q": "Was besagt die relative Häufigkeit?",
+      "o": [
+        "Absolute Häufigkeit × Anzahl Messungen",
+        "Absolute Häufigkeit / Anzahl Messungen",
+        "Kumulierte Häufigkeit",
+        "Häufigkeitsdichte"
+      ],
+      "c": 1,
+      "s": "Relative Häufigkeit = absolute Häufigkeit / Gesamtanzahl (zwischen 0 und 1).",
+      "src": "Statistik Kap. 2"
+    },
+    {
+      "q": "Was ist die Verteilungsfunktion F(x)?",
+      "o": [
+        "F(x) = P(X = x)",
+        "F(x) = P(X ≤ x)",
+        "F(x) = P(X ≥ x)",
+        "F(x) = X · P(x)"
+      ],
+      "c": 1,
+      "s": "Verteilungsfunktion F(x) = Wahrscheinlichkeit, dass Zufallsgröße X Wert ≤ x annimmt.",
+      "src": "Statistik Kap. 2"
+    },
+    {
+      "q": "Was gilt für die Verteilungsfunktion F(x)?",
+      "o": [
+        "Kann Werte über 1 annehmen",
+        "Monoton fallend",
+        "Stetig, monoton wachsend, linkskontinuierlich",
+        "F(x) = f(x)²"
+      ],
+      "c": 2,
+      "s": "F(x) ist stetig, monoton wachsend, linkskontinuierlich. Werte zwischen 0 und 1.",
+      "src": "Statistik Kap. 2"
+    },
+    {
+      "q": "Was ist die Dichtefunktion f(x)?",
+      "o": [
+        "Stetiges Gegenstück zur kumulierten Verteilung",
+        "Häufigkeit pro Klasse",
+        "Ein Histogramm",
+        "Ein Balkendiagramm"
+      ],
+      "c": 0,
+      "s": "Dichtefunktion f(x) ist das stetige Gegenstück zur kumulierten Verteilung, d.h. die Ableitung.",
+      "src": "Statistik Kap. 2"
+    },
+    {
+      "q": "Was ist die Aufzählungsmethode?",
+      "o": [
+        "Nur Wahrscheinlichkeiten festlegen",
+        "Für jedes Ereignis Wahrscheinlichkeit angeben",
+        "Nur Laplace-Experimente",
+        "Kein Aufschreiben der Verteilung nötig"
+      ],
+      "c": 1,
+      "s": "Aufzählungsmethode: Verteilung in Tabelle, z.B. X={0,1,2}, P(X)={[Werte]}.",
+      "src": "Statistik Kap. 2"
+    },
+    {
+      "q": "Was gilt für die Summe aller Wahrscheinlichkeiten?",
+      "o": [
+        "Summe = 0",
+        "Summe = 1",
+        "Summe > 1",
+        "Summe beliebig"
+      ],
+      "c": 1,
+      "s": "Σ P(X = xi) = 1 (Normierungsbedingung).",
+      "src": "Statistik Kap. 2"
+    },
+    {
+      "q": "Was sind die Wurzeln der Wahrscheinlichkeitsverteilung?",
+      "o": [
+        "Mittelwert und Varianz",
+        "Nullstellen, wo F(x) die x-Achse schneidet",
+        "Maximalwerte der Dichte",
+        "Häufigkeiten"
+      ],
+      "c": 1,
+      "s": "Wurzeln: Stellen x, an denen F(x) = 0. Für Laplace z.B. bei x=0.",
+      "src": "Statistik Kap. 2"
+    },
+    {
+      "q": "Was ist die stetige Zufallsgröße?",
+      "o": [
+        "Nur diskrete Werte annimmt",
+        "Unendlich viele, abzählbare Werte annimmt",
+        "Unabzählbar viele Werte annimmt (z.B. Messungen)",
+        "Nur ganze Zahlen"
+      ],
+      "c": 2,
+      "s": "Stetige Zufallsgrößen: unendlich viele, unabzählbare Werte (z.B. Länge, Gewicht).",
+      "src": "Statistik Kap. 2"
+    },
+    {
+      "q": "Was ist der Unterschied zwischen Zufallsgröße und Zufallsexperiment?",
+      "o": [
+        "Kein Unterschied",
+        "Zufallsexperiment = Prozess, Zufallsgröße = messbarer Ausgang des Prozesses",
+        "Zufallsgröße ist immer größer",
+        "Zufallsexperiment ist kleiner"
+      ],
+      "c": 1,
+      "s": "Zufallsexperiment = Prozess (z.B. Würfeln), Zufallsgröße = Messgröße (z.B. Anzahl Würfe).",
+      "src": "Statistik Kap. 2"
+    },
+    {
+      "q": "Welche drei Maße der zentralen Tendenz gibt es?",
+      "o": [
+        "Mittelwert, Modalwert, Median",
+        "Varianz, Standardabweichung, Spannweite",
+        "Maximalwert, Minimalwert, Spannweite",
+        "Quantil, Perzentil, Quartil"
+      ],
+      "c": 0,
+      "s": "Lageparameter: arithmetisches Mittel, Modalwert (Häufigster Wert), Median (Mittelwert der 1. Hälfte).",
+      "src": "Statistik Kap. 4"
+    },
+    {
+      "q": "Was ist der Modalwert?",
+      "o": [
+        "Der mittlere Wert",
+        "Der häufigste Wert in der Verteilung",
+        "Der kleinste Wert",
+        "Der größte Wert"
+      ],
+      "c": 1,
+      "s": "Modalwert = Wert mit größter Häufigkeit (Häufigste Wert).",
+      "src": "Statistik Kap. 4"
+    },
+    {
+      "q": "Was ist der Median?",
+      "o": [
+        "Mittelwert aller Werte",
+        "Wert, der die Daten in zwei gleiche Hälften teilt",
+        "Wert mit größter Häufigkeit",
+        "Mittlerer Wert der Quadrate"
+      ],
+      "c": 1,
+      "s": "Median: Wert, der die Daten in zwei Hälften teilt. Bei gerader Zahl: Mittelwert der beiden mittleren Werte.",
+      "src": "Statistik Kap. 4"
+    },
+    {
+      "q": "Was gilt für den Median bei symmetrischer Verteilung?",
+      "o": [
+        "Median = Mittelwert",
+        "Median < Mittelwert",
+        "Median > Mittelwert",
+        "Keine Beziehung"
+      ],
+      "c": 0,
+      "s": "Bei symmetrischer Verteilung (z.B. Gaussglocke): Median = arithmetisches Mittel.",
+      "src": "Statistik Kap. 4"
+    },
+    {
+      "q": "Wie berechnet man den arithmetischen Mittelwert?",
+      "o": [
+        "Summe aller Werte × Anzahl",
+        "Summe aller Werte / Anzahl",
+        "Produkt aller Werte / Anzahl",
+        "Wurzel aus Summe der Quadrate"
+      ],
+      "c": 1,
+      "s": "x̄ = (Σxi) / N. Mittelwert = Summe / Anzahl.",
+      "src": "Statistik Kap. 4"
+    },
+    {
+      "q": "Was ist der Unterschied zwischen arithmetischem und geometrischem Mittelwert?",
+      "o": [
+        "Kein Unterschied",
+        "Arithmetisch = Summe/Anzahl, geometrisch = Wurzel aus Produkt",
+        "Geometrisch ist immer größer",
+        "Geometrisch nur für Ganzzahlen"
+      ],
+      "c": 1,
+      "s": "Geometrisch: n-ter Wurzel aus (Produkt aller Werte). Wird bei Veränderungen über mehrere Perioden verwendet.",
+      "src": "Statistik Kap. 4"
+    },
+    {
+      "q": "Was ist eine Varianz?",
+      "o": [
+        "Mittlerer quadratischer Abstand vom Mittelwert",
+        "Mittlerer Abstand vom Mittelwert",
+        "Quadrat der Standardabweichung",
+        "Differenz zwischen Maximum und Minimum"
+      ],
+      "c": 0,
+      "s": "Varianz σ² = Σ(xi − x̄)² / N. Maß für Streuung um den Mittelwert.",
+      "src": "Statistik Kap. 5"
+    },
+    {
+      "q": "Was ist die Standardabweichung?",
+      "o": [
+        "Varianz × 2",
+        "Wurzel aus der Varianz",
+        "Quadrat der Varianz",
+        "Differenz der Quadrate"
+      ],
+      "c": 1,
+      "s": "Standardabweichung σ = √σ². Hat gleiche Einheit wie die Messwerte.",
+      "src": "Statistik Kap. 5"
+    },
+    {
+      "q": "Was ist die Spannweite?",
+      "o": [
+        "Mittlerer Abstand vom Mittelwert",
+        "Differenz zwischen Maximum und Minimum",
+        "Summe aller Werte",
+        "Anzahl der Werte"
+      ],
+      "c": 1,
+      "s": "Spannweite = Max − Min. Einfachstes Streuungsmaß.",
+      "src": "Statistik Kap. 5"
+    },
+    {
+      "q": "Was ist ein Quantil?",
+      "o": [
+        "Ein Maß für zentrale Tendenz",
+        "Ein Punkt, der die Daten in bestimmte Prozentsätze teilt",
+        "Ein Maß für Streuung",
+        "Ein Maß für Schiefe"
+      ],
+      "c": 1,
+      "s": "Quantil: Punkt, der Daten in definierte Prozentsätze teilt (z.B. Median = 50%-Quantil).",
+      "src": "Statistik Kap. 5"
+    },
+    {
+      "q": "Was gilt für die Varianz bei unabhängigen Zufallsgrößen?",
+      "o": [
+        "Varianz(A+B) = Varianz(A) × Varianz(B)",
+        "Varianz(A+B) = Varianz(A) + Varianz(B)",
+        "Varianz(A+B) = Varianz(A) − Varianz(B)",
+        "Varianz(A+B) = Varianz(A) / Varianz(B)"
+      ],
+      "c": 1,
+      "s": "Additionstheorem der Varianz: σ²(A+B) = σ²(A) + σ²(B) bei Unabhängigkeit.",
+      "src": "Statistik Kap. 5"
+    },
+    {
+      "q": "Was ist der Variationskoeffizient?",
+      "o": [
+        "Varianz × Mittelwert",
+        "Standardabweichung / Mittelwert (relatives Streuungsmaß)",
+        "Quadrat des Mittelwerts",
+        "Differenz der Quadrate"
+      ],
+      "c": 1,
+      "s": "Variationskoeffizient = σ / x̄. Relatives Streuungsmaß, dimensionslos.",
+      "src": "Statistik Kap. 5"
+    },
+    {
+      "q": "Was ist eine Punkt-Schätzung?",
+      "o": [
+        "Ein Bereich für den wahren Wert",
+        "Ein einzelner Schätzwert für einen Parameter",
+        "Eine Hypothese",
+        "Ein Konfidenzintervall"
+      ],
+      "c": 1,
+      "s": "Punkt-Schätzung: Ein einzelner Schätzwert (z.B. x̄ als Schätzung für μ).",
+      "src": "Statistik Kap. 7"
+    },
+    {
+      "q": "Was ist ein Konfidenzintervall?",
+      "o": [
+        "Ein Punkt",
+        "Ein Bereich, in dem der wahre Parameter mit bestimmter Wahrscheinlichkeit liegt",
+        "Ein Hypothesentest",
+        "Ein Streuungsmaß"
+      ],
+      "c": 1,
+      "s": "Konfidenzintervall: Intervall, in dem der wahre Parameter mit 1−α Wahrscheinlichkeit liegt.",
+      "src": "Statistik Kap. 7"
+    },
+    {
+      "q": "Was ist der Schätzer (Punkt-Schätzwert)?",
+      "o": [
+        "Der wahre Parameter",
+        "Der berechnete Wert aus der Stichprobe",
+        "Der Konfidenzbereich",
+        "Die Standardabweichung"
+      ],
+      "c": 1,
+      "s": "Schätzer θ̂ = berechneter Wert aus Stichprobe (z.B. x̄ für μ).",
+      "src": "Statistik Kap. 7"
+    },
+    {
+      "q": "Was bedeutet 'Erwartungstreu' bei einem Schätzer?",
+      "o": [
+        "Schätzer hat den wahren Wert immer genau getroffen",
+        "Erwartungswert des Schätzers = wahrer Parameter",
+        "Schätzer ist der Median",
+        "Schätzer hat minimale Varianz"
+      ],
+      "c": 1,
+      "s": "Erwartungstreu: E(θ̂) = θ. Im Mittel wird der wahre Wert getroffen.",
+      "src": "Statistik Kap. 7"
+    },
+    {
+      "q": "Was bedeutet 'konsistent' bei einem Schätzer?",
+      "o": [
+        "Schätzer hat minimale Varianz",
+        "Je größer die Stichprobe, desto genauer wird der Schätzer",
+        "Schätzer ist erwartungstreu",
+        "Schätzer ist immer der Median"
+      ],
+      "c": 1,
+      "s": "Konsistent: Bei steigender Stichprobengröße n → Schätzer konvergiert gegen den wahren Wert.",
+      "src": "Statistik Kap. 7"
+    },
+    {
+      "q": "Was ist das Signifikanzniveau α?",
+      "o": [
+        "Wahrscheinlichkeit, dass die Nullhypothese wahr ist",
+        "Wahrscheinlichkeit, sie abzulehnen, obwohl sie wahr ist",
+        "Wahrscheinlichkeit für korrekte Entscheidung",
+        "Die Standardabweichung"
+      ],
+      "c": 1,
+      "s": "α = P(H₀ ablehnen | H₀ wahr). Signifikanzfehler (Fehler 1. Art).",
+      "src": "Statistik Kap. 7"
+    },
+    {
+      "q": "Was besagt der zentrale Grenzwertsatz?",
+      "o": [
+        "Jede Verteilung ist normalverteilt",
+        "Mittelwerte von Stichproben sind annähernd normalverteilt (bei großem n)",
+        "Die Varianz ist immer 1",
+        "Median = Mittelwert"
+      ],
+      "c": 1,
+      "s": "Zentraler Grenzwertsatz: Bei großem n ist die Verteilung des Stichprobenmittels annähernd normal.",
+      "src": "Statistik Kap. 7"
+    },
+    {
+      "q": "Welche Formel hat das 95%-Konfidenzintervall für μ (σ bekannt)?",
+      "o": [
+        "μ̂ ± σ · z₀,₉₇₅",
+        "μ̂ ± σ · √n",
+        "μ̂ ± σ · z₀,₀₂₅",
+        "μ̂ · z₀,₉₇₅"
+      ],
+      "c": 0,
+      "s": "CI(μ) = x̄ ± σ · z₀,₉₇₅ = x̄ ± 1,96 · σ (bei 95% Sicherheit).",
+      "src": "Statistik Kap. 7"
+    },
+    {
+      "q": "Was ist der Unterschied zwischen z-Verteilung und t-Verteilung?",
+      "o": [
+        "Kein Unterschied",
+        "z: σ bekannt, t: σ unbekannt (geschätzt durch s)",
+        "t ist immer normalverteilt",
+        "z ist breiter als t"
+      ],
+      "c": 1,
+      "s": "z-Verteilung: σ bekannt. t-Verteilung: σ unbekannt, geschätzt durch s. t ist breiter als z.",
+      "src": "Statistik Kap. 7"
+    },
+    {
+      "q": "Was passiert, wenn das Konfidenzniveau von 95% auf 99% erhöht wird?",
+      "o": [
+        "Intervall wird schmaler",
+        "Intervall wird breiter",
+        "Intervall bleibt gleich",
+        "Schätzer ändert sich"
+      ],
+      "c": 1,
+      "s": "Höheres Konfidenzniveau → größeres z → breiteres Intervall.",
+      "src": "Statistik Kap. 7"
+    },
+    {
+      "q": "Was ist ein Hypothesentest?",
+      "o": [
+        "Ein Schätzverfahren",
+        "Eine Methode zur Entscheidung zwischen zwei konkurrierenden Annahmen",
+        "Ein Konfidenzintervall",
+        "Ein Streuungsmaß"
+      ],
+      "c": 1,
+      "s": "Hypothesentest: Statistische Entscheidung zwischen H₀ (Nullhypothese) und H₁ (Alternativhypothese).",
+      "src": "Statistik Kap. 7"
+    },
+    {
+      "q": "Was ist der p-Wert?",
+      "o": [
+        "Die Wahrscheinlichkeit für H₀",
+        "Wahrscheinlichkeit, bei Gültigkeit von H₀ ein至少 so extremes Ergebnis zu erhalten",
+        "Die Wahrscheinlichkeit für H₁",
+        "Die Standardabweichung"
+      ],
+      "c": 1,
+      "s": "p-Wert = P(Teststatistik ≥ beobachteter Wert | H₀). Kleiner p-Wert → Against H₀.",
+      "src": "Statistik Kap. 7"
+    },
+    {
+      "q": "Was ist ein beidseitiger Test?",
+      "o": [
+        "Nur große Werte werden getestet",
+        "Nur kleine Werte werden getestet",
+        "Große und kleine Abweichungen werden getestet",
+        "Kein Test"
+      ],
+      "c": 2,
+      "s": "Beidseitiger Test: H₁: μ ≠ μ₀. Große UND kleine Abweichungen werden geprüft.",
+      "src": "Statistik Kap. 7"
+    },
+    {
+      "q": "Was ist ein Links-Test?",
+      "o": [
+        "Beidseitiger Test",
+        "Linksseitiger Test: nur kleine Werte werden getestet (H₁: μ < μ₀)",
+        "Nur große Werte",
+        "Nur Median"
+      ],
+      "c": 1,
+      "s": "Links-Test: H₁: μ < μ₀. Prüft ob Parameter kleiner als Hypothese.",
+      "src": "Statistik Kap. 7"
+    },
+    {
+      "q": "Welches Skalenniveau besitzt das Merkmal 'Schulnoten (sehr gut bis ungenügend)'?",
+      "o": [
+        "Nominalskala",
+        "Ordinalskala",
+        "Intervallskala",
+        "Verhältnisskala"
+      ],
+      "c": 1,
+      "s": "Noten haben eine Rangfolge (besser/schlechter), aber Abstände sind nicht exakt messbar, daher Ordinalskala.",
+      "src": "Statistik Kap. 1"
+    },
+    {
+      "q": "Welches Merkmal ist ein Beispiel für eine Nominalskala?",
+      "o": [
+        "Körpergröße in cm",
+        "Geburtsort (z.B. Aachen, Köln)",
+        "Zufriedenheit (sehr zufrieden bis unzufrieden)",
+        "Temperatur in Grad Celsius"
+      ],
+      "c": 1,
+      "s": "Nominale Merkmale haben keine natürliche Rangordnung, nur Kategorien zur Unterscheidung.",
+      "src": "Statistik Kap. 1"
+    },
+    {
+      "q": "Was unterscheidet eine Verhältnisskala von einer Intervallskala?",
+      "o": [
+        "Die Verhältnisskala hat keinen Nullpunkt.",
+        "Die Verhältnisskala besitzt einen natürlichen, absoluten Nullpunkt.",
+        "Auf der Verhältnisskala kann man keine Abstände vergleichen.",
+        "Sie sind identisch."
+      ],
+      "c": 1,
+      "s": "Ein absoluter Nullpunkt existiert nur bei der Verhältnisskala (z.B. Einkommen, Alter), nicht bei der Intervallskala (z.B. Temperatur in °C).",
+      "src": "Statistik Kap. 1"
+    },
+    {
+      "q": "Welches Merkmal ist diskret im Gegensatz zu stetig?",
+      "o": [
+        "Körpergewicht",
+        "Anzahl der Kinder in einer Familie",
+        "Fahrzeit zur Hochschule",
+        "Benzinverbrauch eines Autos"
+      ],
+      "c": 1,
+      "s": "Diskrete Merkmale nehmen nur abzählbare, isolierte Werte an (z.B. ganze Zahlen).",
+      "src": "Statistik Kap. 1"
+    },
+    {
+      "q": "Eine medizinische Studie zeigt: 1 % der Bevölkerung leidet an einer Krankheit X. Ein Diagnosetest ist zu 95 % sensitiv (schlägt bei Kranken an) und weist eine Spezifität von 90 % auf (schlägt bei Gesunden fälschlicherweise zu 10 % an). Wenn ein Patient positiv getestet wird, wie hoch ist die Wahrscheinlichkeit, dass er tatsächlich krank ist?",
+      "o": [
+        "ca. 8,76 %",
+        "ca. 95,00 %",
+        "ca. 1,00 %",
+        "ca. 50,00 %"
+      ],
+      "c": 0,
+      "s": "Nach dem Satz von Bayes gilt: P(Krank|Positiv) = P(Positiv|Krank) * P(Krank) / P(Positiv). Der Nenner P(Positiv) berechnet sich über die totale Wahrscheinlichkeit: P(Positiv) = P(+|K)*P(K) + P(+|Gesund)*P(Gesund) = 0,95 * 0,01 + 0,10 * 0,99 = 0,0095 + 0,099 = 0,1085. Eingesetzt ergibt sich: P(Krank|Positiv) = 0,0095 / 0,1085 ≈ 0,0876 bzw. 8,76 %. Trotz eines sensitiven Tests ist die Wahrscheinlichkeit bei geringer Prävalenz relativ niedrig.",
+      "src": "Statistik Wahrscheinlichkeitsrechnung"
+    },
+    {
+      "q": "Um den Mittelwert einer normalverteilten Grundgesamtheit mit bekannter Standardabweichung sigma = 10 bei einer Stichprobengröße n = 100 im Konfidenzniveau von 95 % zu schätzen, wird der z-Wert z_0.975 = 1,96 verwendet. Wie breit ist der Schwankungsbereich (die maximale Fehlerbreite E, d.h. der Abstand zwischen Unter- und Obergrenze des Konfidenzintervalls)?",
+      "o": [
+        "3,92",
+        "1,96",
+        "0,39",
+        "7,84"
+      ],
+      "c": 0,
+      "s": "Das Konfidenzintervall lautet [X_bar - E, X_bar + E] mit dem halben Konfidenzintervall E = z * (sigma / sqrt(n)) = 1,96 * (10 / sqrt(100)) = 1,96 * 1 = 1,96. Die Gesamtbreite des Intervalls (Abstand zwischen Unter- und Obergrenze) beträgt somit 2 * E = 2 * 1,96 = 3,92.",
+      "src": "Statistik Intervallschätzung"
+    },
+    {
+      "q": "In einer einfachen linearen Regression zur Erklärung des Umsatzes durch Marketing-Ausgaben beträgt die Gesamtabweichungsquadratsumme (SST) 500 und die Residualquadratsumme (SSE) 150. Wie hoch ist das Bestimmtheitsmaß R² und wie ist es zu interpretieren?",
+      "o": [
+        "0,70 (70 % der Varianz des Umsatzes werden durch Marketing-Ausgaben erklärt)",
+        "0,30 (30 % der Varianz des Umsatzes werden durch Marketing-Ausgaben erklärt)",
+        "0,70 (Marketing-Ausgaben korrelieren schwach negativ mit dem Umsatz)",
+        "0,45 (Die Modellqualität ist ungenügend)"
+      ],
+      "c": 0,
+      "s": "Das Bestimmtheitsmaß R² berechnet sich nach der Formel: R² = 1 - (SSE / SST), wobei SSE die unerklärte Abweichungsquadratsumme (Residuals) und SST die Gesamtabweichungsquadratsumme darstellt. Hier gilt: R² = 1 - (150 / 500) = 1 - 0,3 = 0,70 bzw. 70 %. Das bedeutet, dass 70 % der Varianz der abhängigen Variable (Umsatz) durch die unabhängige Variable (Marketing-Ausgaben) erklärt werden.",
+      "src": "Statistik Regressionsanalyse"
+    },
+    {
+      "q": "Eine Stichprobe von n=10 Werten ergibt ∑x = 500. Berechnen Sie das arithmetische Mittel.",
+      "o": [],
+      "c": "50",
+      "acceptable": [
+        "50",
+        "50.0"
+      ],
+      "type": "calc",
+      "tolerance": 0,
+      "s": "Arithmetisches Mittel = ∑x / n = 500 / 10 = 50.",
+      "src": "Statistik - Lagemaße, Kap 3",
+      "points": 2
+    },
+    {
+      "q": "Gegeben: P(A) = 0.4, P(B) = 0.3, A und B sind unabhängig. Berechnen Sie P(A ∩ B).",
+      "o": [],
+      "c": "0.12",
+      "acceptable": [
+        "0,12",
+        "12%",
+        "0.12"
+      ],
+      "type": "calc",
+      "tolerance": 0.01,
+      "s": "Bei Unabhängigkeit: P(A ∩ B) = P(A) · P(B) = 0.4 · 0.3 = 0.12.",
+      "src": "Statistik - Wahrscheinlichkeitsrechnung, Kap 5",
+      "points": 2
+    },
+    {
+      "q": "Welche zwei der folgenden Aussagen zur Standardnormalverteilung N(0,1) sind KORREKT? (2-von-4)",
+      "o": [
+        "Mittelwert μ = 0",
+        "Standardabweichung σ = 2",
+        "68% der Werte liegen zwischen -1 und +1",
+        "Die Fläche unter der Kurve beträgt 0.5"
+      ],
+      "c": [
+        0,
+        2
+      ],
+      "type": "ma-x",
+      "exactCount": 2,
+      "s": "N(0,1) hat μ=0 und σ=1. Die 1-Sigma-Regel: 68% zwischen -1 und +1. Die Gesamtfläche unter der Dichtekurve ist immer 1.",
+      "src": "Statistik - Normalverteilung, Kap 7",
+      "points": 3
+    },
+    {
+      "q": "Eine Regression ergibt R² = 0.81. Welche Aussage trifft zu?",
+      "o": [
+        "81% der Varianz der abhängigen Variable werden durch das Modell erklärt",
+        "Das Modell erklärt 19% der Varianz",
+        "R² sagt nichts über die Modellgüte aus",
+        "Der Korrelationskoeffizient beträgt 0.9"
+      ],
+      "c": 0,
+      "type": "mc",
+      "s": "R² = 0.81 bedeutet: Das Regressionsmodell erklärt 81% der Varianz der abhängigen Variable. Nicht bestimmt: Korrelation r (nach Formel r = ±√R² ≈ 0.9 oder -0.9 — das ist KORREKT für einfache Regression!).",
+      "src": "Statistik - Regression, Kap 8",
+      "points": 2
     }
   ],
   "vwl": [
@@ -6787,6 +8699,538 @@
       "acceptable": [
         "real"
       ]
+    },
+    {
+      "q": "Erkläre anhand des Diagrams die Preisobergrenze (Preiskontrolle) und die resultierende Marktknappheit. Was passiert, wenn der Staat einen Höchstpreis unter dem Marktpreis festlegt?",
+      "o": [
+        "Die Nachfrage übersteigt das Angebot, es entsteht eine Marktknappheit (Nachfrageüberschuss)",
+        "Das Angebot übersteigt die Nachfrage, es entsteht ein Überangebot",
+        "Der Marktpreis steigt automatisch, bis die Knappheit verschwindet",
+        "Es gibt keine Auswirkungen auf den Markt"
+      ],
+      "c": 0,
+      "s": "Bei einer Preisobergrenze unter dem Gleichgewichtspreis übersteigt die Nachfrage (Q_D) das Angebot (Q_S). Der Unterschied Q_D - Q_S ist die Marktknappheit. Es kommt zu Warteschlangen, Schwarzmarkt oder Rationierung.",
+      "src": "Vorlesung: Angebots-Nachfrage-Modell",
+      "p": 2,
+      "d": "preiskontrolle"
+    },
+    {
+      "q": "Was zeigt das Angebots-Nachfrage-Diagramm mit Verschiebung? Welche Faktoren können eine Rechtsverschiebung der Nachfragekurve bewirken?",
+      "o": [
+        "Steigende Einkommen, steigende Kaufkraft oder Trends zugunsten des Gutes",
+        "Steigende Produktionskosten oder höhere Rohstoffpreise",
+        "Sinkende Bevölkerungszahl oder geringeres Kaufinteresse",
+        "Regulierung durch den Staat oder neue Umweltauflagen"
+      ],
+      "c": 0,
+      "s": "Eine Rechtsverschiebung der Nachfragekurve (D1 → D2) bedeutet, dass bei jedem Preis mehr nachgefragt wird. Typische Ursachen: Einkommenssteigerung, Bevölkerungswachstum, Trends, Preiserwartungen. Das neue Gleichgewicht liegt bei höherem Preis und höherer Menge.",
+      "src": "Vorlesung: Angebots-Nachfrage-Modell",
+      "p": 2,
+      "d": "angebot-nachfrage-verschiebung"
+    },
+    {
+      "q": "Anhand des Diagrams: Was ist der Unterschied zwischen einer elastischen und einer unelastischen Nachfrage? Welche Auswirkung hat dies auf den Gleichgewichtspreis bei einer Angebotsverschiebung?",
+      "o": [
+        "Bei unelastischer Nachfrage verändert sich der Preis stärker als bei elastischer Nachfrage",
+        "Bei elastischer Nachfrage verändert sich der Preis stärker als bei unelastischer Nachfrage",
+        "Der Preis bleibt in beiden Fällen gleich",
+        "Nur die Menge ändert sich, nicht der Preis"
+      ],
+      "c": 0,
+      "s": "Bei unelastischer Nachfrage (steile Kurve) reagieren Konsumenten weniger auf Preisänderungen → bei Angebotsrückgang steigt der Preis stärker. Bei elastischer Nachfrage (flache Kurve) können Konsumenten leicht auf Alternativen ausweichen → Preisänderung geringer.",
+      "src": "Vorlesung: Elastizitäten",
+      "p": 2,
+      "d": "elastizitaet"
+    },
+    {
+      "q": "Erkläre anhand des Monopol-Diagramms, warum ein Monopolist weniger produziert und einen höheren Preis verlangt als ein Markt im vollkommenen Wettbewerb. Wo entsteht der Wohlfahrtsverlust (DWL)?",
+      "o": [
+        "Der Monopolist setzt MR = MC und liest den Preis von der Nachfragekurve ab → weniger Q, höherer P als bei S=D. DWL entsteht durch die nicht realisierten Transaktionen zwischen Q_M und Q_VK.",
+        "Der Monopolist setzt P = MC wie im Wettbewerb, produziert aber teurer. DWL entsteht durch höhere Kosten.",
+        "Der Monopolist produziert mehr als im Wettbewerb, um den Markt zu dominieren. DWL entsteht durch Überproduktion.",
+        "Es gibt keinen Wohlfahrtsverlust bei Monopolen"
+      ],
+      "c": 0,
+      "s": "Ein Monopolist maximiert Gewinn bei MR = MC (Q_M ≈ 18), liest aber den höheren Preis von der AR-Kurve ab (P_M ≈ 6,3). Im Wettbewerb wäre Q_VK ≈ 33 bei P_VK ≈ 3,3. Das DWL-Dreieck zwischen Q_M und Q_VK zeigt nicht realisierte Tauschgewinne.",
+      "src": "Vorlesung: Marktformen",
+      "p": 3,
+      "d": "monopol"
+    },
+    {
+      "q": "Was versteht man unter der Lorenzkurve und dem Gini-Koeffizienten? Was bedeutet ein Gini-Wert von 0 bzw. 1?",
+      "o": [
+        "Die Lorenzkurve zeigt die kumulative Einkommensverteilung. Gini=0 = vollkommene Gleichheit, Gini=1 = maximale Ungleichheit (eine Person hat alles).",
+        "Die Lorenzkurve zeigt die Verteilung von Produktionsfaktoren. Gini=0 = maximale Ungleichheit, Gini=1 = Gleichheit.",
+        "Der Gini-Koeffizient misst die Inflationsrate. Ein Wert von 0 bedeutet stabile Preise.",
+        "Die Lorenzkurve zeigt Handelsströme. Gini=0 bedeutet kein Außenhandel."
+      ],
+      "c": 0,
+      "s": "Die Lorenzkurve (blau) liegt unter der Vollkommenheitsdiagonalen. Fläche A zwischen Diagonalen und Lorenzkurve, Fläche B unter der Lorenz. Gini = A/(A+B). Je näher an 0, desto gleichmäßiger die Verteilung. In Deutschland: Gini ≈ 0,3.",
+      "src": "Vorlesung: Verteilungsökonomik",
+      "p": 2,
+      "d": "gini"
+    },
+    {
+      "q": "Anhand des Lohnmarkt-Diagramms: Welche Auswirkung hat ein bindender Mindestlohn (über dem Gleichgewichtslohn) auf Beschäftigung und Arbeitslosigkeit?",
+      "o": [
+        "Das Arbeitsangebot (Ls) übersteigt die Arbeitsnachfrage (Ld) → es entsteht Arbeitslosigkeit als Differenz Ls - Ld.",
+        "Die Arbeitsnachfrage übersteigt das Angebot → es entsteht ein Arbeitskräftemangel.",
+        "Der Mindestlohn hat keine Auswirkungen, da der Markt sich selbst reguliert.",
+        "Die Beschäftigung steigt, da Arbeitnehmer mehr verdienen und mehr konsumieren."
+      ],
+      "c": 0,
+      "s": "Ein bindender Mindestlohn über dem Gleichgewicht führt zu einem Überschuss an Arbeitsangebot: Unternehmen stellen weniger ein (Ld sinkt), aber mehr Menschen wollen arbeiten (Ls steigt). Die Differenz Ls - Ld = Arbeitslosigkeit. Bei W*=5, L*=50 und Mindestlohn=7: Ld=15, Ls=35 → 20 Arbeitslose.",
+      "src": "Vorlesung: Arbeitsmarkt",
+      "p": 2,
+      "d": "lohnmarkt"
+    },
+    {
+      "q": "Was ist FALSCH: Ein gutes ökonomisches Modell...",
+      "o": [
+        "liefert Vorhersagen und Hypothesen",
+        "vereinfacht ein komplexes Problem",
+        "trifft plausible Annahmen",
+        "ist unabhängig von der Empirie"
+      ],
+      "c": 3,
+      "s": "Ein gutes Modell MUSS empirisch überprüfbar sein. Unabhängigkeit von der Empirie ist falsch – Modelle müssen an der Realität getestet werden.",
+      "src": "VWL Kap. B 'Denken wie ein Volkswirt', Folie 20-25; Quiz B"
+    },
+    {
+      "q": "Was will die Ökonomin letztlich finden?",
+      "o": [
+        "Positive Korrelation",
+        "Negative Korrelation",
+        "Ausgelassene Variablen",
+        "Kausalität"
+      ],
+      "c": 3,
+      "s": "Das letztliche Ziel der empirischen Ökonomie ist die Feststellung von KAUSALITÄT, nicht bloßer Korrelation. Korrelation ist nur ein Hinweis auf mögliche Kausalität.",
+      "src": "VWL Kap. B 'Denken wie ein Volkswirt', Folie 20-25; Quiz B"
+    },
+    {
+      "q": "Empirisch zu testen bedeutet NICHT...",
+      "o": [
+        "Historische Daten zu analysieren",
+        "100 Ökonomen nach ihrer Meinung zu fragen",
+        "Kontrollierte Experimente durchzuführen",
+        "Natürliche Experimente auszuwerten"
+      ],
+      "c": 1,
+      "s": "Meinungen zu erfragen ist KEINE empirische Überprüfung. Empirie nutzt Daten, Experimente oder natürliche Experimente – nicht subjektive Einschätzungen.",
+      "src": "VWL Kap. B, Folie 22; Quiz B"
+    },
+    {
+      "q": "Schokoladeneisverkäufe und Todesfälle durch Ertrinken sind stark positiv korreliert. Was ist die wahrscheinlichste Erklärung?",
+      "o": [
+        "Es liegt ein Messfehler vor",
+        "Eisverkäufe sind kausal für Ertrinken",
+        "Es gibt eine ausgelassene Variable (Sommerwetter/Temperatur)",
+        "Es liegt umgekehrte Kausalität vor"
+      ],
+      "c": 2,
+      "s": "Klassisches Beispiel einer AUSGELASSENEN VARIABLEN: Sommerwetter treibt sowohl Eisverkäufe als auch Badbesuche (und damit Ertrinkungsfälle) nach oben.",
+      "src": "VWL Kap. B, Folie 23; Quiz B"
+    },
+    {
+      "q": "Was trifft auf natürliche Experimente NICHT zu?",
+      "o": [
+        "Quasi-zufällige Einteilung in mindestens zwei Gruppen",
+        "Gruppen bekommen unterschiedliche Behandlung",
+        "Vom Ökonomen selbst durchführbar bei ethischer Unbedenklichkeit",
+        "Entstehen durch natürliche/historische Ereignisse"
+      ],
+      "c": 2,
+      "s": "Natürliche Experimente entstehen durch natürliche/historische Ereignisse, sie werden NICHT vom Ökonomen selbst durchgeführt (das wäre ein kontrolliertes Experiment).",
+      "src": "VWL Kap. B, Folie 24; Quiz B"
+    },
+    {
+      "q": "Studierende mit mehr Klausurvorbereitungs-Stunden (X) erreichen mehr Punkte (Y). Was liegt vor?",
+      "o": [
+        "Positive Korrelation, X ist wahrscheinlich kausal für Y",
+        "Positive Korrelation, Y ist wahrscheinlich kausal für X",
+        "Negative Korrelation, X ist wahrscheinlich kausal für Y",
+        "Negative Korrelation, Y ist wahrscheinlich kausal für X"
+      ],
+      "c": 0,
+      "s": "Mehr Vorbereitung (X) geht mit mehr Punkten (Y) einher = positive Korrelation. X ist plausibel kausal für Y (Lernen führt zu besseren Noten).",
+      "src": "VWL Kap. B; Probeklausur EVWL, Aufgabe 3"
+    },
+    {
+      "q": "Mehr Übungsveranstaltungen (X) gehen mit mehr Durchfallern (Y) einher. Was ist eine wahrscheinliche Erklärung?",
+      "o": [
+        "X ist kausal für Y",
+        "Eine ausgelassene Variable (Modulschwierigkeit) ist kausal für X und Y",
+        "Es liegt ein Messfehler vor",
+        "Es gibt keinen statistischen Zusammenhang"
+      ],
+      "c": 1,
+      "s": "Ein schwieriges Modul (ausgelassene Variable) führt sowohl zu mehr Übungsveranstaltungen als auch zu mehr Durchfallern. Scheinkorrelation!",
+      "src": "VWL Kap. B; Probeklausur EVWL, Aufgabe 3"
+    },
+    {
+      "q": "Ein Krankenhaus mit weniger Ärzten (X) hat weniger Todesfälle (Y). Welche ausgelassene Variable erklärt das?",
+      "o": [
+        "Die Qualität der Ärzte",
+        "Die Bettenzahl (Größe des Krankenhauses)",
+        "Die Adresse des Krankenhauses",
+        "Die Farbe der Krankenhauswände"
+      ],
+      "c": 1,
+      "s": "Die Bettenzahl (Größe des Krankenhauses) bestimmt sowohl die Ärztezahl als auch die Todesfälle. Größere Krankenhäuser haben mehr Ärzte UND mehr Todesfälle.",
+      "src": "VWL Kap. B; Probeklausur EVWL, Aufgabe 3"
+    },
+    {
+      "q": "Schlechte Klausurergebnisse (Y) gehen mit hohem Bierkonsum (X) einher. Was liegt vor?",
+      "o": [
+        "Positive Korrelation",
+        "Negative Korrelation",
+        "Ein statistischer Zusammenhang, aber keine Korrelation",
+        "Kein Zusammenhang"
+      ],
+      "c": 1,
+      "s": "Hoher Bierkonsum geht mit niedriger Punktzahl einher = NEGATIVE Korrelation (je mehr X, desto weniger Y).",
+      "src": "VWL Kap. B; Probeklausur EVWL, Aufgabe 3"
+    },
+    {
+      "q": "Welche Frage ist am ehesten eine Frage der MAKROÖKONOMIE?",
+      "o": [
+        "Soll in Aachen die Mietpreisbremse verschärft werden?",
+        "Soll die Bundesregierung an der schwarzen Null im Bundeshaushalt festhalten?",
+        "Soll eine CO2-Steuer für Pkw eingeführt werden?",
+        "Wie wirkt eine Erhöhung des Butterpreises auf den Margarinemarkt?"
+      ],
+      "c": 1,
+      "s": "Bundeshaushalt/Staatsfinanzen sind ein gesamtwirtschaftliches (makroökonomisches) Thema. Die anderen sind mikroökonomisch (einzelne Märkte).",
+      "src": "VWL Kap. A 'Was ist VWL'; Probeklausur EVWL, Aufgabe 1"
+    },
+    {
+      "q": "Die Konsumentenrente...",
+      "o": [
+        "aller Konsumenten ergibt die Wohlfahrt der Gesellschaft",
+        "ist in der Regel negativ beim Kauf",
+        "ist die Fläche zwischen Angebotskurve und Preis",
+        "bildet einen Kernbaustein der Wohlfahrtsbestimmung"
+      ],
+      "c": 3,
+      "s": "Die Konsumentenrente (KR) ist ein Kernbaustein der Wohlfahrtsbestimmung. Wohlfahrt = KR + PR. KR ist die Fläche unter der Nachfragekurve und über dem Preis.",
+      "src": "VWL Kap. D 'Effizienz', Folie 35-42; Quiz D"
+    },
+    {
+      "q": "Die Produzentenrente...",
+      "o": [
+        "entspricht der Fläche zwischen Nachfrage- und Angebotskurve",
+        "= Gesamtrente minus Konsumentenrente",
+        "steigt, wenn der Preis ceteris paribus sinkt",
+        "errechnet sich als Kosten minus Preis"
+      ],
+      "c": 1,
+      "s": "Gesamtrente = KR + PR, daher gilt PR = Gesamtrente - KR. Die PR ist die Fläche über der Angebotskurve und unter dem Preis.",
+      "src": "VWL Kap. D, Folie 38-42; Quiz D"
+    },
+    {
+      "q": "Was ist im Gleichgewicht eines effizienten Wettbewerbsmarkts NICHT unbedingt richtig?",
+      "o": [
+        "Durch Umverteilung kann die Gesamtrente nicht erhöht werden",
+        "Eine größere Produktionsmenge erhöht die Gesamtrente nicht",
+        "Alle bekommen ihren gerechten Anteil",
+        "Eine kleinere Produktionsmenge erhöht die Gesamtrente nicht"
+      ],
+      "c": 2,
+      "s": "Effizienz bedeutet nicht Verteilungsgerechtigkeit. Der Markt kann effizient sein, aber die Verteilung kann als ungerecht empfunden werden.",
+      "src": "VWL Kap. D, Folie 40; Quiz D"
+    },
+    {
+      "q": "Was ist KEINE geeignete Rechtfertigung für einen Staatseingriff?",
+      "o": [
+        "Umverteilung erhöht die Effizienz",
+        "Marktmacht liegt vor",
+        "Es gibt externe Effekte",
+        "Verteilungsgerechtigkeit"
+      ],
+      "c": 0,
+      "s": "Umverteilung dient der GERECHTIGKEIT, erhöht aber nicht die Effizienz. Marktmacht, externe Effekte und Verteilungsgerechtigkeit sind legitime Eingriffsgründe.",
+      "src": "VWL Kap. D, Folie 42; Quiz D"
+    },
+    {
+      "q": "Ein Höchstpreis wird eingeführt. Welche wohlfahrtsökonomische Aussage ist korrekt?",
+      "o": [
+        "Die Produzentenrente schrumpft, es entsteht ein Nettowohlfahrtsverlust",
+        "Die Produzentenrente schrumpft, kein Wohlfahrtsverlust",
+        "Die Konsumentenrente schrumpft, Produzentenrente steigt",
+        "Keine Änderung"
+      ],
+      "c": 0,
+      "s": "Bei bindendem Höchstpreis sinkt die gehandelte Menge, die Produzentenrente sinkt, und es entsteht ein Nettowohlfahrtsverlust (DWL).",
+      "src": "VWL Kap. D/E; Probeklausur EVWL, Aufgabe 4"
+    },
+    {
+      "q": "Welche Aussage zur Produktionsmöglichkeitenkurve (PMK) ist FALSCH?",
+      "o": [
+        "PMK zeigt mögliche Outputkombinationen",
+        "Punkte auf der PMK sind effizient",
+        "Bei Wirtschaftswachstum verschiebt sich die PMK nach innen",
+        "Opportunitätskosten entsprechen der Steigung der PMK"
+      ],
+      "c": 2,
+      "s": "Bei Wirtschaftswachstum verschiebt sich die PMK nach AUSSEN (mehr Produktion möglich), nicht nach innen.",
+      "src": "VWL Kap. G 'Handel', Folie 50-60; Quiz G"
+    },
+    {
+      "q": "Wer kleinere Opportunitätskosten bei einem Gut hat, hat einen...",
+      "o": [
+        "Absoluten Vorteil",
+        "Komparativen Vorteil",
+        "Komparativen Nachteil",
+        "Keinen Vorteil"
+      ],
+      "c": 1,
+      "s": "Kleinere Opportunitätskosten = komparativer VORTEIL (nach Ricardo). Das ist die Grundlage für Spezialisierung und Handel.",
+      "src": "VWL Kap. G, Folie 52; Quiz G"
+    },
+    {
+      "q": "Ein kleines Land öffnet seinen Stahlmarkt. Inlandspreis > Weltmarktpreis. Was passiert?",
+      "o": [
+        "Das Inland wird Stahl-Importeur",
+        "Im Inland wird weniger Stahl konsumiert",
+        "Die Produzentenrente im Inland steigt",
+        "Die Wohlfahrt im Inland sinkt"
+      ],
+      "c": 0,
+      "s": "Da der Inlandspreis über dem Weltmarktpreis liegt, importiert das Land billigeren Stahl. Konsumenten profitieren, Produzenten verlieren, aber die Gesamtwohlfahrt STEIGT.",
+      "src": "VWL Kap. G, Folie 55; Quiz G"
+    },
+    {
+      "q": "Was wäre ein Beispiel für eine tarifäre Handelsbeschränkung?",
+      "o": [
+        "Ein Zoll auf deutsche Autos in den USA",
+        "Eine Krümmungsvorschrift für Salatgurken in der EU",
+        "Eine russische Mengenbeschränkung für Fleischimporte",
+        "Umfangreicher Papierkram bei Exporten"
+      ],
+      "c": 0,
+      "s": "Tarifär = ZOLL (Steuer auf Importe). Die anderen sind nicht-tarifäre Handelsbeschränkungen (Quoten, Bürokratie, Standards).",
+      "src": "VWL Kap. G, Folie 58; Quiz G"
+    },
+    {
+      "q": "Ein Importzoll auf Stahl erhöht den Inlandspreis. Was passiert mit der Produzentenrente?",
+      "o": [
+        "Sie steigt",
+        "Sie sinkt",
+        "Sie bleibt gleich",
+        "Sie verschwindet"
+      ],
+      "c": 0,
+      "s": "Ein Zoll erhöht den Inlandspreis → inländische Produzenten profitieren (PR steigt). Konsumentenrente sinkt, Gesamtwohlfahrt sinkt (DWL).",
+      "src": "VWL Kap. G, Folie 56; Quiz G"
+    },
+    {
+      "q": "Was besagt das Coase-Theorem?",
+      "o": [
+        "Umweltverschmutzung erhöht immer den Wohlstand",
+        "Umweltverschmutzung senkt immer den Wohlstand",
+        "Bei klaren Eigentumsrechten und fehlenden Transaktionskosten führt private Verhandlung zum effizienten Ergebnis",
+        "Der Staat muss Umweltverschmutzung regulieren"
+      ],
+      "c": 2,
+      "s": "Coase-Theorem: Bei klaren Eigentumsrechten und vernachlässigbaren Transaktionskosten führen private Verhandlungen zu einem effizienten Ergebnis – unabhängig von der Eigentumsverteilung.",
+      "src": "VWL Kap. F; Probeklausur EVWL, Aufgabe 1.5",
+      "diagram": "externality"
+    },
+    {
+      "q": "Eine Kreuzfahrt verursacht 1000 € externen Schaden pro Passagier. Wie hoch muss die Pigou-Steuer sein?",
+      "o": [
+        "800 €",
+        "1000 €",
+        "1200 €",
+        "1800 €"
+      ],
+      "c": 1,
+      "s": "Die Pigou-Steuer wird in Höhe der marginalen externen Kosten erhoben = 1000 € pro Passagier. Dadurch wird die private Angebotskurve zur sozialen Grenzkostenkurve.",
+      "src": "VWL Kap. F; Probeklausur EVWL, Aufgabe 2.5",
+      "diagram": "externality"
+    },
+    {
+      "q": "Der Nettowohlfahrtsverlust einer Steuer ist umso GRÖSSER, je...",
+      "o": [
+        "elastischer die Angebotskurve ist",
+        "unelastischer die Nachfragekurve ist",
+        "niedriger der Steuersatz ist",
+        "weniger Handelsmöglichkeiten unterbunden werden"
+      ],
+      "c": 0,
+      "s": "Der DWL ist umso größer, je ELASTISCHER Angebot und Nachfrage sind (weil mehr Transaktionen unterbunden werden). Bei unelastischer Nachfrage reagieren Konsumenten kaum → kleiner DWL.",
+      "src": "VWL Kap. E; Probeklausur EVWL, Aufgabe 1.6"
+    },
+    {
+      "q": "Ein Streaming-Film (z.B. Netflix) ist am ehesten...",
+      "o": [
+        "Ein privates Gut",
+        "Ein Clubgut (ausschließbar, nicht rivalisierend)",
+        "Ein öffentliches Gut",
+        "Ein Allmendegut"
+      ],
+      "c": 1,
+      "s": "Clubgut = AUSSCHLIEẞBAR (Paywall) aber NICHT RIVALISIEREND (Nutzung durch eine Person schadet nicht anderen). Netflix ist ein klassisches Clubgut.",
+      "src": "VWL Kap. F; Probeklausur EVWL, Aufgabe 1.4",
+      "diagram": "wirtschaftskreislauf"
+    },
+    {
+      "q": "Die Kreuzfahrtbranche hat negative Externalitäten. Die sozialen Grenzkosten liegen...",
+      "o": [
+        "Unter der privaten Angebotskurve",
+        "Über der privaten Angebotskurve (um den externen Schaden)",
+        "Auf der Nachfragekurve",
+        "Gleich hoch wie die Nachfrage"
+      ],
+      "c": 1,
+      "s": "SK = PK + externer Schaden. Die sozialen Grenzkostenkurve liegt ÜBER der privaten Angebotskurve. Markt produziert zu viel.",
+      "src": "VWL Kap. F; Probeklausur EVWL, Aufgabe 2.2",
+      "diagram": "externality"
+    },
+    {
+      "q": "Welche Maßnahme kann eine negative Externalität korrigieren?",
+      "o": [
+        "Subventionierung der Verschmutzer",
+        "Pigou-Steuer in Höhe des externen Schadens",
+        "Verbot allen Handels",
+        "Nichts, Externalitäten sind unlösbar"
+      ],
+      "c": 1,
+      "s": "Die Pigou-Steuer internalisiert die externen Kosten. Sie wird in Höhe des Grenzschadens erhoben und verschiebt die private Angebotskurve nach oben → effiziente Menge.",
+      "src": "VWL Kap. F; Probeklausur EVWL, Aufgabe 2.7"
+    },
+    {
+      "q": "Bei erheblichen Transaktionskosten greift das Coase-Theorem...",
+      "o": [
+        "Besonders gut",
+        "Gar nicht – privates Verhandeln führt nicht zum effizienten Ergebnis",
+        "Nur bei klaren Eigentumsrechten",
+        "Nur beim Staat"
+      ],
+      "c": 1,
+      "s": "Bei hohen Transaktionskosten (viele Beteiligte) scheitert private Verhandlung. Das Marktgleichgewicht bleibt ineffizient → Staatseingriff nötig.",
+      "src": "VWL Kap. F; Probeklausur EVWL, Aufgabe 2.8"
+    },
+    {
+      "q": "Ein bindender Höchstpreis von 4 € (bei Gleichgewichtspreis 8 €) führt zu...",
+      "o": [
+        "Nachfrageüberschuss (Knappheit)",
+        "Angebotsüberschuss",
+        "Markt im Gleichgewicht",
+        "Steigendem Angebot"
+      ],
+      "c": 0,
+      "s": "Bei Preis unter dem Gleichgewicht: Nachfrage > Angebot → Nachfrageüberschuss (Knappheit). Konsumenten wollen mehr kaufen, als angeboten wird.",
+      "src": "VWL Kap. E; Probeklausur EVWL, Aufgabe 4.4",
+      "diagram": "preiskontrolle"
+    },
+    {
+      "q": "Zwei identische Firmen im Cournot-Duopol stehen einer linearen Marktnachfrage P = 120 - Q gegenüber. Die Grenzkosten beider Firmen sind konstant bei MC = 30. Wie hoch ist die Gleichgewichtsmenge q* pro Firma?",
+      "o": [
+        "q* = 30",
+        "q* = 45",
+        "q* = 15",
+        "q* = 20"
+      ],
+      "c": 0,
+      "s": "Im Cournot-Wettbewerb bestimmen Duopolisten ihre Reaktionsfunktionen. Für Firma 1 gilt die Gewinnfunktion pi1 = (120 - q1 - q2) * q1 - 30*q1. Ableiten nach q1 und Nullsetzen ergibt die Reaktionsfunktion: q1*(q2) = (90 - q2) / 2. Wegen Symmetrie (q1 = q2 = q*) gilt: q* = (90 - q*) / 2 => 2q* = 90 - q* => 3q* = 90 => q* = 30. Jedes Unternehmen bietet im Gleichgewicht 30 Einheiten an (Gesamtmenge Q = 60, Preis P = 60).",
+      "src": "VWL Mikroökonomie - Oligopole"
+    },
+    {
+      "q": "Im IS-LM-Modell einer geschlossenen Volkswirtschaft führt eine restriktive Geldpolitik der Zentralbank (Senkung der nominalen Geldmenge) zu welchen kurzfristigen Anpassungen bei Zinssatz und Realeinkommen?",
+      "o": [
+        "Der Zinssatz steigt, das Realeinkommen sinkt",
+        "Der Zinssatz sinkt, das Realeinkommen steigt",
+        "Sowohl der Zinssatz als auch das Realeinkommen steigen",
+        "Der Zinssatz bleibt unverändert, das Realeinkommen sinkt"
+      ],
+      "c": 0,
+      "s": "Eine restriktive Geldpolitik (Senkung der nominalen Geldmenge) verschiebt die LM-Kurve nach links/oben. Am Geldmarkt entsteht eine Übernachfrage nach Geld, weshalb der Zinssatz steigt. Der höhere Zinssatz dämpft die zinssensitiven Investitionen der Unternehmen, was über den Multiplikatoreffekt zu einem Rückgang des Realeinkommens (BIP) führt.",
+      "src": "VWL Makroökonomie - IS-LM"
+    },
+    {
+      "q": "Was beschreibt die 'Golden Rule' der Akkumulation im Solow-Wachstumsmodell einer Volkswirtschaft?",
+      "o": [
+        "Diejenige Sparquote, die den langfristigen Pro-Kopf-Konsum im Steady State maximiert",
+        "Diejenige Sparquote, die das Wirtschaftswachstum unendlich beschleunigt",
+        "Den Punkt, an dem die Sparquote genau der Abschreibungsrate der Maschinen entspricht",
+        "Die optimale staatliche Verschuldungsquote für Schwellenländer"
+      ],
+      "c": 0,
+      "s": "Die 'Golden Rule' der Kapitalakkumulation bezeichnet im Solow-Modell den Zustand im langfristigen Gleichgewicht (Steady State), in dem die Sparquote so gewählt wird, dass der Pro-Kopf-Konsum der Bevölkerung maximiert wird. An diesem Punkt entspricht die Grenzproduktivität des Kapitals der Summe aus Abschreibungsrate, Bevölkerungswachstum und technologischem Fortschritt.",
+      "src": "VWL Makroökonomie - Wachstumstheorie"
+    },
+    {
+      "q": "Welche drei Faktoren verschieben die gesamtwirtschaftliche Nachfragekurve (AD) nach RECHTS? (3-von-5 richtig)",
+      "o": [
+        "Expansive Geldpolitik (Zinssenkung)",
+        "Steuererhöhung",
+        "Staatsausgaben steigen",
+        "Exportnachfrage sinkt",
+        "Konsumausgaben steigen wegen höherem Vermögen"
+      ],
+      "c": [
+        0,
+        2,
+        4
+      ],
+      "type": "ma-x",
+      "exactCount": 3,
+      "s": "AD verschiebt sich nach rechts bei: expansiver Geldpolitik (C↑, I↑), höheren Staatsausgaben (G↑), steigenden Konsumausgaben (C↑). Steuererhöhung senkt C → AD links. Exportrückgang senkt NX → AD links.",
+      "src": "VWL Makroökonomie - AD-AS-Modell, IS-LM",
+      "points": 4
+    },
+    {
+      "q": "BIP = C + I + G + NX. Gegeben: C = 800 Mrd, I = 200 Mrd, G = 300 Mrd, Export = 150 Mrd, Import = 100 Mrd. Berechnen Sie das BIP.",
+      "o": [],
+      "c": "1350",
+      "acceptable": [
+        "1.350",
+        "1350 Mrd"
+      ],
+      "type": "calc",
+      "tolerance": 1,
+      "s": "NX = Export - Import = 150 - 100 = 50. BIP = 800 + 200 + 300 + 50 = 1.350 Mrd.",
+      "src": "VWL Makroökonomie - BIP-Berechnung, Kap H",
+      "points": 2
+    },
+    {
+      "q": "Ordnen Sie die Phasen des Konjunkturzyklus in der richtigen Reihenfolge!",
+      "o": [
+        "Aufschwung (Expansion)",
+        "Boom (Hochkonjunktur)",
+        "Abschwung (Rezession)",
+        "Tiefpunkt (Depression)"
+      ],
+      "correctOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "type": "sort",
+      "s": "Konjunkturzyklus: 1) Aufschwung (Expansion, Wachstum), 2) Boom (Hochkonjunktur, Überhitzung), 3) Abschwung (Rezession, Abkühlung), 4) Tiefpunkt (Depression).",
+      "src": "VWL Makroökonomie - Konjunktur, Kap H",
+      "points": 3
+    },
+    {
+      "q": "Welche beiden geldpolitischen Instrumente gehören zur expansiven Geldpolitik der EZB? (2-von-4)",
+      "o": [
+        "Leitzins senken",
+        "Mindestreservesatz erhöhen",
+        "Offenmarktgeschäfte (Ankauf von Wertpapieren)",
+        "Leitzins erhöhen"
+      ],
+      "c": [
+        0,
+        2
+      ],
+      "type": "ma-x",
+      "exactCount": 2,
+      "s": "Expansive Geldpolitik: Leitzinssenkung stimuliert Kreditnachfrage, Offenmarktankäufe erhöhen die Geldmenge.",
+      "src": "VWL Makroökonomie - Geldpolitik, IS-LM",
+      "points": 3
     }
   ],
   "wpr": [
@@ -7017,18 +9461,6 @@
       "c": 0,
       "s": "§ 1 HGB: 'Kaufmann ist, wer ein Handelsgewerbe betreibt.' Ein Handelsgewerbe ist jeder Gewerbebetrieb, der einen nach Art und Umfang in kaufmännischer Weise eingerichteten Geschäftsbetrieb erfordert (§ 1 II). Arten: Istkaufmann (§ 1), Kannkaufmann (§ 2), Formkaufmann (§ 6: GmbH, AG), Minderkaufmann (§ 4, abgeschafft).",
       "src": "WPR Foliensatz Kap. 6 'Handelsrecht', § 1 HGB"
-    },
-    {
-      "q": "Was ist eine Willenserklärung eines Geschäftsunfähigen (unter 7 Jahre)?",
-      "o": [
-        "Nichtig (§ 105 BGB)",
-        "Anfechtbar",
-        "Schwebend unwirksam",
-        "Immer gültig"
-      ],
-      "c": 0,
-      "s": "§ 105 I BGB: 'Die Willenserklärung eines Geschäftsunfähigen ist nichtig.' Geschäftsunfähig sind: Kinder unter 7 Jahren (§ 104 Nr. 1) und Personen, die dauerhaft krank/behindert sind (§ 104 Nr. 2). Beschränkt geschäftsfähig (7-17 Jahre): Willenserklärung schwebend unwirksam (§ 108) – Zustimmung der Eltern erforderlich.",
-      "src": "WPR Foliensatz Kap. 2, §§ 104-105 BGB"
     },
     {
       "q": "Was ist 'in dubio pro reo'?",
@@ -8418,6 +10850,950 @@
       "acceptable": [
         "Handelsgesetzbuch"
       ]
+    },
+    {
+      "q": "Die Schwangere S arbeitet in einem Betrieb mit 15 Vollzeitmitarbeitern seit 2 Jahren. Der Arbeitgeber spricht am 01.09. eine ordentliche betriebsbedingte Kündigung aus. S teilt dem Arbeitgeber am 10.09. ihre Schwangerschaft mit.\n\nWie ist die Rechtslage bezüglich der ausgesprochenen Kündigung?",
+      "type": "mc",
+      "points": 10,
+      "o": [
+        "Die Kündigung ist unwirksam, da der Sonderkündigungsschutz nach dem Mutterschutzgesetz (§ 17 MuSchG) greift.",
+        "Die Kündigung ist wirksam, da der Arbeitgeber zum Kündigungszeitpunkt keine Kenntnis der Schwangerschaft hatte.",
+        "Die Kündigung ist schwebend unwirksam und wird erst mit der Entbindung wirksam.",
+        "Die Kündigung ist wirksam, da der Betrieb weniger als 20 Mitarbeiter hat und somit kein Kündigungsschutz besteht."
+      ],
+      "c": 0,
+      "s": "Nach § 17 Mutterschutzgesetz (MuSchG) ist die Kündigung während der Schwangerschaft unzulässig, wenn dem Arbeitgeber die Schwangerschaft bekannt war oder innerhalb von 2 Wochen nach Erhalt der Kündigung mitgeteilt wird. Da die Mitteilung innerhalb von 9 Tagen erfolgte, ist die Kündigung nichtig (§ 134 BGB i.V.m. § 17 MuSchG). Dies gilt unabhängig von der Betriebsgröße.",
+      "src": "WPR Foliensatz Kap. 2, §§ 104-105 BGB"
+    },
+    {
+      "q": "Welche Pflichten hat der Verkäufer gemäß § 433 Abs. 1 BGB?",
+      "o": [
+        "Nur die Übergabe der Sache",
+        "Übergabe der Sache und Verschaffung des Eigentums",
+        "Zahlung des Kaufpreises",
+        "Nur Verschaffung des Besitzes"
+      ],
+      "c": 1,
+      "s": "§ 433 I 1 BGB: Verkäufer muss die Sache ÜBERGEBEN und das EIGENTUM verschaffen. Die Kaufpreiszahlung trifft den Käufer (§ 433 II).",
+      "src": "WPR Foliensatz Kap. 7, § 433 BGB"
+    },
+    {
+      "q": "Was bedeutet der Eigentumsvorbehalt rechtlich?",
+      "o": [
+        "Käufer darf die Sache nicht nutzen",
+        "Eigentumsübertragung unter aufschiebender Bedingung (§ 158 I): erst bei voller Zahlung",
+        "Verkäufer behält das Nutzungsrecht",
+        "Kaufvertrag wird erst bei Zahlung geschlossen"
+      ],
+      "c": 1,
+      "s": "Beim Eigentumsvorbehalt wird die Eigentumsübertragung bedingt (§ 158 I): Der Käufer erhält Besitz/Nutzung, wird aber erst mit voller Kaufpreiszahlung Eigentümer.",
+      "src": "WPR Foliensatz Kap. 7, Eigentumsvorbehalt"
+    },
+    {
+      "q": "Wann verjährt der Kaufpreisanspruch (§ 433 II) regelmäßig?",
+      "o": [
+        "Nach 10 Jahren",
+        "Nach 30 Jahren",
+        "Nach 3 Jahren ab Jahresende, bei Kenntnis",
+        "Nach 6 Monaten"
+      ],
+      "c": 2,
+      "s": "Der Zahlungsanspruch unterliegt der regelmäßigen Verjährung (§ 195 = 3 Jahre). Beginn: Jahresende, wenn Anspruch entstand und Gläubiger Kenntnis erlangte (§ 199).",
+      "src": "WPR Foliensatz Kap. 7, § 195 BGB"
+    },
+    {
+      "q": "Was bedeutet das Trennungs- und Abstraktionsprinzip?",
+      "o": [
+        "Verpflichtungs- und Verfügungsgeschäft sind getrennt, Wirksamkeit unabhängig",
+        "Verträge müssen schriftlich getrennt sein",
+        "Käufer und Verkäufer verhandeln räumlich getrennt",
+        "Schuldrecht und Sachenrecht gelten in verschiedenen Ländern"
+      ],
+      "c": 0,
+      "s": "Verpflichtungsgeschäft (Kaufvertrag) und Verfügungsgeschäft (Übereignung) sind rechtlich getrennt. Nach dem Abstraktionsprinzip bleibt die Übereignung wirksam, auch wenn der Kaufvertrag nichtig ist.",
+      "src": "WPR Foliensatz Kap. 3, Trennungs-/Abstraktionsprinzip"
+    },
+    {
+      "q": "Im Schaufenster steht versehentlich 1.200 € statt 2.100 €. Was gilt?",
+      "o": [
+        "Verkäufer muss für 1.200 € liefern",
+        "Schaufensterauslage ist nur invitatio ad offerendum (Aufforderung zum Angebot)",
+        "Käufer bekommt den Artikel gratis",
+        "Vertrag ist nichtig wegen Irrtum"
+      ],
+      "c": 1,
+      "s": "Eine Schaufensterauslage ist eine invitatio ad offerendum, kein verbindliches Angebot. Ein Vertrag erfordert Angebot + Annahme mit übereinstimmendem Willen.",
+      "src": "WPR Foliensatz – Fallbeispiel, invitatio ad offerendum"
+    },
+    {
+      "q": "Was ist die Prokura gemäß § 48 HGB?",
+      "o": [
+        "Vollmacht für Familienangehörige",
+        "Besondere Handlungsvollmacht, nur von Kaufmann (§ 1 HGB) erteilbar, gesetzlich nicht einschränkbar",
+        "Automatische Vollmacht für alle Arbeitnehmer",
+        "Vollmacht nur für interne Angelegenheiten"
+      ],
+      "c": 1,
+      "s": "Prokura = stärkste Handlungsvollmacht. Nur von Kaufmann (§§ 1 ff. HGB) erteilbar. Umfang gesetzlich festgelegt (§§ 49 f. HGB) und NICHT einschränkbar.",
+      "src": "WPR Foliensatz Kap. 6, § 48 HGB"
+    },
+    {
+      "q": "Wann trat das HGB in Kraft?",
+      "o": [
+        "01.01.1900",
+        "01.01.2000",
+        "26.04.1892",
+        "01.01.1950"
+      ],
+      "c": 0,
+      "s": "HGB trat am 01.01.1900 (gleichzeitig mit dem BGB) in Kraft. Es regelt die Sonderrechte der Kaufleute und ergänzt das BGB im Handelsverkehr.",
+      "src": "WPR Foliensatz Kap. 6, HGB"
+    },
+    {
+      "q": "Wie ist das Verhältnis von BGB und HGB?",
+      "o": [
+        "HGB verdrängt BGB vollständig in der Wirtschaft",
+        "BGB = allgemeines Privatrecht; HGB = Sonderprivatrecht der Kaufleute, ergänzt das BGB",
+        "HGB gilt nur für Staatsangehörige",
+        "Beide gelten nur für juristische Personen"
+      ],
+      "c": 1,
+      "s": "BGB = allgemeines Privatrecht. HGB = Sonderprivatrecht der Kaufleute, ergänzt/modifiziert das BGB im Handelsverkehr. Beide gelten nebeneinander.",
+      "src": "WPR Foliensatz Kap. 6, BGB/HGB"
+    },
+    {
+      "q": "Welche Aussage zur Prokura ist richtig?",
+      "o": [
+        "Kann beliebig eingeschränkt werden",
+        "Umfang gesetzlich festgelegt, nicht einschränkbar (§§ 49 f. HGB)",
+        "Darf nur von Privatpersonen erteilt werden",
+        "Erlischt automatisch nach einem Jahr"
+      ],
+      "c": 1,
+      "s": "Die Prokura ist gesetzlich nicht einschränkbar (§§ 49 f. HGB). Eine inhaltliche Beschränkung gegenüber Dritten ist unwirksam – gerade um den Rechtsverkehr zu schützen.",
+      "src": "WPR Foliensatz Kap. 6, §§ 49 f. HGB"
+    },
+    {
+      "q": "Woraus wird Besitz nach § 854 Abs. 1 BGB erworben?",
+      "o": [
+        "Durch bloßen Vertrag",
+        "Durch bewusste Erlangung der tatsächlichen Sachherrschaft",
+        "Durch Eintragung im Grundbuch",
+        "Durch Verfügungsberechtigung"
+      ],
+      "c": 1,
+      "s": "§ 854 I BGB: Besitz = Erlangung der tatsächlichen Sachherrschaft. Besitz ist rein faktisch, nicht rechtlich.",
+      "src": "WPR Foliensatz Kap. 8, § 854 BGB"
+    },
+    {
+      "q": "Wer ist Besitzdiener nach § 855 BGB?",
+      "o": [
+        "Der Eigentümer der Sache",
+        "Übt Sachherrschaft kraft Weisung eines anderen aus, ist selbst kein Besitzer",
+        "Stets mittelbarer Besitzer",
+        "Muss im Handelsregister stehen"
+      ],
+      "c": 1,
+      "s": "Besitzdiener übt die Sachherrschaft in sozialer Abhängigkeitsverhältnis (kraft Weisung) aus. Er ist kein mittelbarer Besitzer.",
+      "src": "WPR Foliensatz Kap. 8, § 855 BGB"
+    },
+    {
+      "q": "Was regelt § 903 BGB (Inhalt des Eigentums)?",
+      "o": [
+        "Erwerb des mittelbaren Besitzes",
+        "Übertragung durch Einigung und Übergabe",
+        "Befugnis des Eigentümers, nach Belieben zu verfügen und andere auszuschließen",
+        "Pflicht zur Herausgabe"
+      ],
+      "c": 2,
+      "s": "§ 903 BGB: Eigentümer darf mit der Sache nach Belieben verfahren und andere von jeder Einwirkung ausschließen (soweit nicht Gesetz/Rechte Dritter).",
+      "src": "WPR Foliensatz Kap. 8, § 903 BGB"
+    },
+    {
+      "q": "Welche Voraussetzungen braucht die Übereignung beweglicher Sachen (§ 929 BGB)?",
+      "o": [
+        "Nur notarieller Kaufvertrag",
+        "Einigung, Übergabe, Einigsein, Verfügungsberechtigung",
+        "Grundbuch-Eintragung",
+        "Besitzkonstitut zwingend"
+      ],
+      "c": 1,
+      "s": "§ 929: Einigung (dinglicher Vertrag) + Übergabe + dass Einigung bei Übergabe noch besteht + Verfügungsberechtigung.",
+      "src": "WPR Foliensatz Kap. 8, § 929 BGB"
+    },
+    {
+      "q": "Wann kann ein Gutgläubiger Eigentum erwerben, obwohl Veräußerer NICHT Eigentümer ist (§§ 932 ff. BGB)?",
+      "o": [
+        "Nur bei notariellem Vertrag",
+        "Verkehrsgeschäft, guter Glaube (vermutet, § 932 II), Sache nicht abhandengekommen (§ 935)",
+        "Ausschließlich bei gestohlenen Sachen",
+        "Nur bei Handelsregister-Eintragung"
+      ],
+      "c": 1,
+      "s": "Gutgläubiger Erwerb: Verkehrsgeschäft + guter Glaube (vermutet) + Sache nicht abhandengekommen (§ 935). Bei Abhandenkommen: kein Schutz.",
+      "src": "WPR Foliensatz Kap. 8, §§ 932-935 BGB"
+    },
+    {
+      "q": "Was ist ein Eigentumsvorbehalt rechtlich?",
+      "o": [
+        "Unverbindliches Zahlungsversprechen",
+        "Bedingtes Rechtsgeschäft: Eigentumsübertragung nach § 158 I bis zur vollständigen Zahlung bedingt",
+        "Grundbuch-Eintragung nach § 873",
+        "Sofortiger Eigentumsübergang"
+      ],
+      "c": 1,
+      "s": "Eigentumsvorbehalt: Eigentumsübertragung (§§ 929, 158 I BGB) unter aufschiebender Bedingung = vollständige Kaufpreiszahlung.",
+      "src": "WPR Foliensatz Kap. 8, § 158 I BGB"
+    },
+    {
+      "q": "Wer ist Kaufmann im Sinne des § 1 HGB?",
+      "o": [
+        "Jeder, der Waren einkauft und verkauft",
+        "Wer ein Handelsgewerbe betreibt",
+        "Nur Aktiengesellschaften",
+        "Jeder Freiberufler"
+      ],
+      "c": 1,
+      "s": "Kaufmann ist nach § 1 Abs. 1 HGB, wer ein Handelsgewerbe betreibt.",
+      "src": "WPR Handelsrecht"
+    },
+    {
+      "q": "Welches Recht steht dem Käufer bei einer mangelhaften Lieferung nach § 437 BGB primär zu?",
+      "o": [
+        "Rücktritt vom Vertrag",
+        "Minderung des Kaufpreises",
+        "Nacherfüllung (Beseitigung des Mangels oder Lieferung einer mangelfreien Sache)",
+        "Schadensersatz statt der Leistung"
+      ],
+      "c": 2,
+      "s": "Das Recht auf Nacherfüllung (§ 439 BGB) ist im deutschen Gewährleistungsrecht primär (Vorrang der Nacherfüllung).",
+      "src": "WPR Kaufrecht / Verbraucherschutz"
+    },
+    {
+      "q": "Wann geht die Gefahr des zufälligen Untergangs beim Versendungskauf unter Verbrauchern (Verbrauchsgüterkauf, § 474 BGB) auf den Käufer über?",
+      "o": [
+        "Bei Übergabe der Ware an den Transporteur",
+        "Erst mit der Übergabe der Ware an den Verbraucher (§ 475 Abs. 2 BGB)",
+        "Mit dem Abschluss des Kaufvertrags",
+        "Wenn die Ware das Lager des Verkäufers verlässt"
+      ],
+      "c": 1,
+      "s": "Beim Verbrauchsgüterkauf geht die Gefahr erst bei Übergabe an den Verbraucher über. § 447 BGB gilt hier im Regelfall nicht.",
+      "src": "WPR Kaufrecht / Verbraucherschutz"
+    },
+    {
+      "q": "Wie hoch ist die gesetzliche Verjährungsfrist für Mängelansprüche bei neu hergestellten beweglichen Sachen im Regelfall (§ 438 Abs. 1 Nr. 3 BGB)?",
+      "o": [
+        "6 Monate",
+        "1 Jahr",
+        "2 Jahre",
+        "3 Jahre"
+      ],
+      "c": 2,
+      "s": "Die Gewährleistungsfrist beträgt im Regelfall zwei Jahre ab Ablieferung der Sache.",
+      "src": "WPR Kaufrecht / Verbraucherschutz"
+    },
+    {
+      "q": "Was ist ein Sachmangel im Sinne des § 434 BGB?",
+      "o": [
+        "Wenn die Sache bei Gefahrübergang nicht die vereinbarte Beschaffenheit aufweist",
+        "Wenn ein Dritter Rechte an der Sache geltend machen kann",
+        "Wenn der Preis zu hoch war",
+        "Wenn der Käufer die Sache nicht mehr mag"
+      ],
+      "c": 0,
+      "s": "Ein Sachmangel liegt vor, wenn die Ist-Beschaffenheit bei Gefahrübergang von der vertraglich vereinbarten Soll-Beschaffenheit abweicht.",
+      "src": "WPR Kaufrecht / Verbraucherschutz"
+    },
+    {
+      "q": "Wer trägt im Zivilprozess grundsätzlich die Beweislast für eine anspruchsbegründende Tatsache?",
+      "o": [
+        "Der Richter",
+        "Die Partei, die sich auf diese Tatsache beruft, um eine ihr günstige Rechtsfolge abzuleiten",
+        "Stets der Beklagte",
+        "Immer der Kläger"
+      ],
+      "c": 1,
+      "s": "Im Zivilprozess trägt jede Partei die Beweislast für die Voraussetzungen der ihr günstigen Rechtsnorm (Grundsatz).",
+      "src": "WPR Foliensatz – Beweis"
+    },
+    {
+      "q": "Welche Ausnahme von den allgemeinen Beweislastregeln gilt beim Verbrauchsgüterkauf innerhalb der ersten Monate (§ 477 BGB)?",
+      "o": [
+        "Eine Beweislastumkehr zugunsten des Verbrauchers bezüglich des Vorliegens des Mangels bei Gefahrübergang",
+        "Der Verbraucher muss gar nichts beweisen",
+        "Der Unternehmer entscheidet, wer die Beweislast trägt",
+        "Es gilt keine Ausnahme"
+      ],
+      "c": 0,
+      "s": "Zeigt sich innerhalb der ersten Monate (gesetzlich geregelt) ein Sachmangel, wird vermutet, dass dieser bereits bei Gefahrübergang vorlag (Beweislastumkehr).",
+      "src": "WPR Foliensatz – Beweis"
+    },
+    {
+      "q": "A kauft im Namen seines Freundes B bei C ein edles Gemälde. Er macht jedoch weder beim Verkaufsgespräch noch beim Vertragsabschluss deutlich, dass er für B handelt. C geht davon aus, dass A für sich selbst kauft. Wer wird Vertragspartner des C?",
+      "o": [
+        "A wird Vertragspartner (Eigengeschäft nach dem Offenkundigkeitsprinzip, paragraph 164 II BGB)",
+        "B wird Vertragspartner, da A Vertretungsmacht besaß und im Innenverhältnis für B handeln sollte",
+        "Der Vertrag ist schwebend unwirksam, da C getäuscht wurde",
+        "Es kommt überhaupt kein wirksamer Vertrag zustande, da der Wille nicht mit der Erklärung übereinstimmt"
+      ],
+      "c": 0,
+      "s": "Nach dem Offenkundigkeitsprinzip (paragraph 164 I BGB) muss ein Vertreter im Namen des Vertretenen handeln, damit die Wirkungen unmittelbar für diesen eintreten. Tritt dieser Wille nicht erkennbar hervor, so kommt das Geschäft mangels Offenkundigkeit mit dem Vertreter selbst zustande (Eigengeschäft des Vertreters, paragraph 164 II BGB). Ein Anfechtungsrecht wegen Irrtums ist nach paragraph 164 II BGB ausgeschlossen.",
+      "src": "WPR BGB AT - Vertretung"
+    },
+    {
+      "q": "K kauft von Händler V einen neuen Fernseher. Nach 2 Wochen zeigt das Bild heftige Streifen (Sachmangel). K verlangt von V sofort ein fabrikneues Ersatzgerät. V weigert sich und will das Gerät stattdessen zunächst zweimal reparieren. Wer ist im Recht?",
+      "o": [
+        "K ist im Recht, da der Käufer die Art der Nacherfüllung (Reparatur oder Neulieferung) grundsätzlich frei wählen darf (paragraph 439 I BGB)",
+        "V ist im Recht, da der Verkäufer immer das Recht auf zwei Nachbesserungsversuche hat, bevor eine Neulieferung verlangt werden kann",
+        "V ist im Recht, da eine Neulieferung bei Vorliegen eines Mangels gesetzlich generell erst nach Fehlschlagen der Reparatur zulässig ist",
+        "Niemand, das Gesetz verlangt bei Mängeln im ersten Monat zwingend eine gütliche Einigung"
+      ],
+      "c": 0,
+      "s": "Gemäß paragraph 439 I BGB kann der Käufer als Nacherfüllung nach seiner Wahl die Beseitigung des Mangels (Reparatur) oder die Lieferung einer mangelfreien Sache (Neulieferung) verlangen. Der Verkäufer kann die gewählte Art der Nacherfüllung nur verweigern, wenn sie unmöglich ist oder für ihn mit unverhältnismäßigen Kosten verbunden wäre (paragraph 439 IV BGB). Das angebliche Recht des Verkäufers auf 'zwei Reparaturversuche' betrifft nur das Fehlschlagen der Nachbesserung für einen anschließenden Rücktritt oder Schadensersatz, schränkt aber das primäre Wahlrecht des Käufers nicht ein.",
+      "src": "WPR Schuldrecht - Kaufrecht"
+    },
+    {
+      "q": "Zwei Jugendliche A und B werfen aus Übermut gemeinsam Kieselsteine auf parkende Autos. Ein Stein zertrümmert die Windschutzscheibe eines PKWs im Wert von 1.500 €. Es lässt sich im Nachhinein absolut nicht feststellen, wessen Stein die Scheibe getroffen hat. Müssen A und B haften?",
+      "o": [
+        "Ja, beide haften als Gesamtschuldner für den vollen Schaden in Höhe von 1.500 € nach paragraph 830 I 2 BGB",
+        "Nein, da im Zweifel für den Angeklagten gilt und keinem die Tat individuell nachgewiesen werden kann",
+        "Sie haften jeweils nur für die Hälfte des Schadens (750 €), da der Verursacher unklar ist",
+        "Es haftet nur die Haftpflichtversicherung der Eltern im Rahmen der Aufsichtspflichtverletzung"
+      ],
+      "c": 0,
+      "s": "Kann nachgewiesen werden, dass mehrere Beteiligte eine rechtswidrige Tat begangen haben, lässt sich aber nicht ermitteln, wer von ihnen den konkreten Schaden verursacht hat, haftet jeder für den Schaden (paragraph 830 I S. 2 BGB). Dies dient dem Schutz des Geschädigten vor Gefährdungssituationen. A und B haften als Gesamtschuldner für den gesamten Schaden (paragraph 840 BGB).",
+      "src": "WPR Deliktsrecht - paragraph 830 BGB"
+    },
+    {
+      "q": "Welche drei der folgenden Gründe führen zur Nichtigkeit eines Rechtsgeschäfts? (3-von-5 richtig)",
+      "o": [
+        "Geschäftsunfähigkeit (§104 BGB)",
+        "Anfechtung wegen Irrtums (§119 BGB)",
+        "Sittenwidrigkeit (§138 BGB)",
+        "Wucher (§138 Abs. 2 BGB)",
+        "Arglistige Täuschung (§123 BGB)"
+      ],
+      "c": [
+        0,
+        2,
+        3
+      ],
+      "type": "ma-x",
+      "exactCount": 3,
+      "s": "Nichtigkeit: §104 (Geschäftsunfähigkeit), §138 (Sittenwidrigkeit + Wucher). Anfechtung (§119, §123) macht das RG nicht nichtig, sondern ex tunc anfechtbar (§142).",
+      "src": "WPR - Nichtigkeit vs. Anfechtbarkeit, §§104-142 BGB",
+      "points": 4
+    },
+    {
+      "q": "Ordnen Sie die Vertragsschlussschritte nach BGB in die richtige Reihenfolge!",
+      "o": [
+        "Antrag (§145 BGB)",
+        "Annahme (§147 BGB)",
+        "Wirksamwerden (§130 BGB)",
+        "Erfüllung (§362 BGB)"
+      ],
+      "correctOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "type": "sort",
+      "s": "1) Antrag (§145: Wer einen Antrag macht, ist daran gebunden). 2) Annahme (§147: sofortige Annahme). 3) Wirksamwerden (§130: WE wirksam bei Zugang). 4) Erfüllung (§362: Erlöschen des Schuldverhältnisses).",
+      "src": "WPR - Vertragsschluss, §§145-147 BGB",
+      "points": 3
+    },
+    {
+      "q": "Welche beiden der folgenden Aussagen zur Stellvertretung sind KORREKT? (2-von-4)",
+      "o": [
+        "Der Vertreter handelt im eigenen Namen für den Vertretenen",
+        "Der Vertreter muss eigene Willenserklärung abgeben (§164)",
+        "Der Vertretene haftet nicht für die Handlungen des Vertreters",
+        "Die Vertretungsmacht kann durch Vollmacht erteilt werden (§167)"
+      ],
+      "c": [
+        1,
+        3
+      ],
+      "type": "ma-x",
+      "exactCount": 2,
+      "s": "§164: Stellvertreter gibt eigene WE ab, handelt im Namen des Vertretenen. §167: Vollmacht erteilt Vertretungsmacht. Der Vertretene haftet (§164: Wirkung für und gegen den Vertretenen).",
+      "src": "WPR - Stellvertretung, §§164-181 BGB",
+      "points": 3
+    },
+    {
+      "q": "Wann erfolgt die Abgabe einer empfangsbedürftigen Willenserklärung unter Abwesenden?",
+      "o": [
+        "Sobald der Erklärende die Erklärung so in Richtung auf den Empfänger auf den Weg gebracht hat, dass unter normalen Umständen mit dem Zugang zu rechnen ist.",
+        "Sobald die Erklärung in den Machtbereich des Empfängers gelangt ist.",
+        "Sobald der Erklärende seinen inneren Willen formuliert und handschriftlich fixiert hat.",
+        "Erst dann, wenn der Erklärende den Brief tatsächlich eigenhändig in einen öffentlichen Postbriefkasten eingeworfen hat."
+      ],
+      "c": 0,
+      "s": "Richtig: Abgabe und Zugang sind verschiedene Tatbestände. Die Abgabe erfolgt, wenn die Erklärung so in Richtung auf den Empfänger auf den Weg gebracht wurde, dass unter normalen Umständen mit dem Zugang zu rechnen ist (§ 130 Abs. 1 S. 1 BGB). Zugang = Machtbereich des Empfängers. Das Schreiben/Handschriftlich-Fixieren ist nur das interne Vorstadium.",
+      "src": "WPR Probeklausur B.1, § 130 Abs. 1 S. 1 BGB"
+    },
+    {
+      "t": "fitb",
+      "q": "V möchte seinen gebrauchten Gaming-PC an K verkaufen. Er schreibt am 10.10. einen Brief mit Angebot über 850 €. V wirft diesen Brief am selben Tag um 23:00 Uhr in den Hausbriefkasten des K. K kommt um 23:30 Uhr nach Hause und liest das Angebot sofort durch. Am 11.10. bereut V sein Angebot und wirft um 07:00 Uhr ein Widerrufsschreiben ein. K liest den Widerruf erst um 13:00 Uhr. Am 12.10. ruft K bei V an und nimmt das Angebot an. Zu Recht?\n\nV hat dem K ein Angebot unterbreitet, das dem K rechtlich bereits am ____ .10. zugegangen ist.\nDer Inhalt des Telefonats des K ist nach dem ____ Empfängerhorizont als Annahmeerklärung auszulegen.\nV könnte sein Angebot nach § ____ Abs. 1 S. ____ BGB widerrufen haben. Dies ist allerdings nur möglich bis ____.",
+      "c": "10; objektiven; 130; 2; zum Zugang des Angebots",
+      "acceptable": [
+        "10",
+        "objektiven",
+        "130",
+        "2",
+        "zum Zugang"
+      ],
+      "s": "Zugang am 10.10. durch tatsächliche Kenntnisnahme (23:30 Uhr, obwohl spät). Objektiver Empfängerhorizont. Widerruf nach § 130 Abs. 1 S. 2 BGB nur bis zum Zugang möglich. Widerruf am 11.10. zu spät → Angebot war bereits bindend. Ergänzungsfrage: § 148 BGB erlaubt Fristsetzung; zulässig.",
+      "src": "WPR Probeklausur B.2, §§ 130, 148 BGB"
+    },
+    {
+      "q": "Sie stehen beim Bäcker und kaufen ein belegtes Brötchen für 3,50 €. Durch die mündliche Einigung ist ein Kaufvertrag zustande gekommen. Dieser begründet für den Käufer die Pflicht zur Zahlung des Kaufpreises und zur ____ der gekauften Sache nach § 433 Abs. ____ BGB. Voraussetzung für die Eigentumsübertragung nach § ____ S. 1 BGB ist:",
+      "o": [
+        "Abnahme / 2 / 929 / Einigung über Eigentumswechsel und Übergabe der Sache (Richtig)",
+        "Abnahme / 2 / 929 / Dass das Geld passend bar bezahlt wird (Richtig)",
+        "Lieferung / 1 / 929 / Ein wirksamer Kaufvertrag (Richtig)",
+        "Abnahme / 2 / 929 / Ein wirksamer Kaufvertrag, Einigung und Übergabe, sowie Barzahlung (Richtig)"
+      ],
+      "c": 0,
+      "s": "§ 433 Abs. 2 BGB: Käufer muss Kaufpreis zahlen UND Sache abnehmen. Eigentumsübertragung nach § 929 S. 1 BGB: Einigung + Übergabe. Kein Kausalprinzip → Kaufpreiszahlung ist KEINE Voraussetzung (Trennungs- und Abstraktionsprinzip!).",
+      "src": "WPR Probeklausur B.3, §§ 433, 929 BGB"
+    },
+    {
+      "q": "Welche der folgenden Aussagen bzgl. der 'invitatio ad offerendum' sind richtig?",
+      "o": [
+        "Es handelt sich um eine verbindliche Willenserklärung des Verkäufers.",
+        "Das Ausstellen von Waren in einem Onlineshop ist rechtlich im Zweifel als invitatio ad offerendum zu qualifizieren.",
+        "Sie dient dem Schutz des Verkäufers vor Schadensersatzansprüchen wegen Doppelverkauf bei knapper Ware.",
+        "Eine invitatio ad offerendum kann durch ein einfaches 'Ja' des Kunden angenommen werden.",
+        "Sie ist begrifflich nur im Rahmen von Werkverträgen anwendbar."
+      ],
+      "c": 1,
+      "s": "Invitatio ad offerendum = Aufforderung zur Abgabe eines Angebots (KEIN verbindliches Angebot). Onlineshops mit 'In-den-Warenkorb'-Button = invitatio. Schutz bei Doppelverkauf = klassischer Zweck. 'Ja' des Kunden reicht nicht → Kunde gibt erst das Angebot ab. Nicht auf Werkverträge beschränkt.",
+      "src": "WPR Probeklausur B.4, invitatio ad offerendum"
+    },
+    {
+      "q": "Im Falle des geheimen Vorbehalts gem. § 116 Satz 1 BGB ('Guter Scherz')... (Nur eine Antwort!)",
+      "o": [
+        "ist die Willenserklärung stets von Anfang an nichtig.",
+        "ist die Erklärung wirksam, wenn der Erklärende sich insgeheim vorbehält, das Erklärte nicht zu wollen, und der andere Teil den Vorbehalt nicht kennt.",
+        "kann der Erklärende die Erklärung ohne Angabe von Gründen innerhalb von 14 Tagen widerrufen.",
+        "greift der Grundsatz falsa demonstratio non nocet."
+      ],
+      "c": 1,
+      "s": "§ 116 S. 1 BGB: Willenserklärung ist WIRKSAM, wenn Erklärender insgeheim vorbehält, das Erklärte nicht zu wollen, und Empfänger den Vorbehalt nicht kennt. Der Erklärende ist an seine Erklärung gebunden, auch wenn er sie nicht ernst meint.",
+      "src": "WPR Probeklausur B.5, § 116 BGB"
+    },
+    {
+      "q": "Weinhändler V schickt K ein Schreiben: 'Biete Ihnen 6 Flaschen Bordeaux für 120 € an. Wenn ich innerhalb von einer Woche nichts von Ihnen höre, gehe ich von Ihrer Zustimmung aus.' K liest das Schreiben, antwortet nicht. Ist nach Ablauf der Woche ein Vertrag zustande gekommen?",
+      "o": [
+        "Ja, da das Schweigen im Rechtsverkehr immer als Zustimmung gilt.",
+        "Ja, weil K das Angebot innerlich annehmen wollte und V das Schweigen so deklariert hat.",
+        "Nein, da Schweigen im deutschen Zivilrecht grundsätzlich keine Willenserklärung darstellt und V dem K keine Antwortpflicht auferlegen kann."
+      ],
+      "c": 2,
+      "s": "Schweigen ist grundsätzlich KEINE Willenserklärung im deutschen Zivilrecht. V kann dem K keine Antwortpflicht auferlegen. Auch wenn K innerlich zustimmen wollte, fehlt es an einer abgegebenen Annahmeerklärung.",
+      "src": "WPR Probeklausur B.6, Willenserklärungen"
+    },
+    {
+      "q": "Wann erlischt ein Angebot nach den §§ 146 ff. BGB?",
+      "o": [
+        "Verspätetes oder abänderndes Annahmeangebot gilt nach § 150 Abs. 2 BGB als Ablehnung verbunden mit neuem Antrag.",
+        "Ein unter Anwesenden gemachtes Angebot erlischt, wenn es nicht sofort angenommen wird.",
+        "Das Angebot erlischt automatisch, wenn der Empfänger vor der Annahme geschäftsunfähig wird.",
+        "Das Angebot erlischt, wenn der Antragende seine Meinung 24 Stunden nach Zugang per E-Mail widerruft."
+      ],
+      "c": 0,
+      "s": "§ 150 Abs. 2: Verspätete/abändernde Annahme = Ablehnung + neuer Antrag (RICHTIG). § 147 Abs. 1: Angebot unter Anwesenden erlischt bei Nicht-Annahme sofort (RICHTIG). § 153: Geschäftsunfähigkeit des Empfängers lässt Angebot im Zweifel fortbestehen (FALSCH). Widerruf nach Zugang: Angebot ist bindend, § 145 BGB (FALSCH).",
+      "src": "WPR Probeklausur B.7, §§ 146-153 BGB"
+    },
+    {
+      "q": "Der demente und im Vollrausch (3,5 Promille) befindliche Rentner R (88 Jahre) unterschreibt einen Vertrag. Juristisch ist er im Moment der Unterschrift...",
+      "o": [
+        "rechtsfähig, aber geschäftsunfähig.",
+        "weder rechtsfähig noch geschäftsfähig.",
+        "beschränkt geschäftsfähig.",
+        "sowohl rechts- wie geschäftsfähig."
+      ],
+      "c": 0,
+      "s": "Rechtsfähig ist jeder Mensch ab Geburt (§ 1 BGB) → R ist rechtsfähig. Geschäftsunfähig nach § 104 Nr. 2 BGB: Wer sich in einem die freie Willensbestimmung ausschließenden Zustand krankhafter Störung der Geistestätigkeit ODER im Vollrausch befindet. 3,5 Promille + Demenz → geschäftsunfähig.",
+      "src": "WPR Probeklausur B.8, §§ 1, 104 BGB"
+    },
+    {
+      "t": "fitb",
+      "q": "Der erkennbar 16-jährige M kauft im Autohaus des V ein Moped für 1.800 €. Er behauptet wahrheitswidrig, das Geld stamme aus einer Erbschaft. V hat das Moped auf Lager. Zwei Tage später ruft V die Eltern (E) an und erklärt, er fühle sich nicht gebunden. Die E erklären: 'Wir stimmen dem Kauf hiermit ausdrücklich zu!' Wie ist die Rechtslage?\n\nZwischen V und ____ könnte ein Kaufvertrag bestehen. Dieser ist in Ansehung des Alters des M ____ unwirksam. M ist noch nicht volljährig gemäß § ____ BGB, aber auch nicht geschäftsunfähig i.S.v. § 104 Nr. 1 BGB. Seine Willenserklärung wäre nach § ____ zunächst nur wirksam, wenn seine Eltern zuvor zugestimmt hätten oder das Rechtsgeschäft für ihn ____ vorteilhaft gewesen wäre. Letzteres ist bei einem Kaufvertrag für den Käufer ____.\nDanach hängt die Wirksamkeit des Kaufvertrages an der nachträglichen Zustimmung ('____') der E. Diese erfolgte zwar im Telefonat mit V; sie war aber rechtlich wirkungslos, weil zuvor V den Vertrag nach § ____ Abs. 1 BGB ____ hatte.",
+      "c": "M; schwebend; 2; 107; lediglich rechtlich; nachteilhaft; Genehmigung; 108; widerrufen",
+      "acceptable": [
+        "M",
+        "schwebend",
+        "2",
+        "107",
+        "lediglich rechtlich",
+        "nachteilhaft",
+        "Genehmigung",
+        "108",
+        "widerrufen"
+      ],
+      "s": "M = Volljährigkeit = 18 (§ 2 BGB). Schwebend unwirksam = Zustimmung noch möglich. § 107 BGB: Einwilligung der Eltern nötig, sofern nicht lediglich rechtlich vorteilhaft. Kaufvertrag = nachteilhaft für Käufer (Zahlungspflicht). Nachträgliche Zustimmung = Genehmigung (§ 108 BGB). Widerruf nach § 108 Abs. 1 BGB möglich. Minderjährigkeit erkennbar, aber wahrheitswidrige Angabe → unerheblich.",
+      "src": "WPR Probeklausur B.9, §§ 2, 104, 107, 108 BGB"
+    },
+    {
+      "q": "Verstößt eine Klausel in AGB gegen ein gesetzliches Klauselverbot ohne Wertungsmöglichkeit, so ist diese Klausel... (Nur eine Antwort!)",
+      "o": [
+        "wirksam, sofern der Kunde Kaufmann ist.",
+        "unwirksam nach § 309 BGB.",
+        "anfechtbar wegen arglistiger Täuschung.",
+        "automatisch Gegenstand einer richterlichen Vertragsanpassung."
+      ],
+      "c": 1,
+      "s": "§ 309 BGB enthält Klauselverbote ohne Wertungsmöglichkeit ('Black List'). Verstößt eine AGB-Klausel dagegen, ist sie unwirksam (§ 309 S. 1 BGB). Der Vertrag bleibt im Übrigen wirksam (§ 306 Abs. 2 BGB), anstelle der unwirksamen Klauseln treten die gesetzlichen Vorschriften.",
+      "src": "WPR Probeklausur B.10, § 309 BGB"
+    },
+    {
+      "t": "fitb",
+      "q": "Welche Aussagen zur aktiven Stellvertretung sind richtig/falsch? Wo ist sie geregelt?\n\nBei ihr gibt der Vertreter eine eigene Willenserklärung im Namen des Vertretenen ab. (Richtig/Falsch?)\nBei ihr nimmt der Vertreter bloß eine Erklärung für den Vertretenen entgegen. (Richtig/Falsch?)\nEin Botenbericht unterscheidet sich dadurch, dass der Bote keinen eigenen Entscheidungsspielraum hat. (Richtig/Falsch?)\nSie führt dazu, dass die Rechtsfolgen unmittelbar in der Person des Vertreters eintreten. (Richtig/Falsch?)\nGeregelt ist die Stellvertretung im Kern in § ____ Abs. ____ BGB.",
+      "c": "Richtig; Falsch; Richtig; Falsch; 164; 1",
+      "acceptable": [
+        "Richtig",
+        "Falsch",
+        "164",
+        "1"
+      ],
+      "s": "Aktive Stellvertretung: Vertreter gibt EIGENE WE im Namen des Vertretenen ab (RICHTIG). Erklärung entgegennehmen = passive Stellvertretung (FALSCH). Bote: kein Entscheidungsspielraum → Unterschied zur Stellvertretung (RICHTIG). Rechtsfolgen treffen den VERTRETENEN, nicht den Vertreter (FALSCH). § 164 Abs. 1 BGB.",
+      "src": "WPR Probeklausur B.11, § 164 BGB"
+    },
+    {
+      "q": "Welche Aussagen bezüglich der Offenkundigkeit bei der Stellvertretung sind richtig?",
+      "o": [
+        "Das Handeln im Namen des Vertretenen muss stets ausdrücklich im Vertragstext formuliert sein.",
+        "Tritt der Wille, in fremdem Namen zu handeln, nicht erkennbar hervor, kommt das Geschäft im Zweifel mit dem Vertreter selbst zustande (§ 164 Abs. 2 BGB).",
+        "Beim 'Geschäft für den, den es angeht' (Bargeschäfte des täglichen Lebens) ist das Offenkundigkeitsprinzip durchbrochen.",
+        "Eine Vertretung ohne Offenkundigkeit führt zwingend zur Nichtigkeit des gesamten Vertrags."
+      ],
+      "c": 1,
+      "s": "§ 164 Abs. 1 S. 2 BGB: Handeln im Namen kann sich auch aus den Umständen ergeben → nicht stets ausdrücklich (FALSCH). § 164 Abs. 2: Kein Offenkundigkeitswillen → Geschäft mit Vertreter (RICHTIG). Bargeschäfte = Offenkundigkeit entbehrlich (RICHTIG). Ohne Offenkundigkeit → Eigengeschäft, nicht Nichtigkeit (FALSCH).",
+      "src": "WPR Probeklausur B.12, § 164 BGB"
+    },
+    {
+      "q": "Welche Voraussetzungen müssen ZWINGEND kumulativ vorliegen für eine wirksame Stellvertretung?",
+      "o": [
+        "Zulässigkeit der Stellvertretung (kein höchstpersönliches Geschäft)",
+        "Abgabe einer eigenen Willenserklärung durch den Vertreter",
+        "Handeln im Namen des Vertretenen (Offenkundigkeit)",
+        "Bestehen einer Vertretungsmacht (Vollmacht oder gesetzliche Vertretung)",
+        "Die vorherige notarielle Beglaubigung der Vollmachtsurkunde"
+      ],
+      "c": 0,
+      "s": "Vier zwingende Voraussetzungen: (1) Zulässigkeit, (2) eigene WE des Vertreters, (3) Handeln im Namen (Offenkundigkeit), (4) Vertretungsmacht. NOTARIELLE Beglaubigung ist NICHT zwingend → § 167 Abs. 2 BGB: Vollmacht bedarf nicht der Form des Hauptgeschäfts.",
+      "src": "WPR Probeklausur B.13, § 164 Abs. 1 BGB"
+    },
+    {
+      "t": "sort",
+      "q": "Ordnen Sie das Prüfungsschema für die zivilrechtliche Prüfung einer Vollmacht (Rechtsgeschäftliche Vertretungsmacht) richtig an (1–4):",
+      "o": [
+        "Erlöschen der Vollmacht (z.B. § 168 BGB)",
+        "Erteilung der Vollmacht (§ 167 BGB)",
+        "Kein Überschreiten der Grenzen der Vollmacht (Umfang)",
+        "Bestehen einer wirksamen Vollmacht im Zeitpunkt des Vertragsschlusses"
+      ],
+      "correctOrder": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "s": "Prüfungsreihenfolge: (1) Erteilung der Vollmacht (§ 167 BGB) → (2) Bestehen im Zeitpunkt des Vertragsschlusses → (3) Erlöschen (§ 168 BGB) → (4) Grenzen/Umfang. Logisch: Erst Erteilung, dann Bestehen, dann Erlöschen, dann Umfang.",
+      "src": "WPR Probeklausur B.14, §§ 167, 168 BGB"
+    },
+    {
+      "q": "Käufer K möchte das Gericht Nr. 24 (Schnitzel, 15 €) bestellen. Er verspricht sich und sagt: 'Nummer 42' (Hummer, 65 €). Was für ein Irrtum liegt vor?",
+      "o": [
+        "Erklärungsirrtum",
+        "Eigenschaftsirrtum",
+        "Motivirrtum",
+        "Inhaltsirrtum"
+      ],
+      "c": 3,
+      "s": "Inhaltsirrtum (§ 119 Abs. 1 Alt. 1 BGB): K weiß genau was er sagt ('Nummer 42'), irrt sich aber über die BEDEUTUNG dieses Begriffs. Er dachte, 'Nr. 42' bedeute Schnitzel. Kein Erklärungsirrtum (Versprechen/Vertippen), sondern inhaltliches Missverständnis.",
+      "src": "WPR Probeklausur B.15, § 119 BGB"
+    },
+    {
+      "t": "fitb",
+      "q": "Füllen Sie die Lücken zum Thema Anfechtung korrekt aus!\n\nWird eine Willenserklärung erfolgreich angefochten, so ist sie als von ____ an als nichtig anzusehen (ex-tunc-Wirkung) gemäß § ____ Abs. 1 BGB. Wer den Schaden ersetzen muss, den der andere Teil dadurch erleidet, dass er auf die Gültigkeit der Erklärung vertraut hat (sog. ____ Interesse), ist in § ____ BGB geregelt. Dieser Schadensersatz ist begrenzt durch das sogenannte ____ Interesse. Die Anfechtung wegen arglistiger Täuschung oder widerrechtlicher Drohung (§ 123 BGB) muss innerhalb der Frist des § ____ Abs. 1 BGB erfolgen. Diese beträgt ____ Jahr und beginnt mit dem Zeitpunkt, in welchem der Anfechtungsberechtigte die Täuschung ____ bzw. die Zwangslage aufhört. Sie ist spätestens nach ____ Jahren ab Abgabe der Willenserklärung ausgeschlossen.",
+      "c": "Anfang an; 142; negatives; 122; positives; 124; ein; entdeckt; 10",
+      "acceptable": [
+        "Anfang an",
+        "142",
+        "negatives",
+        "122",
+        "positives",
+        "124",
+        "ein",
+        "entdeckt",
+        "10"
+      ],
+      "s": "§ 142 Abs. 1 BGB: Ex-tunc-Wirkung (von Anfang an nichtig). § 122 BGB: Negatives Interesse (Vertrauensschaden). Positives Interesse = Erfüllungsinteresse (Obergrenze). § 124 Abs. 1: 1 Jahr Frist bei Täuschung/Drohung. Entdeckt bzw. Aufhören der Zwangslage. § 124 Abs. 2: Spätestens 10 Jahre.",
+      "src": "WPR Probeklausur B.16, §§ 122, 124, 142 BGB"
+    },
+    {
+      "q": "Mieter M kündigt seinen Mietvertrag per WhatsApp: 'Hiermit kündige ich die Wohnung zum nächsten Termin.' Reicht dies aus?",
+      "o": [
+        "Ja, WhatsApp erfüllt die Textform.",
+        "Nein, nach § 568 Abs. 1 BGB bedarf die Kündigung von Wohnraummietverhältnissen zwingend der strengen Schriftform (§ 126 BGB), d.h. einer eigenhändigen Namensunterschrift auf Papier.",
+        "Ja, da Verträge im BGB im Sinne der Digitalisierung formfrei gekündigt werden können."
+      ],
+      "c": 1,
+      "s": "§ 568 Abs. 1 BGB: Kündigung von Wohnraummietverhältnissen erfordert SCHRIFFORM (§ 126 BGB) = eigenhändige handschriftliche Unterschrift auf Papier. WhatsApp = nur Textform (§ 126b BGB) → NICHT ausreichend. Kündigung ist formnichtig (§ 125 S. 1 BGB).",
+      "src": "WPR Probeklausur B.17, §§ 126, 568 BGB"
+    },
+    {
+      "q": "V verkauft online limitierte Sneaker. K klickt versehentlich doppelt auf 'Bestellen' und kauft 2 Paar à 250 €. Er fechtet wegen Erklärungsirrtums an. Wann ist der Irrtum subjektiv und objektiv erheblich?",
+      "o": [
+        "K wollte tatsächlich nur ein Paar haben (subjektiv), und ein verständiger Dritter hätte nicht grundlos zwei identische Paare in derselben Größe in einer Sekunde bestellt (objektiv).",
+        "K stellt fest, dass die Sneaker optisch nicht gefallen, weil die Farbe im Tageslicht anders wirkt.",
+        "K fechtet ab, weil sein Erzfeind dieselben Schuhe trägt."
+      ],
+      "c": 0,
+      "s": "§ 119 Abs. 1 BGB verlangt subjektive UND objektive Erheblichkeit. Subjektiv: K wollte nur ein Paar. Objektiv: Kein verständiger Dritter hätte zwei identische Paare bestellt. Die anderen Optionen sind Motivirrtümer → unbeachtlich.",
+      "src": "WPR Probeklausur B.18, § 119 Abs. 1 BGB"
+    },
+    {
+      "t": "fitb",
+      "q": "Der 12-jährige S kauft im Comicladen eine Sammelfigur für 45 € (empfohlen ab 14 Jahren). Er darf sie sofort mitnehmen, soll aber in 2 Wochen zahlen. Er bekommt monatlich 20 € Taschengeld. Die Eltern verbieten den Kauf. H schickt nach 3 Wochen einen Brief an die Eltern, die nicht antworten.\n\nH ________ gegen S einen ________ auf Zahlung von 45 € aus § ________ Abs. ________ BGB haben.\nA. Anspruch entstanden: Zwischen H und S müsste ein wirksamer ________ zustande gekommen sein. Dieser kommt durch zwei übereinstimmende Willenserklärungen, namentlich Angebot und ________, zustande.\n1. S ist mit 12 Jahren nach § 104 Nr. 1 BGB nicht geschäftsunfähig, aber nach § ________ BGB in der Geschäftsfähigkeit ________.\n2. Nach § 107 BGB bedarf der Minderjährige zu einer Willenserklärung, durch die er nicht lediglich einen ________ Vorteil erlangt, der Einwilligung seiner gesetzlichen Vertreter. Ein Kaufvertrag ist für S mithin rechtlich ________.\n3. Die Vereinbarung ist auch nicht nach § ________ BGB (Taschengeldparagraph) wirksam, da S den Kaufpreis nicht mit den ihm überlassenen Mitteln ________ hat.\n4. Der Vertrag ist somit zunächst ________ unwirksam. H fordert die Eltern gem. § ________ Abs. 1 BGB zur Erklärung auf. Innerhalb von ________ Wochen keine Antwort → Genehmigung als ________.\nB. Ergebnis: H ________ gegen S keinen Anspruch auf ________ von 45 €.",
+      "c": "könnte; Anspruch; 433; 2; Kaufvertrag; Annahme; 106; beschränkt; rechtlich vorteilhaften; nachteilhaft; 110; bewirkt; schwebend; 108; zwei; verweigert; hat; Zahlung",
+      "acceptable": [
+        "könnte",
+        "Anspruch",
+        "433",
+        "2",
+        "Kaufvertrag",
+        "Annahme",
+        "106",
+        "beschränkt",
+        "rechtlich vorteilhaften",
+        "nachteilhaft",
+        "110",
+        "bewirkt",
+        "schwebend",
+        "108",
+        "zwei",
+        "verweigert",
+        "hat",
+        "Zahlung"
+      ],
+      "s": "H könnte Anspruch auf Zahlung aus § 433 Abs. 2 BGB haben. Kaufvertrag durch Angebot + Annahme. § 106 BGB: beschränkte Geschäftsfähigkeit. § 107: Einwilligung nötig, sofern nicht lediglich rechtlich vorteilhaft. Kaufvertrag = nachteilhaft. § 110: Taschengeldparagraph → nicht anwendbar bei Stundung. Schwebend unwirksam. § 108 Abs. 1: Genehmigung/Verweigerung. 2 Wochen Frist → Verweigert. Ergebnis: Kein Anspruch auf Zahlung.",
+      "src": "WPR Probeklausur B.19, §§ 106, 107, 108, 110, 433 BGB"
+    },
+    {
+      "q": "Welche Wirkung hat der Eintritt der Verjährung eines Anspruchs nach § 214 Abs. 1 BGB?",
+      "o": [
+        "Der Anspruch erlischt vollständig und existiert rechtlich nicht mehr.",
+        "Der Schuldner ist berechtigt, die Leistung dauerhaft zu verweigern (Leistungsverweigerungsrecht/Einrede).",
+        "Das Gericht muss die Verjährung in einem Prozess von Amts wegen immer automatisch berücksichtigen.",
+        "Der Gläubiger macht sich strafbar, wenn er den verjährten Betrag trotzdem fordert."
+      ],
+      "c": 1,
+      "s": "§ 214 Abs. 1 BGB: Verjährung begründet ein Leistungsverweigerungsrecht (Einrede). Der Anspruch ERLEGT NICHT → er besteht weiter, ist aber nicht mehr durchsetzbar. Keine Amtsberücksichtigung → Einrede只有 auf Einwendung des Schuldners. Keine Strafbarkeit.",
+      "src": "WPR Probeklausur B.20, § 214 BGB"
+    },
+    {
+      "q": "Welche Aussagen bezüglich der Verjährungsfristen sind richtig/falsch?",
+      "o": [
+        "Die regelmäßige Verjährungsfrist beträgt drei Jahre (§ 195 BGB).",
+        "Schadensersatzansprüche bei Verletzung von Leben, Körper oder Gesundheit verjähren in 30 Jahren (§ 199 Abs. 2 BGB).",
+        "Die regelmäßige Verjährungsfrist beginnt immer genau an dem Tag, an dem der Anspruch entstanden ist.",
+        "Greift der Gläubiger zu gerichtlichen Maßnahmen (z.B. Klage), führt dies nach § 204 BGB zur Hemmung der Verjährung."
+      ],
+      "c": 0,
+      "s": "§ 195: Regelmäßige Verjährung = 3 Jahre (RICHTIG). § 199 Abs. 2: 30 Jahre bei Lebensverletzung o.ä. (RICHTIG). Beginn: Schluss des Jahres der Entstehung/Kenntnis (§ 199 Abs. 1) → NICHT am Tag genau (FALSCH). Klage = Hemmung nach § 204 BGB (RICHTIG).",
+      "src": "WPR Probeklausur B.21, §§ 195, 199, 204 BGB"
+    },
+    {
+      "q": "Unter welchen Voraussetzungen ist eine empfangsbedürftige WE unter Abwesenden zugegangen (§ 130 Abs. 1 S. 1 BGB)?",
+      "o": [
+        "Sobald sie so in den Machtbereich des Empfängers gelangt ist, dass dieser unter normalen Umständen Kenntnis nehmen kann.",
+        "Der Zugang wird ausgeschlossen, dass der Empfänger im Urlaub oder Krankenhaus ist.",
+        "Sobald sie vom Erklärenden zur Post gegeben wurde.",
+        "Erlangt der Empfänger tatsächlich vor den üblichen Leerungszeiten Kenntnis, gilt die Erklärung bereits in diesem Moment als zugegangen."
+      ],
+      "c": 0,
+      "s": "Standarddefinition: Zugang = Machtbereich + Möglichkeit zur Kenntnisnahme unter normalen Umständen (RICHTIG). Urlaub/Krankenhaus hindert NICHT → Erklärung gelangt dennoch in Machtbereich (FALSCH). Einwurf/Postgeben = Abgabe, nicht Zugang (FALSCH). Tatsächliche Kenntnisnahme = sofortiger Zugang (RICHTIG).",
+      "src": "WPR Probeklausur C.1, § 130 Abs. 1 S. 1 BGB"
+    },
+    {
+      "t": "fitb",
+      "q": "V möchte seine gebrauchte Siebträger-Kaffeemaschine verkaufen. Er schreibt K am 15.05. eine E-Mail mit Angebot über 400 €. Die E-Mail geht um 18:00 Uhr ein. K liest am Abend um 22:00 Uhr. Am 16.05. um 07:30 Uhr wirft V einen handschriftlichen Widerruf-Zettel ein. K liest diesen um 17:00 Uhr. Am 17.05. ruft K bei V an und nimmt an. Zu Recht?\n\nV hat dem K ein Angebot unterbreitet, das dem K rechtlich bereits am ____ .05. zugegangen ist.\nDer Inhalt des Telefonats ist nach dem ____ Empfängerhorizont als Annahmeerklärung auszulegen.\nV könnte sein Angebot nach § ____ Abs. 1 S. ____ BGB widerrufen haben. Dies ist allerdings nur möglich bis ____.\n\nErgänzungsfrage: Wenn V geschrieben hätte: 'Dieses Angebot ist freibleibend', handelt es sich dann um ein bindendes Angebot?\nAntwort: Nein, durch solche Zusätze schließt der Erklärende die Bindungswirkung seines Antrags nach § ____ BGB aus. Es liegt dann rechtlich nur eine ____ vor.",
+      "c": "15; objektiven; 130; 2; zum Zugang des Angebots; 145; invitatio ad offerendum",
+      "acceptable": [
+        "15",
+        "objektiven",
+        "130",
+        "2",
+        "zum Zugang",
+        "145",
+        "invitatio ad offerendum"
+      ],
+      "s": "Zugang am 15.05. durch E-Mail-Eingang im Postfach zu geschäftsüblichen Zeiten (18:00 Uhr). Objektiver Empfängerhorizont. § 130 Abs. 1 S. 2 BGB: Widerruf nur bis Zugang. Widerruf am 16.05. zu spät → Angebot war am 15.05. bereits bindend. Ergänzungsfrage: 'Freibleibend' = invitatio ad offerendum, § 145 BGB.",
+      "src": "WPR Probeklausur C.2, §§ 130, 145 BGB"
+    },
+    {
+      "q": "Sie kaufen im Supermarkt eine Flasche Limonade für 2,00 €. Kaufvertrag zustande gekommen. Dieser verpflichtet den Verkäufer nach § 433 Abs. 1 BGB zur ____ der Sache und zur ____ des Eigentums. Voraussetzung für die Eigentumsübertragung nach § ____ S. 1 BGB ist/sind:",
+      "o": [
+        "Übergabe / Verschaffung / 929 / Einigung über Eigentumsübergang und Übergabe der Sache (Richtig)",
+        "Übergabe / Verschaffung / 929 / Dass der Kaufpreis tatsächlich bezahlt wurde (Richtig)",
+        "Abnahme / Zahlung / 929 / Ein wirksamer Kaufvertrag (Richtig)",
+        "Übergabe / Verschaffung / 929 / Einigung, Übergabe und Bezahlung (Richtig)"
+      ],
+      "c": 0,
+      "s": "§ 433 Abs. 1 BGB: Verkäufer muss Sache ÜBERGEBEN und Eigentum VERSCHAFFEN. Eigentumsübertragung nach § 929 S. 1: Einigung + Übergabe. KEIN Kausalprinzip → Bezahlung ist KEINE Voraussetzung (Trennungs-/Abstraktionsprinzip!).",
+      "src": "WPR Probeklausur C.3, §§ 433, 929 BGB"
+    },
+    {
+      "q": "Welche Aussagen zur 'invitatio ad offerendum' sind richtig?",
+      "o": [
+        "Eine Speisekarte im Restaurant ist im Zweifel als verbindliches Angebot des Wirts zu verstehen.",
+        "Sie stellt eine Aufforderung an andere dar, ihrerseits ein Angebot abzugeben.",
+        "Der Zweck liegt unter anderem darin, dass der Verkäufer prüfen kann, ob sein Vertragspartner kreditwürdig ist.",
+        "Wenn ein Kunde im Supermarkt eine Ware auf das Kassenband legt, gibt erst er damit das rechtlich bindende Angebot ab."
+      ],
+      "c": 1,
+      "s": "Speisekarte = invitatio, NICHT verbindliches Angebot (FALSCH). Invitatio = Aufforderung zur Abgabe eines Angebots (RICHTIG). Kreditwürdigkeitsprüfung = klassischer Zweck (RICHTIG). Auflegen auf Band = Angebot des Kunden (RICHTIG).",
+      "src": "WPR Probeklausur C.4, invitatio ad offerendum"
+    },
+    {
+      "q": "Was versteht man unter dem zivilrechtlichen Grundsatz 'falsa demonstratio non nocet'? (Nur eine Antwort!)",
+      "o": [
+        "Ein Vertrag ist nichtig, wenn die Parteien sich über den Inhalt geirrt haben.",
+        "Haben die Parteien übereinstimmend dasselbe gewollt, den Gegenstand im Vertragstext aber versehentlich falsch bezeichnet, gilt das tatsächlich Gewollte.",
+        "Wer eine falsche Erklärung abgibt, muss dem anderen Teil den Vertrauensschaden ersetzen.",
+        "Ein geheimer Vorbehalt schadet der Wirksamkeit einer Willenserklärung nicht."
+      ],
+      "c": 1,
+      "s": "Falsa demonstratio non nocet = falsche Bezeichnung schadet nicht. Haben beide Parteien dasselbe gewollt, gilt das Tatsächlich Gewollte, auch wenn der Vertragstext falsch bezeichnet ist. Keine Nichtigkeit bei Irrtum (1. option = § 119). 3. option = § 122 (negatives Interesse). 4. option = § 116 (geheimer Vorbehalt).",
+      "src": "WPR Probeklausur C.5, falsa demonstratio non nocet"
+    },
+    {
+      "q": "A schreibt B per SMS: 'Verkaufe dir meine PS5 für 250 €.' B liest die Nachricht, will annehmen, tippt 'Ja, super, nehme ich!', vergisst aber abgelenkt auf 'Senden' zu klicken. Ist ein Vertrag zustande gekommen?",
+      "o": [
+        "Ja, da der Wille des B zur Annahme eindeutig feststeht.",
+        "Nein, da die Annahmeerklärung als empfangsbedürftige Willenserklärung nicht abgegeben und dem A somit nicht zugegangen ist.",
+        "Ja, weil A mit einer Annahme des B unter normalen Umständen fest rechnen durfte."
+      ],
+      "c": 1,
+      "s": "Annahme = empfangsbedürftige Willenserklärung. Ohne Absenden fehlt das Element der ABGABE. Der Wille allein genügt nicht → Abgabe + Zugang sind erforderlich. A durfte nicht mit einer bestimmten Annahme rechnen.",
+      "src": "WPR Probeklausur C.6, Annahme, §§ 147, 130 BGB"
+    },
+    {
+      "q": "Unter welchen Umständen erlischt ein Angebot gem. den §§ 146 ff. BGB?",
+      "o": [
+        "Ein Angebot erlischt, wenn der Empfänger es gegenüber dem Antragenden ablehnt.",
+        "Wurde dem Empfänger eine Frist zur Annahme gesetzt, erlischt das Angebot erst, wenn der Antragende es nach Ablauf der Frist aktiv widerruft.",
+        "Stirbt der Antragende nach der Abgabe, aber vor der Annahme, erlischt das Angebot im Zweifel nicht (§ 153 BGB).",
+        "Eine verspätete Annahme gilt als Ablehnung verbunden mit neuem Antrag (§ 150 Abs. 1 BGB)."
+      ],
+      "c": 0,
+      "s": "§ 146 Alt. 1: Angebot erlischt bei Ablehnung (RICHTIG). § 146 Alt. 2: Fristablauf = automatisches Erlöschen, kein aktiver Widerruf nötig (FALSCH). § 153: Tod des Antragenden → Angebot erlischt im Zweifel nicht (RICHTIG). § 150 Abs. 1: Verspätete Annahme = Ablehnung + neuer Antrag (RICHTIG).",
+      "src": "WPR Probeklausur C.7, §§ 146-153 BGB"
+    },
+    {
+      "q": "Der 6-jährige Felix kauft sich am Kiosk eine Tüte Süßigkeiten für 1,50 € von seinem Taschengeld. Rechtlich ist Felix...",
+      "o": [
+        "beschränkt geschäftsfähig, der Kauf ist über den Taschengeldparagraphen (§ 110 BGB) wirksam.",
+        "geschäftsunfähig, seine Willenserklärung ist gem. § 105 Abs. 1 BGB nichtig.",
+        "beschränkt geschäftsfähig, der Vertrag ist schwebend unwirksam.",
+        "rechtsunfähig, da er noch nicht das 7. Lebensjahr vollendet hat."
+      ],
+      "c": 1,
+      "s": "§ 104 Nr. 1 BGB: Geschäftsunfähig sind Kinder VOR Vollendung des 7. Lebensjahres. Felix = 6 Jahre → geschäftsunfähig. § 105 Abs. 1: Geschäftsunfähige → Willenserklärung NICHTIG. Taschengeldparagraph (§ 110 BGB) greift erst ab beschränkter Geschäftsfähigkeit (ab 7 Jahren).",
+      "src": "WPR Probeklausur C.8, §§ 104, 105 BGB"
+    },
+    {
+      "t": "fitb",
+      "q": "Der 15-jährige M kauft im Elektromarkt des V ein gebrauchtes Tablet für 150 € ohne Wissen der Eltern. M behauptet wahrheitswidrig, seine Eltern hätten erlaubt. V übergibt M das Gerät, aber Zahlung erst in einer Woche. Zwei Tage später erfährt V, dass M erst 15 ist. V ruft die Eltern (E) an und erklärt: 'Ich trete vom Vertrag zurück.' Die E entgegnen: 'Wir genehmigen den Kauf hiermit!'\n\nZwischen V und ________ könnte ein Kaufvertrag bestehen. Dieser ist in Ansehung des Alters des M ________ unwirksam. M ist beschränkt geschäftsfähig gemäß § ________ BGB. Seine Willenserklärung ist nach § 107 BGB ohne Einwilligung der Eltern nur wirksam, wenn das Geschäft für ihn ________ vorteilhaft ist. Ein Kaufvertrag ist für M jedoch rechtlich ________.\nEine Wirksamkeit über den Taschengeldparagraphen (§ 110 BGB) scheidet aus, da M den Kaufpreis bei Vertragsschluss nicht mit eigenen Mitteln ________ hat.\nDie nachträgliche Genehmigung der E erfolgte im Telefonat. Sie ist jedoch unwirksam, da V zuvor gem. § ________ Abs. 1 BGB den ________ erklärt hat.",
+      "c": "M; schwebend; 106; rechtlich vorteilhaften; nachteilhaft; bewirkt; 108; Widerruf",
+      "acceptable": [
+        "M",
+        "schwebend",
+        "106",
+        "rechtlich vorteilhaften",
+        "nachteilhaft",
+        "bewirkt",
+        "108",
+        "Widerruf"
+      ],
+      "s": "M = Minderjähriger Vertragspartner. Schwebend unwirksam. § 106 BGB: beschränkte Geschäftsfähigkeit. § 107: Einwilligung nötig, sofern nicht lediglich rechtlich vorteilhaft. Kaufvertrag = nachteilhaft. § 110: Taschengeldparagraph → nicht bei Stundung. § 108 Abs. 1: Widerruf der Genehmigung möglich, wenn vorherige Erklärung erfolgt.",
+      "src": "WPR Probeklausur C.9, §§ 106, 107, 108, 110 BGB"
+    },
+    {
+      "q": "Wenn einzelne Klauseln in AGB unwirksam sind, wie wirkt sich das auf den restlichen Vertrag aus? (Nur eine Antwort!)",
+      "o": [
+        "Der gesamte Vertrag ist nach § 306 Abs. 1 BGB im Zweifel unwirksam.",
+        "Der Vertrag bleibt im Übrigen wirksam, anstelle der unwirksamen Klauseln treten die gesetzlichen Vorschriften (§ 306 Abs. 2 BGB).",
+        "Der Vertrag muss von einem Notar neu aufgesetzt werden.",
+        "Der Verwender der AGB kann den Vertrag wegen Irrtums anfechten."
+      ],
+      "c": 1,
+      "s": "§ 306 Abs. 2 BGB: Salvatorische Klausel des Gesetzes. Vertrag bleibt im Übrigen wirksam. Anstelle der unwirksamen Klauseln treten die gesetzlichen Vorschriften. Keine Gesamtnichtigkeit, kein Notarzwang.",
+      "src": "WPR Probeklausur C.10, § 306 Abs. 2 BGB"
+    },
+    {
+      "t": "fitb",
+      "q": "Welche Aussagen zur Stellvertretung sind richtig/falsch?\n\nBei der aktiven Stellvertretung gibt der Vertreter eine eigene WE im Namen des Vertretenen ab. (Richtig/Falsch?)\nBei der passiven Stellvertretung nimmt der Vertreter eine WE für den Vertretenen entgegen. (Richtig/Falsch?)\nEin Bote gibt eine eigene WE ab, hat aber keinen Entscheidungsspielraum. (Richtig/Falsch?)\nDie passive Stellvertretung ist in § ________ Abs. ________ S. ________ BGB geregelt.",
+      "c": "Richtig; Richtig; Falsch; 164; 3; 1",
+      "acceptable": [
+        "Richtig",
+        "Falsch",
+        "164",
+        "3",
+        "1"
+      ],
+      "s": "Aktive Stellvertretung: eigene WE im Namen des Vertretenen (RICHTIG, § 164 Abs. 1 S. 1). Passive: Entgegennehmen einer WE für den Vertretenen (RICHTIG, § 164 Abs. 3 S. 1). Bote: gibt KEINE eigene WE ab, sondern überbringt nur eine fremde (FALSCH). § 164 Abs. 3 S. 1 BGB.",
+      "src": "WPR Probeklausur C.11, § 164 BGB"
+    },
+    {
+      "q": "Welche Aussagen bezüglich des Offenkundigkeitsprinzips sind richtig?",
+      "o": [
+        "Gibt der Vertreter nicht erkennbar an, in fremdem Namen zu handeln, kommt das Geschäft im Zweifel mit dem Vertreter selbst zustande (§ 164 Abs. 2 BGB).",
+        "Beim 'Geschäft für den, den es angeht' (Bargeschäfte des täglichen Lebens) ist die Offenkundigkeit entbehrlich.",
+        "Das Handeln in fremdem Namen muss stets ausdrücklich mündlich oder schriftlich erklärt werden; ein Handeln aus den Umständen ist ausgeschlossen.",
+        "Eine Anfechtung der eigenen Erklärung des Vertreters wegen fehlenden Willens, im eigenen Namen zu handeln, ist nach § 164 Abs. 2 BGB ausgeschlossen."
+      ],
+      "c": 0,
+      "s": "§ 164 Abs. 2: Kein Offenkundigkeitswillen → Geschäft mit Vertreter (RICHTIG). Bargeschäfte: Offenkundigkeit entbehrlich (RICHTIG). § 164 Abs. 1 S. 2: Kann sich auch aus den Umständen ergeben → nicht stets ausdrücklich (FALSCH). § 164 Abs. 2: Anfechtung ausgeschlossen (RICHTIG).",
+      "src": "WPR Probeklausur C.12, § 164 BGB"
+    },
+    {
+      "q": "Welche Voraussetzungen müssen für eine wirksame Stellvertretung nach § 164 Abs. 1 BGB vorliegen?",
+      "o": [
+        "Zulässigkeit der Stellvertretung (kein höchstpersönliches Geschäft)",
+        "Abgabe einer eigenen Willenserklärung durch den Vertreter",
+        "Handeln im Namen des Vertretenen (Offenkundigkeit)",
+        "Bestehen einer Vertretungsmacht (Vollmacht oder gesetzliche Vertretung)",
+        "Die schriftliche Erteilung der Vollmacht auf einer Urkunde"
+      ],
+      "c": 0,
+      "s": "Vier zwingende Voraussetzungen: (1) Zulässigkeit, (2) eigene WE des Vertreters, (3) Offenkundigkeit, (4) Vertretungsmacht. Schriftliche Vollmacht: NICHT zwingend → § 167 Abs. 2 BGB: formfrei.",
+      "src": "WPR Probeklausur C.13, § 164 Abs. 1 BGB"
+    },
+    {
+      "t": "sort",
+      "q": "Bringen Sie das Prüfungsschema der gesetzlichen/rechtsgeschäftlichen Vertretungsmacht in die richtige Reihenfolge (1–4):",
+      "o": [
+        "Vorliegen der Vertretungsmacht im Zeitpunkt des Vertreterhandelns",
+        "Zulässigkeit der Vertretung",
+        "Handeln im Namen des Vertretenen (Offenkundigkeit)",
+        "Eigene Willenserklärung des Vertreters"
+      ],
+      "correctOrder": [
+        1,
+        3,
+        2,
+        0
+      ],
+      "s": "Prüfungsreihenfolge: (1) Zulässigkeit der Vertretung → (2) Eigene WE des Vertreters → (3) Offenkundigkeit → (4) Vorliegen der Vertretungsmacht im Zeitpunkt des Vertreterhandelns.",
+      "src": "WPR Probeklausur C.14, §§ 164, 167 BGB"
+    },
+    {
+      "q": "Käufer K zeigt auf der Karte die Flasche 'Chateau No. 12' (18 €), geht aber fälschlicherweise davon aus, dass es ein spritziger Weißwein sei (es ist Rotwein). Was für ein Irrtum liegt vor?",
+      "o": [
+        "Erklärungsirrtum",
+        "Inhaltsirrtum",
+        "Eigenschaftsirrtum",
+        "Unbeachtlicher Motivirrtum"
+      ],
+      "c": 1,
+      "s": "Inhaltsirrtum (§ 119 Abs. 1 Alt. 1 BGB): K weiß genau was er sagt ('Chateau No. 12'), irrt sich aber über die BEDEUTUNG dieses Begriffs. Er dachte, es sei Weißwein. Klassischer Inhaltsirrtum. Kein Erklärungsirrtum (Versprechen). Kein Eigenschaftsirrtum (Weinart ist keine wesentliche Eigenschaft des Kaufgegenstands).",
+      "src": "WPR Probeklausur C.15, § 119 BGB"
+    },
+    {
+      "t": "fitb",
+      "q": "Füllen Sie die Lücken zum Thema Anfechtung korrekt aus!\n\nWird eine Willenserklärung erfolgreich angefochten, ist das Rechtsgeschäft von Anfang an als nichtig anzusehen. Man spricht von der sogenannten ________-Wirkung nach § ________ Abs. 1 BGB. Hat der Anfechtende die Anfechtung wegen eines Irrtums nach § 119 oder § 120 BGB erklärt, ist er dem anderen Teil nach § ________ Abs. 1 BGB zum Ersatz des Schadens verpflichtet, den der andere dadurch erleidet, dass er auf die Gültigkeit der Erklärung vertraut hat (________ Interesse). Dieser Schadensersatz ist begrenzt durch das sogenannte ________ Interesse. Die Anfechtungserklärung muss bei §§ 119, 120 BGB ohne schuldhaftes Zögern (________) erfolgen. Die Anfechtung ist spätestens ausgeschlossen, wenn seit der Abgabe der Willenserklärung ________ Jahre verstrichen sind.",
+      "c": "ex-tunc; 142; 122; negatives; positives; unverzüglich; 10",
+      "acceptable": [
+        "ex-tunc",
+        "142",
+        "122",
+        "negatives",
+        "positives",
+        "unverzüglich",
+        "10"
+      ],
+      "s": "Ex-tunc-Wirkung (Rückwirkung) nach § 142 Abs. 1 BGB. § 122 Abs. 1: Negatives Interesse (Vertrauensschaden). Positives Interesse = Erfüllungsinteresse (Obergrenze). Unverzüglich = ohne schuldhaftes Zögern (§ 121 Abs. 1 S. 1). Spätestens 10 Jahre (§ 121 Abs. 2 BGB).",
+      "src": "WPR Probeklausur C.16, §§ 121, 122, 142 BGB"
+    },
+    {
+      "q": "Vermieter V möchte das Mietverhältnis wegen Eigenbedarfs kündigen. Er schickt M eine E-Mail mit der Kündigung. Erfüllt dies die Formvorgaben?",
+      "o": [
+        "Ja, E-Mail erfüllt die Textform, was bei Mietkündigungen ausreicht.",
+        "Nein, die Kündigung von Wohnraummietverhältnissen bedarf gem. § 568 Abs. 1 BGB zwingend der Schriftform (§ 126 BGB), d.h. einer eigenhändigen handschriftlichen Unterzeichnung auf Papier.",
+        "Ja, da Kündigungen im modernen Rechtsverkehr grundsätzlich formfrei möglich sind."
+      ],
+      "c": 1,
+      "s": "§ 568 Abs. 1 BGB: Kündigung von Wohnraummietverhältnissen → SCHRIFFORM (§ 126 BGB) = eigenhändige handschriftliche Unterschrift auf Papier. E-Mail = nur Textform (§ 126b BGB) → NICHT ausreichend. Kündigung ist formnichtig (§ 125 S. 1 BGB).",
+      "src": "WPR Probeklausur C.17, §§ 126, 568 BGB"
+    },
+    {
+      "q": "A vertippt sich bei einer Online-Bestellung von Schreibblöcken. Statt 10 gibt er versehentlich 100 ein. Er fechtet unverzüglich wegen Erklärungsirrtums an. In welchem Fall ist der Irrtum subjektiv und objektiv erheblich?",
+      "o": [
+        "A wollte tatsächlich nur 10 Blöcke bestellen (subjektiv) und ein verständiger Dritter hätte nicht das Zehnfache bestellt (objektiv).",
+        "A stellt nachträglich fest, dass die Blöcke liniert statt kariert sind.",
+        "A stellt fest, dass er die Blöcke im Laden um die Ecke 2 € günstiger bekommen hätte."
+      ],
+      "c": 0,
+      "s": "§ 119 Abs. 1 BGB: Subjektive + objektive Erheblichkeit. Subjektiv: A wollte nur 10. Objektiv: Kein verständiger Dritter hätte 100 bestellt. Option 2+3 = Motivirrtümer → unbeachtlich.",
+      "src": "WPR Probeklausur C.18, § 119 Abs. 1 BGB"
+    },
+    {
+      "t": "fitb",
+      "q": "Der 13-jährige Jonas (J) kauft im Laden des Händlers H ein Skateboard für 120 €. Er darf es sofort mitnehmen, soll aber in der darauffolgenden Woche zahlen. Er bekommt monatlich 40 € Taschengeld. Die Eltern verbieten den Kauf. H schickt einen Brief an die Eltern, die nicht antworten.\n\nH ________ gegen J einen ________ auf Zahlung von 120 € aus § ________ Abs. ________ BGB haben.\nA. Anspruch entstanden: Zwischen H und J müsste ein wirksamer ________ zustande gekommen sein. Dieser erfordert zwei übereinstimmende Willenserklärungen, namentlich Angebot und ________. Eine Einigung liegt vor.\n1. J ist mit 13 Jahren nach § 104 Nr. 1 BGB nicht geschäftsunfähig, aber nach § ________ BGB in der Geschäftsfähigkeit ________.\n2. Nach § 107 BGB bedarf der Minderjährige zu einer Willenserklärung, durch die er nicht lediglich einen ________ Vorteil erlangt, der vorherigen Zustimmung seiner gesetzlichen Vertreter. Ein Kaufvertrag ist für J rechtlich ________.\n3. Das Geschäft ist auch nicht nach § ________ BGB (Taschengeldparagraph) wirksam, da J den Kaufpreis nicht mit den ihm überlassenen Mitteln ________ hat.\n4. Der Vertrag ist somit zunächst ________ unwirksam. H fordert die Eltern gemäß § ________ Abs. 1 BGB zur Erklärung auf. Innerhalb von ________ Wochen keine Erklärung → Genehmigung als ________.\nB. Ergebnis: H ________ gegen J keinen Anspruch auf ________ von 120 €.",
+      "c": "könnte; Anspruch; 433; 2; Kaufvertrag; Annahme; 106; beschränkt; rechtlich vorteilhaften; nachteilhaft; 110; bewirkt; schwebend; 108; zwei; verweigert; hat; Zahlung",
+      "acceptable": [
+        "könnte",
+        "Anspruch",
+        "433",
+        "2",
+        "Kaufvertrag",
+        "Annahme",
+        "106",
+        "beschränkt",
+        "rechtlich vorteilhaften",
+        "nachteilhaft",
+        "110",
+        "bewirkt",
+        "schwebend",
+        "108",
+        "zwei",
+        "verweigert",
+        "hat",
+        "Zahlung"
+      ],
+      "s": "H könnte Anspruch auf Zahlung aus § 433 Abs. 2 BGB haben. Kaufvertrag durch Angebot + Annahme. § 106 BGB: beschränkte Geschäftsfähigkeit. § 107: Einwilligung nötig, sofern nicht lediglich rechtlich vorteilhaft. Kaufvertrag = nachteilhaft. § 110: Taschengeldparagraph → nicht anwendbar bei Stundung. Schwebend unwirksam. § 108 Abs. 1: Genehmigung/Verweigerung. 2 Wochen Frist → Verweigert. Ergebnis: Kein Anspruch auf Zahlung.",
+      "src": "WPR Probeklausur C.19, §§ 106, 107, 108, 110, 433 BGB"
+    },
+    {
+      "q": "Wann entsteht ein Anspruch im Sinne des Verjährungsrechts (§ 199 Abs. 1 Nr. 1 BGB)?",
+      "o": [
+        "Sobald er vom Gläubiger gerichtlich eingeklagt wurde.",
+        "Sobald er fällig ist und im Wege der Klage geltend gemacht werden kann.",
+        "Sobald der Schuldner schriftlich bestätigt, dass er die Schuld anerkennt.",
+        "Sobald der zugrundeliegende Vertrag notariell beglaubigt wurde."
+      ],
+      "c": 1,
+      "s": "§ 199 Abs. 1 Nr. 1 BGB: Anspruch entsteht mit Fälligkeit UND Möglichkeit der Klagegeltendmachung. Materiell-rechtliche Fälligkeit ist der maßgebliche Zeitpunkt.",
+      "src": "WPR Probeklausur C.20, § 199 Abs. 1 BGB"
+    },
+    {
+      "q": "Welche Aussagen bezüglich der Einrede der Verjährung sind richtig/falsch?",
+      "o": [
+        "Die regelmäßige Verjährungsfrist beträgt drei Jahre (§ 195 BGB).",
+        "Die regelmäßige Verjährungsfrist beginnt mit dem Schluss des Jahres (31.12. um 24:00 Uhr), in dem der Anspruch entstanden ist und der Gläubiger Kenntnis erlangt hat oder ohne grobe Fahrlässigkeit erlangen musste.",
+        "Hat der Schuldner eine verjährte Schuld ohne Kenntnis der Verjährung bezahlt, kann er das Geld im Nachgang wegen ungerechtfertigter Bereicherung zurückfordern.",
+        "Verhandlungen zwischen Gläubiger und Schuldner über den Anspruch führen zu einer Hemmung der Verjährung nach § 203 BGB."
+      ],
+      "c": 0,
+      "s": "§ 195: Regelmäßige Verjährung = 3 Jahre (RICHTIG). § 199 Abs. 1: Beginn mit Schluss des Jahres der Entstehung + Kenntnis/ques (RICHTIG). § 214 Abs. 2: Rückforderung ausgeschlossen, auch bei Unkenntnis (FALSCH). § 203: Verhandlungen hemmen Verjährung (RICHTIG).",
+      "src": "WPR Probeklausur C.21, §§ 195, 199, 203, 214 BGB"
     }
   ],
   "perso": [
@@ -9760,20 +13136,6 @@
       ]
     },
     {
-      "q": "Die Schwangere S arbeitet in einem Betrieb mit 15 Vollzeitmitarbeitern seit 2 Jahren. Der Arbeitgeber spricht am 01.09. eine ordentliche betriebsbedingte Kündigung aus. S teilt dem Arbeitgeber am 10.09. ihre Schwangerschaft mit.\n\nWie ist die Rechtslage bezüglich der ausgesprochenen Kündigung?",
-      "type": "mc",
-      "points": 10,
-      "o": [
-        "Die Kündigung ist unwirksam, da der Sonderkündigungsschutz nach dem Mutterschutzgesetz (§ 17 MuSchG) greift.",
-        "Die Kündigung ist wirksam, da der Arbeitgeber zum Kündigungszeitpunkt keine Kenntnis der Schwangerschaft hatte.",
-        "Die Kündigung ist schwebend unwirksam und wird erst mit der Entbindung wirksam.",
-        "Die Kündigung ist wirksam, da der Betrieb weniger als 20 Mitarbeiter hat und somit kein Kündigungsschutz besteht."
-      ],
-      "c": 0,
-      "s": "Nach § 17 Mutterschutzgesetz (MuSchG) ist die Kündigung während der Schwangerschaft unzulässig, wenn dem Arbeitgeber die Schwangerschaft bekannt war oder innerhalb von 2 Wochen nach Erhalt der Kündigung mitgeteilt wird. Da die Mitteilung innerhalb von 9 Tagen erfolgte, ist die Kündigung nichtig (§ 134 BGB i.V.m. § 17 MuSchG). Dies gilt unabhängig von der Betriebsgröße.",
-      "src": "WPR Foliensatz Kap. 2, §§ 104-105 BGB"
-    },
-    {
       "q": "Nach der Zwei-Faktoren-Theorie von Frederick ... verhindern Hygienefaktoren lediglich Unzufriedenheit, während erst Motivatoren echte Motivation erzeugen.",
       "type": "fitb",
       "o": [],
@@ -9828,6 +13190,534 @@
       "acceptable": [
         "Matrix-Organisation"
       ]
+    },
+    {
+      "q": "Was ist eine Willenserklärung eines Geschäftsunfähigen (unter 7 Jahre)?",
+      "o": [
+        "Nichtig (§ 105 BGB)",
+        "Anfechtbar",
+        "Schwebend unwirksam",
+        "Immer gültig"
+      ],
+      "c": 0,
+      "s": "§ 105 I BGB: 'Die Willenserklärung eines Geschäftsunfähigen ist nichtig.' Geschäftsunfähig sind: Kinder unter 7 Jahren (§ 104 Nr. 1) und Personen, die dauerhaft krank/behindert sind (§ 104 Nr. 2). Beschränkt geschäftsfähig (7-17 Jahre): Willenserklärung schwebend unwirksam (§ 108) – Zustimmung der Eltern erforderlich.",
+      "src": "Perso Folie 06 Arbeitsrecht, Mutterschutz § 17 MuSchG"
+    },
+    {
+      "q": "Was versteht man unter 'organisatorischer Beidhändigkeit'?",
+      "o": [
+        "Mitarbeiter müssen beidhändig arbeiten",
+        "Unternehmen muss operatives Geschäft UND geplanten Wandel gleichzeitig gestalten",
+        "Jede Abteilung braucht zwei Leiter",
+        "Change-Prozesse brauchen zwei Beratungsfirmen"
+      ],
+      "c": 1,
+      "s": "Beidhändigkeit = Unternehmen muss一方面 das Tagesgeschäft effizient betreiben und andererseits geplanten Wandel umsetzen. Beides ist für langfristigen Erfolg unverzichtbar.",
+      "src": "Perso Folie 11 Organisationsentwicklung, S. 1-15"
+    },
+    {
+      "q": "Welche vier Handlungsfelder muss ganzheitliches Change Management einbeziehen?",
+      "o": [
+        "Produktion, Vertrieb, Marketing, Personal",
+        "Strategie, Organisation, Kultur und Technologie",
+        "Einkauf, Logistik, Rechnungswesen, Controlling",
+        "Forschung, Entwicklung, Finanzen, Recht"
+      ],
+      "c": 1,
+      "s": "Vahs: Change Management erfordert Strategie, Organisation, Kultur und Technologie gleichzeitig. Beschränkung auf einzelne Bereiche ist nicht ganzheitlich.",
+      "src": "Perso Folie 11 Organisationsentwicklung, S. 5-10"
+    },
+    {
+      "q": "In welche drei Arten lassen sich Widerstände gegen Veränderungen einteilen?",
+      "o": [
+        "Finanzielle, zeitliche, personelle",
+        "Rational (Logik), politisch (Macht), emotional (Angst)",
+        "Aktive, passive, schlafende",
+        "Interne, externe, staatliche"
+      ],
+      "c": 1,
+      "s": "Widerstände: rational (unterschiedliche Perspektiven), politisch (Angst vor Machtverlust), emotional (Angst). Sie äußern sich in aktiver oder passiver Ablehnung.",
+      "src": "Perso Folie 11 Organisationsentwicklung, S. 10-15"
+    },
+    {
+      "q": "Wie setzt sich der typische 'Akzeptanzmix' bei Veränderungen zusammen?",
+      "o": [
+        "50% Promotoren, 30% Skeptiker, 20% Gegner",
+        "5% Promotoren, 40% Skeptiker, 40% Bremser, 15% Gegner",
+        "90% Promotoren, 10% Gegner",
+        "50% Promotoren, 50% Gegner"
+      ],
+      "c": 1,
+      "s": "Typisch: ~5% Promotoren, ~40% Skeptiker, ~40% Bremser, ~15% Gegner. Die Mehrheit ist zunächst zurückhaltend bis ablehnend.",
+      "src": "Perso Folie 11 Organisationsentwicklung, S. 15-20"
+    },
+    {
+      "q": "Was ist die 'Realitätslücke' in der Organisationsentwicklung?",
+      "o": [
+        "Differenz zwischen Berater-Versprechen und Umsetzbarkeit",
+        "Diskrepanz zwischen struktureller und Verhaltensebene; kann zu Desorientierung führen",
+        "Unterschied zwischen Theorie und Praxis",
+        "Gehaltslücke zwischen Top- und Lower-Management"
+      ],
+      "c": 1,
+      "s": "Realitätslücke entsteht, wenn sachliche/strukturelle und Verhaltensebene nicht synchron verlaufen. Zu schneller Wandel: alte Muster treffen neue Realität. Zu langsamer: neue Verhaltensweisen auf veralteten Strukturen.",
+      "src": "Perso Folie 11 Organisationsentwicklung, S. 20-25"
+    },
+    {
+      "q": "Welche 6 Kulturdimensionen unterscheidet Hofstede?",
+      "o": [
+        "Sprache, Religion, Geschichte, Geografie, Klima, Bevölkerung",
+        "Machtdistanz, Individualismus, Maskulinität, Unsicherheitsvermeidung, Langzeitorientierung, Genussorientierung",
+        "Zeit, Geld, Macht, Bildung, Gesundheit, Freizeit",
+        "Hierarchie, Konsens, Feedback, Vertrauen, Pünktlichkeit, Emotion"
+      ],
+      "c": 1,
+      "s": "Hofstedes 6 Dimensionen: Machtdistanz, Individualismus/Kollektivismus, Maskulinität/Feminität, Unsicherheitsvermeidung, Langzeit-/Kurzzeitorientierung, Indulgence/Restraint (Genussorientierung).",
+      "src": "Perso Folie 02 CrossCultural, S. 1-20"
+    },
+    {
+      "q": "Was beschreibt die Dimension 'Machtdistanz'?",
+      "o": [
+        "Geografischer Abstand zwischen Management und Produktion",
+        "Ausmaß der Akzeptanz ungleicher Machtverteilung in einer Gesellschaft",
+        "Höhe der Gehaltsdifferenz",
+        "Anzahl der Hierarchieebenen"
+      ],
+      "c": 1,
+      "s": "Machtdistanz = Ausmaß, in dem Mitglieder einer Gesellschaft ungleiche Machtverteilung akzeptieren. Hoch (Malaysia): Orientierung an Autoritäten. Niedrig (Dänemark): Orientierung an Argumenten.",
+      "src": "Perso Folie 02 CrossCultural, S. 5-15"
+    },
+    {
+      "q": "In welche 5 Stufen lässt sich der interkulturelle Entwicklungsprozess einteilen?",
+      "o": [
+        "Ankommen, Arbeiten, Heiraten, Kinder, Rente",
+        "Honeymoon, Desorientierung, Befremden/Feindlichkeit, Toleranz/Integration, Bi-Kulturalität",
+        "Planung, Umsetzung, Kontrolle, Auswertung, Verbesserung",
+        "Ignoranz, Wissen, Verständnis, Akzeptanz, Liebe"
+      ],
+      "c": 1,
+      "s": "5 Stufen: (1) Honeymoon – anfängliche Begeisterung, (2) Desorientierung, (3) Befremden/Feindlichkeit – Kulturschock, (4) Toleranz/Integration, (5) Bi-Kulturalität – Zu-Hause-Gefühl in zwei Kulturen.",
+      "src": "Perso Folie 02 CrossCultural, S. 30-50"
+    },
+    {
+      "q": "Was ist der Unterschied zwischen kontextarmer und kontextreicher Kommunikation (Erin Meyer)?",
+      "o": [
+        "Kontextarm = laut, kontextreich = leise",
+        "Kontextarm = präzise/wörtlich; kontextreich = nuanciert, zwischen den Zeilen",
+        "Kontextarm nur für E-Mails, kontextreich nur für Gespräche",
+        "Kein Unterschied"
+      ],
+      "c": 1,
+      "s": "Kontextarm (Deutschland, USA): Botschaften wortwörtlich, explizit. Kontextreich (Japan, China): Botschaften impliziert, zwischen den Zeilen. Missverständnisse bei unterschiedlicher Kontexterwartung.",
+      "src": "Perso Folie 02 CrossCultural, S. 15-30"
+    },
+    {
+      "q": "Worin unterscheiden sich aufgabenbasiertes und beziehungsbasiertes Vertrauen?",
+      "o": [
+        "Kein Unterschied",
+        "Aufgabenbasiert: durch Arbeitsleistung. Beziehungsbasiert: durch gemeinsame Zeit/Mahlzeiten",
+        "Aufgabenbasiert nur privat, beziehungsbasiert nur beruflich",
+        "Beziehungsbasiert ist immer schwächer"
+      ],
+      "c": 1,
+      "s": "Aufgabenbasiert (USA, Deutschland): Vertrauen durch gute, zuverlässige Arbeit. Beziehungsbasiert (China, Brasilien): Vertrauen durch gemeinsame Zeit, Mahlzeiten, persönliche Begegnungen.",
+      "src": "Perso Folie 02 CrossCultural, S. 20-35"
+    },
+    {
+      "q": "Wie unterscheiden sich zeitlich lineare und zeitlich flexible Kulturen?",
+      "o": [
+        "Linear = Schritt für Schritt, Fokus auf Pünktlichkeit. Flexibel = parallel, Unterbrechungen akzeptabel",
+        "Linear = alle pünktlich, flexibel = alle zu spät",
+        "Unterschied betrifft nur Arbeitszeiten",
+        "Linear arbeitet langsamer"
+      ],
+      "c": 0,
+      "s": "Linear (Deutschland, Japan, USA): seriell, fokussiert auf Pünktlichkeit/Planeinhaltung. Flexibel (Brasilien, China, Indien): parallel, Unterbrechungen akzeptabel, Anpassungsfähigkeit über Organisation.",
+      "src": "Perso Folie 02 CrossCultural, S. 25-40"
+    },
+    {
+      "q": "Wie lauten die 4 Phasen der Teamentwicklung nach Tuckman?",
+      "o": [
+        "Performing, Norming, Storming, Forming",
+        "Forming, Storming, Norming, Performing",
+        "Storming, Forming, Performing, Norming",
+        "Norming, Performing, Forming, Storming"
+      ],
+      "c": 1,
+      "s": "Tuckman: (1) Forming – Kennenlernen, (2) Storming – Konflikte/Spannungen, (3) Norming – Spielregeln, Rollen, (4) Performing – effizientes Arbeiten.",
+      "src": "Perso Folie 05 TeamKonflikt, S. 1-10"
+    },
+    {
+      "q": "Welche 5 Konfliktstile unterscheidet Thomas/Kilman?",
+      "o": [
+        "Flucht, Kampf, Verhandlung, Schlichtung, Klage",
+        "Vermeiden, Nachgeben, Kompromiss, Durchsetzen, Kooperieren",
+        "Aggressiv, passiv, manipulativ, diplomatisch, ignorant",
+        "Win, Lose, Draw, Fold, Raise"
+      ],
+      "c": 1,
+      "s": "Thomas/Kilman im Koordinatensystem Eigene Ziele/Fremde Ziele: Vermeiden (Schildkröte), Nachgeben (Teddybär), Kompromiss (Fuchs), Durchsetzen (Haifisch), Kooperieren (Eule = Win-Win).",
+      "src": "Perso Folie 05 TeamKonflikt, S. 10-20"
+    },
+    {
+      "q": "Was ist der 'Ringelmann-Effekt' (Social Loafing)?",
+      "o": [
+        "Leistungssteigerung durch Gruppendynamik",
+        "Einzelne leisten im Team weniger als allein; bekämpfbar durch kleine Gruppen (max. 5-7)",
+        "Teams arbeiten immer schneller als Einzelne",
+        "Teams werden kreativer als Individuen"
+      ],
+      "c": 1,
+      "s": "Beim Ringelmann-Effekt ('Trittbrettfahren') reduzieren Einzelne ihre Leistung in der Gruppe, da ihr Beitrag weniger sichtbar ist. Gegenmaßnahmen: kleine Gruppen, identifizierbare Beiträge.",
+      "src": "Perso Folie 05 TeamKonflikt, S. 15-25"
+    },
+    {
+      "q": "Für welche Konfliktstile ist das Harvard-Verhandlungsmodell besonders geeignet?",
+      "o": [
+        "Für alle fünf Stile",
+        "Für Kompromiss und Kooperation (beide Seiten wollen Win-Win)",
+        "Nur für Vermeiden",
+        "Nur für Durchsetzen"
+      ],
+      "c": 1,
+      "s": "Harvard-Modell (Menschen/Probleme trennen, Interessen statt Positionen, Alternativen, neutrale Kriterien) erfordert Kooperationsbereitschaft. Funktioniert bei Kompromiss/Kooperation (5.5 und 9.9).",
+      "src": "Perso Folie 05 TeamKonflikt, S. 20-25"
+    },
+    {
+      "q": "Wann kann ein Betriebsrat gewählt werden?",
+      "o": [
+        "Ab 50 Arbeitnehmern",
+        "Ab 5 ständigen wahlberechtigten Arbeitnehmern, davon 3 wählbar; Amtszeit 4 Jahre",
+        "Ab 100 Arbeitnehmern mit Zustimmung des Arbeitgebers",
+        "Automatisch in jedem Unternehmen"
+      ],
+      "c": 1,
+      "s": "Nach BetrVG: Betriebsrat wählbar ab 5 ständigen wahlberechtigten Arbeitnehmern, davon 3 wählbar. Amtsperiode: 4 Jahre.",
+      "src": "Perso Folie 06 Arbeitsrecht, S. 1-15"
+    },
+    {
+      "q": "Was ist der Unterschied zwischen Mitwirkung und Mitbestimmung des Betriebsrats?",
+      "o": [
+        "Kein Unterschied",
+        "Mitwirkung = schwächer (Information/Anhörung). Mitbestimmung = stärker (Widerspruchsrecht/Veto)",
+        "Mitwirkung nur für Arbeitgeber",
+        "Mitbestimmung ist freiwillig"
+      ],
+      "c": 1,
+      "s": "Mitwirkung = schwächer (Informations-, Anhörungs-, Beratungsrecht). Mitbestimmung = stärker (Widerspruchsrecht, Vetorecht, Initiativrecht).",
+      "src": "Perso Folie 06 Arbeitsrecht, S. 10-20"
+    },
+    {
+      "q": "Was muss bei verhaltensbedingter Kündigung VORHER erfolgt sein?",
+      "o": [
+        "Schriftliche Abmahnung wegen gleicher Pflichtverletzung",
+        "Abfindungszahlung",
+        "Zustimmung aller Kollegen",
+        "Nichts, Kündigung immer ohne Vorwarnung"
+      ],
+      "c": 0,
+      "s": "Bei verhaltensbedingter Kündigung ist eine Abmahnung erforderlich (Ultima-ratio-Prinzip), da der Arbeitnehmer sein Verhalten ändern kann. Erst nach erneuter Pflichtverletzung: Kündigung.",
+      "src": "Perso Folie 06 Arbeitsrecht, S. 15-25"
+    },
+    {
+      "q": "Was regelt § 99 BetrVG (personelle Einzelmaßnahmen)?",
+      "o": [
+        "Urlaubstage",
+        "Einstellung/Eingruppierung/Versetzung: Betriebsrat hat Widerspruchsrecht, 1 Woche Frist",
+        "Gehaltshöhe",
+        "Nur Kündigungen"
+      ],
+      "c": 1,
+      "s": "§ 99 BetrVG: Bei Einstellung, Ein-/Umgruppierung, Versetzung hat der Betriebsrat Widerspruchsrechte. Frist: 1 Woche, sonst gilt Zustimmung als erteilt.",
+      "src": "Perso Folie 06 Arbeitsrecht, S. 10-20"
+    },
+    {
+      "q": "Welcher Begriff beschreibt nach Hofstede das Ausmaß, in dem weniger mächtige Mitglieder von Institutionen und Organisationen erwarten und akzeptieren, dass Macht ungleich verteilt ist?",
+      "o": [
+        "Unsicherheitsvermeidung",
+        "Machtdistanz",
+        "Individualismus",
+        "Feminität"
+      ],
+      "c": 1,
+      "s": "Die Machtdistanz beschreibt das Ausmaß der Akzeptanz ungleicher Machtverteilung.",
+      "src": "Perso Folie 02 CrossCultural"
+    },
+    {
+      "q": "Welche der vier Seiten einer Nachricht nach Schulz von Thun offenbart Informationen über die Persönlichkeit, Gefühle und Absichten des Senders?",
+      "o": [
+        "Sachinhalt",
+        "Appell",
+        "Beziehung",
+        "Selbstoffenbarung"
+      ],
+      "c": 3,
+      "s": "Die Selbstoffenbarung enthält explizite oder implizite Informationen über den Sender selbst.",
+      "src": "Perso Folie 03 Kommunikation"
+    },
+    {
+      "q": "Was versteht man im Sender-Empfänger-Modell unter 'Dekodierung'?",
+      "o": [
+        "Das Übersetzen von Gedanken in Signale durch den Sender",
+        "Das Entschlüsseln und Interpretieren der empfangenen Signale durch den Empfänger",
+        "Die physikalische Übertragung der Nachricht über einen Kanal",
+        "Das Ausfiltern von Störgeräuschen"
+      ],
+      "c": 1,
+      "s": "Dekodierung ist der Prozess des Entschlüsselns und Interpretierens der Signale durch den Empfänger.",
+      "src": "Perso Folie 03 Kommunikation"
+    },
+    {
+      "q": "Welches Verhalten gehört NICHT zum aktiven Zuhören?",
+      "o": [
+        "Paraphrasieren der Aussage des Sprechers",
+        "Verbalisieren emotionaler Untertöne",
+        "Sofortiges Anbieten einer eigenen Lösung oder Ratschläge",
+        "Aufmerksames Schweigen und Nicken"
+      ],
+      "c": 2,
+      "s": "Sofortige Ratschläge oder Bewertungen widersprechen dem Prinzip des aktiven Zuhörens.",
+      "src": "Perso Folie 03 Kommunikation"
+    },
+    {
+      "q": "Was ist ein Sachkonflikt im Gegensatz zu einem Beziehungskonflikt?",
+      "o": [
+        "Ein Konflikt über persönliche Abneigungen",
+        "Ein Konflikt über sachliche Ziele, Aufgaben oder Methoden",
+        "Ein Konflikt über die Verteilung von Privilegien",
+        "Ein unlösbarer emotionaler Konflikt"
+      ],
+      "c": 1,
+      "s": "Ein Sachkonflikt bezieht sich auf sachliche Differenzen (Inhalte, Ziele, Wege).",
+      "src": "Perso Folie 03 Kommunikation"
+    },
+    {
+      "q": "Welcher Aspekt beschreibt die 'Beziehungsseite' einer Nachricht nach dem Vier-Ohren-Modell?",
+      "o": [
+        "Wie der Sender den Empfänger sieht und was er von ihm hält",
+        "Welche Fakten und Sachverhalte dargestellt werden",
+        "Was der Empfänger tun, lassen oder denken soll",
+        "Was der Sender von sich preisgibt"
+      ],
+      "c": 0,
+      "s": "Die Beziehungsebene drückt aus, wie der Sender zum Empfänger steht und was er von ihm hält.",
+      "src": "Perso Folie 03 Kommunikation"
+    },
+    {
+      "q": "Welche Störung wird als 'semantisches Rauschen' bezeichnet?",
+      "o": [
+        "Ein lauter Baustellenlärm während des Gesprächs",
+        "Das Verwenden von Fachbegriffen oder Abkürzungen, die der Empfänger nicht versteht",
+        "Eine schlechte Internetverbindung bei einem Videoanruf",
+        "Ein Vorurteil gegenüber dem Gesprächspartner"
+      ],
+      "c": 1,
+      "s": "Semantisches Rauschen entsteht durch unterschiedliche Bedeutungszuschreibungen (z.B. unverstandene Fachsprache).",
+      "src": "Perso Folie 03 Kommunikation"
+    },
+    {
+      "q": "Wie wird das Wiederholen des Gesagten in eigenen Worten beim aktiven Zuhören fachsprachlich genannt?",
+      "o": [
+        "Verbalisieren",
+        "Paraphrasieren",
+        "Konditionieren",
+        "Sublimieren"
+      ],
+      "c": 1,
+      "s": "Das Paraphrasieren ist das sachliche Wiederholen des Kerninhalts in eigenen Worten.",
+      "src": "Perso Folie 03 Kommunikation"
+    },
+    {
+      "q": "In welcher Ebene der Maslowschen Bedürfnispyramide ist das Bedürfnis nach Anerkennung, Status und Wertschätzung angesiedelt?",
+      "o": [
+        "Physiologische Bedürfnisse",
+        "Sicherheitsbedürfnisse",
+        "Soziale Bedürfnisse",
+        "Wertschätzungsbedürfnisse"
+      ],
+      "c": 3,
+      "s": "Anerkennung und Status gehören zu den Wertschätzungsbedürfnissen (4. Ebene).",
+      "src": "Perso Folie 07 Motivation"
+    },
+    {
+      "q": "Nach der VIE-Theorie von Vroom: Was drückt die 'Instrumentalität' aus?",
+      "o": [
+        "Die subjektive Erwartung, eine bestimmte Leistung erbringen zu können",
+        "Die Verknüpfung zwischen dem Erreichen eines Zwischenziels und dem Erhalt einer Belohnung",
+        "Der persönliche Wert oder die Attraktivität einer Belohnung",
+        "Die Wahrscheinlichkeit, dass die Anstrengung zur Leistung führt"
+      ],
+      "c": 1,
+      "s": "Instrumentalität beschreibt den perceived link zwischen Handlungsleistung und dem finalen Handlungsergebnis (Belohnung).",
+      "src": "Perso Folie 07 Motivation"
+    },
+    {
+      "q": "Welches der folgenden Beispiele stellt nach Herzbergs Zwei-Faktoren-Theorie einen typischen Motivator dar?",
+      "o": [
+        "Das Gehalt und freiwillige Sozialleistungen",
+        "Die physischen Arbeitsbedingungen am Arbeitsplatz",
+        "Die Übertragung von Verantwortung und persönliche Entfaltungsmöglichkeiten",
+        "Die Unternehmenspolitik und Richtlinien"
+      ],
+      "c": 2,
+      "s": "Verantwortung und Anerkennung sind Motivatoren (Zufriedenheitsmacher). Gehalt und Bedingungen sind Hygienefaktoren.",
+      "src": "Perso Folie 07 Motivation"
+    },
+    {
+      "q": "Welcher Effekt beschreibt die Verdrängung intrinsischer Motivation durch extrinsische Anreize (z.B. Geld)?",
+      "o": [
+        "Korrumpierungseffekt (Overjustification Effect)",
+        "Halo-Effekt",
+        "Pygmalion-Effekt",
+        "Sunk-Cost-Effekt"
+      ],
+      "c": 0,
+      "s": "Der Korrumpierungseffekt beschreibt das Phänomen, dass intrinsische Motivation durch äußere Belohnungen sinken kann.",
+      "src": "Perso Folie 07 Motivation"
+    },
+    {
+      "q": "Welches Bedürfnis steht an der Spitze der ursprünglichen Maslowschen Bedürfnispyramide?",
+      "o": [
+        "Wertschätzungsbedürfnisse",
+        "Soziale Bedürfnisse",
+        "Selbstverwirklichung",
+        "Sicherheitsbedürfnisse"
+      ],
+      "c": 2,
+      "s": "Selbstverwirklichung bildet die oberste (5.) Stufe der Maslow-Pyramide.",
+      "src": "Perso Folie 07 Motivation"
+    },
+    {
+      "q": "Welche Phase gehört nach dem klassischen 3-Phasen-Modell von Kurt Lewin zum Wandlungsprozess?",
+      "o": [
+        "Forming, Storming, Performing",
+        "Unfreezing, Changing, Refreezing",
+        "Planung, Steuerung, Kontrolle",
+        "Einführung, Wachstum, Reife"
+      ],
+      "c": 1,
+      "s": "Lewins Modell umfasst die Phasen Unfreezing (Auftauen), Changing (Verändern) und Refreezing (Einfrieren).",
+      "src": "Perso Folie 11 Organisationsentwicklung"
+    },
+    {
+      "q": "Was versteht man unter 'Unfreezing' im Change-Management nach Lewin?",
+      "o": [
+        "Das dauerhafte Einfrieren neuer Prozesse und Verhaltensweisen",
+        "Die Vorbereitungsphase, um die Notwendigkeit des Wandels aufzuzeigen und Widerstände abzubauen",
+        "Den eigentlichen Veränderungsprozess durch Schulungen",
+        "Die Kündigung unwilliger Mitarbeiter"
+      ],
+      "c": 1,
+      "s": "Unfreezing dient der Mobilisierung und Aufhebung des Gleichgewichts, um Veränderungsbereitschaft zu schaffen.",
+      "src": "Perso Folie 11 Organisationsentwicklung"
+    },
+    {
+      "q": "Welche Methode der Organisationsentwicklung setzt stark auf Partizipation der Betroffenen durch Befragung und Feedback?",
+      "o": [
+        "Reengineering",
+        "Survey-Feedback-Methode (Aktionsforschung)",
+        "Strikter Top-Down-Wandel",
+        "Machtpromotoren-Konzept"
+      ],
+      "c": 1,
+      "s": "Die Survey-Feedback-Methode basiert auf systematischer Befragung der Mitarbeiter und anschließender gemeinsamer Reflexion.",
+      "src": "Perso Folie 11 Organisationsentwicklung"
+    },
+    {
+      "q": "Nach der Zwei-Faktoren-Theorie von Frederick Herzberg: Welcher der folgenden Faktoren zählt zu den 'Motivatoren' (die tatsächliche Zufriedenheit erzeugen) und nicht bloß zu den 'Hygienefaktoren' (die lediglich Unzufriedenheit verhindern)?",
+      "o": [
+        "Die Anerkennung der eigenen Leistung",
+        "Die Höhe des Grundgehalts",
+        "Die physischen Arbeitsbedingungen im Büro",
+        "Das Verhältnis zu den Kollegen und Vorgesetzten"
+      ],
+      "c": 0,
+      "s": "Nach Herzbergs Zwei-Faktoren-Theorie sind Hygienefaktoren (wie Gehalt, Arbeitsbedingungen, Unternehmenspolitik und kollegiale Beziehungen) notwendig, um Unzufriedenheit zu verhindern, können aber keine echte, intrinsische Motivation erzeugen. Echte Motivatoren sind Faktoren, die sich auf den Arbeitsinhalt und das Erreichen von Zielen beziehen, wie z.B. Anerkennung, Verantwortung, persönliche Weiterentwicklung und die Arbeit selbst.",
+      "src": "Perso Motivationstheorien"
+    },
+    {
+      "q": "Welches ist ein wesentlicher struktureller Nachteil einer Matrixorganisation im Vergleich zu einer rein funktionalen Einlinienorganisation?",
+      "o": [
+        "Gefahr von Kompetenzkonflikten und unklaren Weisungsrechten durch das Mehrlinienprinzip",
+        "Geringe Flexibilität bei Marktveränderungen",
+        "Mangelnde Spezialisierungsmöglichkeiten für Führungskräfte",
+        "Extrem lange, starre Dienstwege über mehrere Hierarchieebenen"
+      ],
+      "c": 0,
+      "s": "In einer Matrixorganisation überschneiden sich funktionale (z. B. Beschaffung, Vertrieb) und objektbezogene (z. B. Produkte, Regionen) Verantwortungsbereiche. Da Mitarbeiter zwei Vorgesetzten unterstellt sind (Mehrlinienprinzip), führt dies häufig zu Kompetenzkonflikten, doppelten Priorisierungen, Abstimmungsaufwand und Rollenkonflikten.",
+      "src": "Perso Organisationsformen"
+    },
+    {
+      "q": "In einem qualifizierten Arbeitszeugnis steht der Satz: 'Er zeigte stets großes Einfühlungsvermögen für die Belange der Belegschaft.' Was bedeutet diese Formulierung im sogenannten 'Zeugnis-Geheimcode' übersetzt für zukünftige Arbeitgeber?",
+      "o": [
+        "Der Mitarbeiter hatte sexuelle Kontakte im Betrieb oder neigte zu indiskretem Verhalten",
+        "Der Mitarbeiter war besonders teamfähig und sozial engagiert",
+        "Der Mitarbeiter hatte exzellente Führungsqualitäten und war allseits geschätzt",
+        "Der Mitarbeiter war gewerkschaftlich aktiv und suchte Konfrontation mit der Leitung"
+      ],
+      "c": 0,
+      "s": "Einige Formulierungen in Arbeitszeugnissen haben eine codierte Bedeutung. Sätze, die ein 'großes Einfühlungsvermögen für die Belegschaft' oder 'Interesse an den Kollegen' betonen, deuten im Geheimcode oft verschlüsselt auf intime Kontakte im Betrieb oder mangelnde professionelle Distanz hin. Ein wohlwollend klingendes Zeugnis kann so erhebliche negative Kritik transportieren.",
+      "src": "Perso Personalentwicklung & Zeugnisse"
+    },
+    {
+      "q": "Ordnen Sie die Phasen des Personalauswahlprozesses in die richtige Reihenfolge!",
+      "o": [
+        "Anforderungsprofil erstellen",
+        "Stellenausschreibung",
+        "Bewerbungsunterlagen sichten",
+        "Vorstellungsgespräche führen",
+        "Assessment Center durchführen",
+        "Vertragsangebot unterbreiten"
+      ],
+      "correctOrder": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "type": "sort",
+      "s": "1) Anforderungsprofil (Welche Qualifikationen?). 2) Ausschreibung (intern/extern). 3) Sichtung (Vorauswahl). 4) Gespräche (Eignungsprüfung). 5) AC (Verhaltensbeobachtung). 6) Angebot.",
+      "src": "PERSO - Personalauswahl, Kap 4",
+      "points": 4
+    },
+    {
+      "q": "Welche drei der folgenden Führungsstile nach Lewin sind autoritär, demokratisch und laissez-faire? Ordnen Sie dies NICHT zu, sondern identifizieren Sie die 3 Kernstile.",
+      "o": [
+        "Autoritär (direktiv)",
+        "Partizipativ",
+        "Demokratisch (kooperativ)",
+        "Laissez-faire (permissiv)"
+      ],
+      "c": [
+        0,
+        2,
+        3
+      ],
+      "type": "ma-x",
+      "exactCount": 3,
+      "s": "Lewins klassische Führungsstile: Autoritär (Entscheidungen top-down), Demokratisch (Gruppenentscheidungen), Laissez-faire (völlige Freiheit). \"Partizipativ\" ist eine moderne Variante, kein klassischer Stil.",
+      "src": "PERSO - Führungsstile, Kap 6, Lewin-Experiment",
+      "points": 4
+    },
+    {
+      "q": "Welche zwei Motivationsfaktoren nach Herzberg sind Hygienefaktoren (nicht Motivatoren)? (2-von-4)",
+      "o": [
+        "Arbeitsbedingungen (Büro, Sicherheit)",
+        "Anerkennung und Lob",
+        "Gehalt/Bezahlung",
+        "Verantwortung und Aufstieg"
+      ],
+      "c": [
+        0,
+        2
+      ],
+      "type": "ma-x",
+      "exactCount": 2,
+      "s": "Zwei-Faktoren-Theorie Herzberg: Hygienefaktoren (Gehalt, Arbeitsbedingungen) verhindern Unzufriedenheit, motivieren aber nicht. Motivatoren (Anerkennung, Verantwortung) führen zu Zufriedenheit.",
+      "src": "PERSO - Motivation, Kap 5, Herzberg",
+      "points": 3
     }
   ]
 }

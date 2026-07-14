@@ -1,4 +1,7 @@
 # Temp-Dateien
+node_modules/
+.env
+.env.local
 *.zip
 *.pyc
 __pycache__/

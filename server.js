@@ -6,7 +6,7 @@ const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 
 const app = express();
-const PORT = 3000;
+const PORT = process.env.PORT || 3000;
 
 // Log incoming requests
 app.use((req, res, next) => {
@@ -14,13 +14,20 @@ app.use((req, res, next) => {
   next();
 });
 
+const staticOptions = {
+  etag: true,
+  maxAge: process.env.NODE_ENV === 'production' ? '1h' : 0,
+};
+
+app.disable('x-powered-by');
+
 // Serve static assets from all relevant folders containing reference materials
-app.use('/bwl', express.static(path.join(__dirname, 'bwl')));
-app.use('/vwl', express.static(path.join(__dirname, 'vwl')));
-app.use('/Perso', express.static(path.join(__dirname, 'Perso')));
-app.use('/mathe und statistik', express.static(path.join(__dirname, 'mathe und statistik')));
-app.use('/wpr', express.static(path.join(__dirname, 'wpr')));
-app.use('/Klausuren trainer data', express.static(path.join(__dirname, 'Klausuren trainer data')));
+app.use('/bwl', express.static(path.join(__dirname, 'bwl'), staticOptions));
+app.use('/vwl', express.static(path.join(__dirname, 'vwl'), staticOptions));
+app.use('/Perso', express.static(path.join(__dirname, 'Perso'), staticOptions));
+app.use('/mathe und statistik', express.static(path.join(__dirname, 'mathe und statistik'), staticOptions));
+app.use('/wpr', express.static(path.join(__dirname, 'wpr'), staticOptions));
+app.use('/Klausuren trainer data', express.static(path.join(__dirname, 'Klausuren trainer data'), staticOptions));
 
 // Serve the main html file for the root path
 app.get('/', (req, res) => {

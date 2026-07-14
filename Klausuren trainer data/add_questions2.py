@@ -49,7 +49,7 @@ add("mawi2",
 add("mawi2",
     "Welche Eigenschaft hat die Varianz σ² bezüglich der Einheit?",
     ["Gleiche Einheit wie X", "Wurzel aus der Standardabweichung", "Quadrierte Einheit von X", "Stets kleiner als δ"],
-    2, "Da Abstände quadratisch gemessen werden, hat die Varianz die QUADRIERTE Einheit (z.B. Liter²). σ = �√σ² hat wieder die Einheit von X.", "Statistik Kap. 5")
+    2, "Da Abstände quadratisch gemessen werden, hat die Varianz die QUADRIERTE Einheit (z.B. Liter²). σ = √σ² hat wieder die Einheit von X.", "Statistik Kap. 5")
 
 add("mawi2",
     "Urliste 150, 180, 230, 240 (Mittelwert 200). Wie groß ist die Varianz?",

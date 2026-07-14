@@ -6,8 +6,11 @@
   "scripts": {
     "dev": "node server.js",
     "start": "node server.js",
-    "build": "echo 'No build required'",
-    "lint": "echo 'No lint required'"
+    "generate": "python \"Klausuren trainer data/generate_final_html.py\"",
+    "validate": "python \"Klausuren trainer data/test_topics.py\"",
+    "check": "npm run validate && npm run generate",
+    "build": "npm run generate",
+    "lint": "npm run validate"
   },
   "dependencies": {
     "express": "^5.2.1"
